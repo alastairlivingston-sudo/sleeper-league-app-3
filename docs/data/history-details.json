@@ -48399,6 +48399,11 @@
           ],
           "bb": [
             {
+              "n": "Jaylen Waddle",
+              "pos": "WR",
+              "pts": 7.8
+            },
+            {
               "n": "Adonai Mitchell",
               "pos": "WR",
               "pts": 0
@@ -48424,11 +48429,6 @@
               "pts": 0
             },
             {
-              "n": "Jaylen Waddle",
-              "pos": "WR",
-              "pts": 0
-            },
-            {
               "n": "De'Von Achane",
               "pos": "RB",
               "pts": 0
@@ -48442,7 +48442,7 @@
           "playoff": false,
           "a": "saulgoat",
           "b": "AlastairL",
-          "pa": 83.52,
+          "pa": 90.52,
           "pb": 8.1,
           "ap": {
             "QB": 15.82,
@@ -48450,7 +48450,7 @@
             "WR": 16.9,
             "TE": 12.4,
             "K": 10.9,
-            "DEF": 0
+            "DEF": 7
           },
           "bp": {
             "QB": 0,
@@ -48487,6 +48487,11 @@
               "pts": 10.9
             },
             {
+              "n": "DEN",
+              "pos": "DEF",
+              "pts": 7
+            },
+            {
               "n": "Cam Skattebo",
               "pos": "RB",
               "pts": 0
@@ -48497,18 +48502,13 @@
               "pts": 0
             },
             {
-              "n": "Ashton Jeanty",
+              "n": "Chris Rodriguez Jr.",
               "pos": "RB",
               "pts": 0
             },
             {
               "n": "Ollie Gordon II",
               "pos": "RB",
-              "pts": 0
-            },
-            {
-              "n": "DEN",
-              "pos": "DEF",
               "pts": 0
             }
           ],
@@ -48524,7 +48524,7 @@
               "pts": 0
             },
             {
-              "n": "Bhayshul Tuten",
+              "n": "Quinshon Judkins",
               "pos": "RB",
               "pts": 0
             },
@@ -48544,8 +48544,8 @@
               "pts": 0
             },
             {
-              "n": "Quinshon Judkins",
-              "pos": "RB",
+              "n": "Antonio Williams",
+              "pos": "WR",
               "pts": 0
             },
             {
@@ -48571,7 +48571,7 @@
               "pts": 37.5
             },
             {
-              "n": "Chris Rodriguez Jr.",
+              "n": "Ashton Jeanty",
               "pos": "RB",
               "pts": 0
             },
@@ -48603,13 +48603,23 @@
           ],
           "bb": [
             {
+              "n": "Germie Bernard",
+              "pos": "WR",
+              "pts": 6.3
+            },
+            {
               "n": "Jonathon Brooks",
               "pos": "RB",
               "pts": 0
             },
             {
-              "n": "Germie Bernard",
+              "n": "Brian Thomas Jr.",
               "pos": "WR",
+              "pts": 0
+            },
+            {
+              "n": "Bhayshul Tuten",
+              "pos": "RB",
               "pts": 0
             },
             {
@@ -48633,11 +48643,6 @@
               "pts": 0
             },
             {
-              "n": "Antonio Williams",
-              "pos": "WR",
-              "pts": 0
-            },
-            {
               "n": "Kaelon Black",
               "pos": "RB",
               "pts": 0
@@ -48656,11 +48661,11 @@
           "playoff": false,
           "a": "drjkay",
           "b": "GSac",
-          "pa": 35.24,
+          "pa": 46.44,
           "pb": 39.2,
           "ap": {
             "QB": 3.54,
-            "RB": 25.7,
+            "RB": 36.9,
             "WR": 6,
             "TE": 0,
             "K": 0,
@@ -48681,6 +48686,11 @@
               "pts": 25.7
             },
             {
+              "n": "Jonah Coleman",
+              "pos": "RB",
+              "pts": 11.2
+            },
+            {
               "n": "Luther Burden III",
               "pos": "WR",
               "pts": 6
@@ -48689,11 +48699,6 @@
               "n": "Josh Allen",
               "pos": "QB",
               "pts": 3.54
-            },
-            {
-              "n": "Jonah Coleman",
-              "pos": "RB",
-              "pts": 0
             },
             {
               "n": "Chris Olave",
@@ -48856,7 +48861,7 @@
           "a": "joshjr11",
           "b": "dpol",
           "pa": 55.5,
-          "pb": 79.66,
+          "pb": 84.76,
           "ap": {
             "QB": 0,
             "RB": 31.8,
@@ -48867,7 +48872,7 @@
           },
           "bp": {
             "QB": 7.16,
-            "RB": 63.3,
+            "RB": 68.4,
             "WR": 9.2,
             "TE": 0,
             "K": 0,
@@ -48947,6 +48952,11 @@
               "pts": 7.16
             },
             {
+              "n": "Jaylen Warren",
+              "pos": "RB",
+              "pts": 5.1
+            },
+            {
               "n": "Justin Jefferson",
               "pos": "WR",
               "pts": 0
@@ -48954,11 +48964,6 @@
             {
               "n": "T.J. Hockenson",
               "pos": "TE",
-              "pts": 0
-            },
-            {
-              "n": "Jaylen Warren",
-              "pos": "RB",
               "pts": 0
             },
             {
@@ -49079,6 +49084,6 @@
     }
   ],
   "meta": {
-    "generated": "2026-11-27T17:50:09.068Z"
+    "generated": "2026-11-28T16:37:47.995Z"
   }
 }
