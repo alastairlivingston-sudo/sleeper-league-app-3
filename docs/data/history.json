@@ -2772,8 +2772,8 @@
           "playoff": false,
           "a": "benjlev",
           "b": "sanfbe",
-          "pa": 47.2,
-          "pb": 33.5
+          "pa": 68.64,
+          "pb": 176.64
         },
         {
           "week": 12,
@@ -2782,8 +2782,8 @@
           "playoff": false,
           "a": "saulgoat",
           "b": "AlastairL",
-          "pa": 90.52,
-          "pb": 8.1
+          "pa": 133.92,
+          "pb": 100.9
         },
         {
           "week": 12,
@@ -2792,8 +2792,8 @@
           "playoff": false,
           "a": "drjkay",
           "b": "GSac",
-          "pa": 46.44,
-          "pb": 39.2
+          "pa": 132.24,
+          "pb": 104.3
         },
         {
           "week": 12,
@@ -2802,8 +2802,8 @@
           "playoff": false,
           "a": "joshjr11",
           "b": "dpol",
-          "pa": 55.5,
-          "pb": 84.76
+          "pa": 132.82,
+          "pb": 138.46
         }
       ],
       "byes": [],
@@ -2852,6 +2852,6 @@
     }
   ],
   "meta": {
-    "generated": "2026-11-29T16:42:52.715Z"
+    "generated": "2026-11-30T20:49:14.207Z"
   }
 }
