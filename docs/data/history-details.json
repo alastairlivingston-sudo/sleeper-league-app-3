@@ -39185,87 +39185,87 @@
       "name": "Borehamwood",
       "champion": null,
       "complete": false,
-      "lastFinalWeek": 11,
-      "liveWeek": 12,
+      "lastFinalWeek": 12,
+      "liveWeek": 13,
       "standings": [
-        {
-          "manager": "GSac",
-          "team": "Jewish McCaffrey",
-          "wins": 7,
-          "losses": 4,
-          "ties": 0,
-          "pf": 1352.42,
-          "pa": 1316.14,
-          "high": 182.36
-        },
         {
           "manager": "joshjr11",
           "team": "Denver Brochos",
-          "wins": 6,
+          "wins": 7,
           "losses": 5,
           "ties": 0,
-          "pf": 1501.42,
-          "pa": 1477.7,
+          "pf": 1662.94,
+          "pa": 1616.16,
           "high": 185.48
-        },
-        {
-          "manager": "AlastairL",
-          "team": "Fourth and Goalda Meir",
-          "wins": 6,
-          "losses": 5,
-          "ties": 0,
-          "pf": 1442.84,
-          "pa": 1387.6,
-          "high": 164.7
         },
         {
           "manager": "drjkay",
           "team": "Lloyd of the Rings",
-          "wins": 6,
+          "wins": 7,
           "losses": 5,
           "ties": 0,
-          "pf": 1385.2,
-          "pa": 1384.72,
+          "pf": 1517.44,
+          "pa": 1491.02,
           "high": 151.46
         },
         {
           "manager": "sanfbe",
           "team": "Twinder Swindler",
-          "wins": 6,
+          "wins": 7,
           "losses": 5,
           "ties": 0,
-          "pf": 1314.8,
-          "pa": 1237.06,
-          "high": 150.5
+          "pf": 1491.44,
+          "pa": 1333.3,
+          "high": 176.64
+        },
+        {
+          "manager": "GSac",
+          "team": "Jewish McCaffrey",
+          "wins": 7,
+          "losses": 5,
+          "ties": 0,
+          "pf": 1458.72,
+          "pa": 1448.38,
+          "high": 182.36
         },
         {
           "manager": "saulgoat",
           "team": "A jeanty angle ",
-          "wins": 5,
+          "wins": 6,
           "losses": 6,
           "ties": 0,
-          "pf": 1415.18,
-          "pa": 1421.62,
+          "pf": 1555,
+          "pa": 1522.52,
           "high": 160.5
+        },
+        {
+          "manager": "AlastairL",
+          "team": "Fourth and Goalda Meir",
+          "wins": 6,
+          "losses": 6,
+          "ties": 0,
+          "pf": 1543.74,
+          "pa": 1527.42,
+          "high": 164.7
         },
         {
           "manager": "dpol",
           "team": "Plancey Neutral",
           "wins": 4,
-          "losses": 7,
+          "losses": 8,
           "ties": 0,
-          "pf": 1496.2,
-          "pa": 1563.16,
+          "pf": 1634.66,
+          "pa": 1724.68,
           "high": 218.12
         },
         {
           "manager": "benjlev",
           "team": "benjlev",
           "wins": 4,
-          "losses": 7,
+          "losses": 8,
           "ties": 0,
-          "pf": 1242.72,
-          "pa": 1362.78,
+          "pf": 1338.96,
+          "pa": 1539.42,
           "high": 148.58
         }
       ],
@@ -48223,17 +48223,17 @@
         },
         {
           "week": 12,
-          "status": "live",
+          "status": "final",
           "phase": "regular",
           "playoff": false,
           "a": "benjlev",
           "b": "sanfbe",
-          "pa": 68.64,
+          "pa": 96.24,
           "pb": 176.64,
           "ap": {
             "QB": 19.14,
             "RB": 17.5,
-            "WR": 18.1,
+            "WR": 45.7,
             "TE": 1.9,
             "K": 8,
             "DEF": 4
@@ -48258,9 +48258,19 @@
               "pts": 18.1
             },
             {
+              "n": "Emeka Egbuka",
+              "pos": "WR",
+              "pts": 16.9
+            },
+            {
               "n": "Kyren Williams",
               "pos": "RB",
               "pts": 14.5
+            },
+            {
+              "n": "Tetairoa McMillan",
+              "pos": "WR",
+              "pts": 10.7
             },
             {
               "n": "Cairo Santos",
@@ -48286,16 +48296,6 @@
               "n": "Saquon Barkley",
               "pos": "RB",
               "pts": 0.7
-            },
-            {
-              "n": "Tetairoa McMillan",
-              "pos": "WR",
-              "pts": 0
-            },
-            {
-              "n": "Emeka Egbuka",
-              "pos": "WR",
-              "pts": 0
             }
           ],
           "bs": [
@@ -48399,6 +48399,11 @@
           ],
           "bb": [
             {
+              "n": "Jalen Coker",
+              "pos": "WR",
+              "pts": 25.2
+            },
+            {
               "n": "Spencer Shrader",
               "pos": "K",
               "pts": 16.1
@@ -48419,14 +48424,9 @@
               "pts": 7.8
             },
             {
-              "n": "Jalen Coker",
-              "pos": "WR",
-              "pts": 0
-            },
-            {
               "n": "Darren Waller",
               "pos": "TE",
-              "pts": 0
+              "pts": 1.9
             },
             {
               "n": "De'Von Achane",
@@ -48437,17 +48437,17 @@
         },
         {
           "week": 12,
-          "status": "live",
+          "status": "final",
           "phase": "regular",
           "playoff": false,
           "a": "saulgoat",
           "b": "AlastairL",
-          "pa": 133.92,
+          "pa": 139.82,
           "pb": 100.9,
           "ap": {
             "QB": 15.82,
             "RB": 70.9,
-            "WR": 16.9,
+            "WR": 22.8,
             "TE": 12.4,
             "K": 10.9,
             "DEF": 7
@@ -48507,9 +48507,9 @@
               "pts": 6.8
             },
             {
-              "n": "Tee Higgins",
+              "n": "Chimere Dike",
               "pos": "WR",
-              "pts": 0
+              "pts": 5.9
             }
           ],
           "bs": [
@@ -48586,14 +48586,14 @@
               "pts": 8.5
             },
             {
-              "n": "Chimere Dike",
-              "pos": "WR",
-              "pts": 5.9
-            },
-            {
               "n": "David Montgomery",
               "pos": "RB",
               "pts": 5.9
+            },
+            {
+              "n": "Tee Higgins",
+              "pos": "WR",
+              "pts": 0
             },
             {
               "n": "Puka Nacua",
@@ -48656,13 +48656,13 @@
         },
         {
           "week": 12,
-          "status": "live",
+          "status": "final",
           "phase": "regular",
           "playoff": false,
           "a": "drjkay",
           "b": "GSac",
           "pa": 132.24,
-          "pb": 104.3,
+          "pb": 106.3,
           "ap": {
             "QB": 3.54,
             "RB": 55.8,
@@ -48676,7 +48676,7 @@
             "RB": 61.6,
             "WR": 13.9,
             "TE": 3.5,
-            "K": 0,
+            "K": 2,
             "DEF": 0
           },
           "as": [
@@ -48775,7 +48775,7 @@
             {
               "n": "Chase McLaughlin",
               "pos": "K",
-              "pts": 0
+              "pts": 2
             },
             {
               "n": "LAC",
@@ -48855,16 +48855,16 @@
         },
         {
           "week": 12,
-          "status": "live",
+          "status": "final",
           "phase": "regular",
           "playoff": false,
           "a": "joshjr11",
           "b": "dpol",
-          "pa": 132.82,
+          "pa": 161.52,
           "pb": 138.46,
           "ap": {
             "QB": 16.42,
-            "RB": 31.8,
+            "RB": 60.5,
             "WR": 57.6,
             "TE": 7.9,
             "K": 19.1,
@@ -48883,6 +48883,11 @@
               "n": "Javonte Williams",
               "pos": "RB",
               "pts": 31.8
+            },
+            {
+              "n": "Bucky Irving",
+              "pos": "RB",
+              "pts": 28.7
             },
             {
               "n": "Rome Odunze",
@@ -48918,11 +48923,6 @@
               "n": "Ja'Marr Chase",
               "pos": "WR",
               "pts": 2
-            },
-            {
-              "n": "Bucky Irving",
-              "pos": "RB",
-              "pts": 0
             },
             {
               "n": "TB",
@@ -48994,6 +48994,11 @@
               "pts": 10.1
             },
             {
+              "n": "Kenny Gainwell",
+              "pos": "RB",
+              "pts": 4.3
+            },
+            {
               "n": "Jadarian Price",
               "pos": "RB",
               "pts": 3.9
@@ -49011,6 +49016,11 @@
           ],
           "bb": [
             {
+              "n": "Chuba Hubbard",
+              "pos": "RB",
+              "pts": 42
+            },
+            {
               "n": "Jordan Love",
               "pos": "QB",
               "pts": 8.62
@@ -49026,12 +49036,818 @@
               "pts": 2.5
             },
             {
+              "n": "Parker Washington",
+              "pos": "WR",
+              "pts": 0
+            }
+          ]
+        },
+        {
+          "week": 13,
+          "status": "live",
+          "phase": "regular",
+          "playoff": false,
+          "a": "saulgoat",
+          "b": "sanfbe",
+          "pa": 0,
+          "pb": 0,
+          "ap": {
+            "QB": 0,
+            "RB": 0,
+            "WR": 0,
+            "TE": 0,
+            "K": 0,
+            "DEF": 0
+          },
+          "bp": {
+            "QB": 0,
+            "RB": 0,
+            "WR": 0,
+            "TE": 0,
+            "K": 0,
+            "DEF": 0
+          },
+          "as": [
+            {
+              "n": "Jared Goff",
+              "pos": "QB",
+              "pts": 0
+            },
+            {
+              "n": "Cam Skattebo",
+              "pos": "RB",
+              "pts": 0
+            },
+            {
+              "n": "Zach Charbonnet",
+              "pos": "RB",
+              "pts": 0
+            },
+            {
+              "n": "Tee Higgins",
+              "pos": "WR",
+              "pts": 0
+            },
+            {
+              "n": "CeeDee Lamb",
+              "pos": "WR",
+              "pts": 0
+            },
+            {
+              "n": "Sam LaPorta",
+              "pos": "TE",
+              "pts": 0
+            },
+            {
+              "n": "DeVonta Smith",
+              "pos": "WR",
+              "pts": 0
+            },
+            {
+              "n": "Ollie Gordon II",
+              "pos": "RB",
+              "pts": 0
+            },
+            {
+              "n": "Brandon Aubrey",
+              "pos": "K",
+              "pts": 0
+            },
+            {
+              "n": "DEN",
+              "pos": "DEF",
+              "pts": 0
+            }
+          ],
+          "bs": [
+            {
+              "n": "C.J. Stroud",
+              "pos": "QB",
+              "pts": 0
+            },
+            {
+              "n": "Tony Pollard",
+              "pos": "RB",
+              "pts": 0
+            },
+            {
+              "n": "James Cook III",
+              "pos": "RB",
+              "pts": 0
+            },
+            {
+              "n": "Zay Flowers",
+              "pos": "WR",
+              "pts": 0
+            },
+            {
+              "n": "Nico Collins",
+              "pos": "WR",
+              "pts": 0
+            },
+            {
+              "n": "Trey McBride",
+              "pos": "TE",
+              "pts": 0
+            },
+            {
+              "n": "Rhamondre Stevenson",
+              "pos": "RB",
+              "pts": 0
+            },
+            {
+              "n": "Christian Watson",
+              "pos": "WR",
+              "pts": 0
+            },
+            {
+              "n": "Drew Stevens",
+              "pos": "K",
+              "pts": 0
+            },
+            {
+              "n": "JAX",
+              "pos": "DEF",
+              "pts": 0
+            }
+          ],
+          "ab": [
+            {
+              "n": "Chris Rodriguez Jr.",
+              "pos": "RB",
+              "pts": 0
+            },
+            {
+              "n": "Blake Corum",
+              "pos": "RB",
+              "pts": 0
+            },
+            {
+              "n": "Ashton Jeanty",
+              "pos": "RB",
+              "pts": 0
+            },
+            {
+              "n": "Chimere Dike",
+              "pos": "WR",
+              "pts": 0
+            },
+            {
+              "n": "Tyler Shough",
+              "pos": "QB",
+              "pts": 0
+            },
+            {
+              "n": "David Montgomery",
+              "pos": "RB",
+              "pts": 0
+            },
+            {
+              "n": "Puka Nacua",
+              "pos": "WR",
+              "pts": 0
+            }
+          ],
+          "bb": [
+            {
+              "n": "Adonai Mitchell",
+              "pos": "WR",
+              "pts": 0
+            },
+            {
+              "n": "Jalen Coker",
+              "pos": "WR",
+              "pts": 0
+            },
+            {
+              "n": "Kirk Cousins",
+              "pos": "QB",
+              "pts": 0
+            },
+            {
+              "n": "Spencer Shrader",
+              "pos": "K",
+              "pts": 0
+            },
+            {
+              "n": "Darren Waller",
+              "pos": "TE",
+              "pts": 0
+            },
+            {
+              "n": "Jaylen Waddle",
+              "pos": "WR",
+              "pts": 0
+            },
+            {
+              "n": "De'Von Achane",
+              "pos": "RB",
+              "pts": 0
+            }
+          ]
+        },
+        {
+          "week": 13,
+          "status": "live",
+          "phase": "regular",
+          "playoff": false,
+          "a": "benjlev",
+          "b": "GSac",
+          "pa": 0,
+          "pb": 0,
+          "ap": {
+            "QB": 0,
+            "RB": 0,
+            "WR": 0,
+            "TE": 0,
+            "K": 0,
+            "DEF": 0
+          },
+          "bp": {
+            "QB": 0,
+            "RB": 0,
+            "WR": 0,
+            "TE": 0,
+            "K": 0,
+            "DEF": 0
+          },
+          "as": [
+            {
+              "n": "Joe Burrow",
+              "pos": "QB",
+              "pts": 0
+            },
+            {
+              "n": "Kyren Williams",
+              "pos": "RB",
+              "pts": 0
+            },
+            {
+              "n": "Saquon Barkley",
+              "pos": "RB",
+              "pts": 0
+            },
+            {
+              "n": "Tetairoa McMillan",
+              "pos": "WR",
+              "pts": 0
+            },
+            {
+              "n": "Amon-Ra St. Brown",
+              "pos": "WR",
+              "pts": 0
+            },
+            {
+              "n": "Tucker Kraft",
+              "pos": "TE",
+              "pts": 0
+            },
+            {
+              "n": "Emeka Egbuka",
+              "pos": "WR",
+              "pts": 0
+            },
+            {
+              "n": "Breece Hall",
+              "pos": "RB",
+              "pts": 0
+            },
+            {
+              "n": "Cairo Santos",
+              "pos": "K",
+              "pts": 0
+            },
+            {
+              "n": "DET",
+              "pos": "DEF",
+              "pts": 0
+            }
+          ],
+          "bs": [
+            {
+              "n": "Brock Purdy",
+              "pos": "QB",
+              "pts": 0
+            },
+            {
+              "n": "Bijan Robinson",
+              "pos": "RB",
+              "pts": 0
+            },
+            {
+              "n": "Jacory Croskey-Merritt",
+              "pos": "RB",
+              "pts": 0
+            },
+            {
+              "n": "Jameson Williams",
+              "pos": "WR",
+              "pts": 0
+            },
+            {
+              "n": "Rashee Rice",
+              "pos": "WR",
+              "pts": 0
+            },
+            {
+              "n": "Isaiah Likely",
+              "pos": "TE",
+              "pts": 0
+            },
+            {
+              "n": "Travis Etienne Jr.",
+              "pos": "RB",
+              "pts": 0
+            },
+            {
+              "n": "Aaron Jones Sr.",
+              "pos": "RB",
+              "pts": 0
+            },
+            {
+              "n": "Chase McLaughlin",
+              "pos": "K",
+              "pts": 0
+            },
+            {
+              "n": "LAC",
+              "pos": "DEF",
+              "pts": 0
+            }
+          ],
+          "ab": [
+            {
+              "n": "Ryan Flournoy",
+              "pos": "WR",
+              "pts": 0
+            },
+            {
+              "n": "RJ Harvey",
+              "pos": "RB",
+              "pts": 0
+            },
+            {
+              "n": "Omar Cooper Jr.",
+              "pos": "WR",
+              "pts": 0
+            },
+            {
+              "n": "Dak Prescott",
+              "pos": "QB",
+              "pts": 0
+            },
+            {
+              "n": "Mike Gesicki",
+              "pos": "TE",
+              "pts": 0
+            },
+            {
+              "n": "Josh Jacobs",
+              "pos": "RB",
+              "pts": 0
+            },
+            {
+              "n": "Romeo Doubs",
+              "pos": "WR",
+              "pts": 0
+            },
+            {
+              "n": "Brian Robinson Jr.",
+              "pos": "RB",
+              "pts": 0
+            },
+            {
+              "n": "Josh Downs",
+              "pos": "WR",
+              "pts": 0
+            }
+          ],
+          "bb": [
+            {
+              "n": "Caleb Williams",
+              "pos": "QB",
+              "pts": 0
+            },
+            {
+              "n": "Ladd McConkey",
+              "pos": "WR",
+              "pts": 0
+            },
+            {
+              "n": "Terrance Ferguson",
+              "pos": "TE",
+              "pts": 0
+            },
+            {
+              "n": "Konata Mumpfield",
+              "pos": "WR",
+              "pts": 0
+            },
+            {
+              "n": "Derrick Henry",
+              "pos": "RB",
+              "pts": 0
+            },
+            {
+              "n": "Deebo Samuel Sr.",
+              "pos": "WR",
+              "pts": 0
+            },
+            {
+              "n": "Tyler Bass",
+              "pos": "K",
+              "pts": 0
+            }
+          ]
+        },
+        {
+          "week": 13,
+          "status": "live",
+          "phase": "regular",
+          "playoff": false,
+          "a": "joshjr11",
+          "b": "AlastairL",
+          "pa": 0,
+          "pb": 0,
+          "ap": {
+            "QB": 0,
+            "RB": 0,
+            "WR": 0,
+            "TE": 0,
+            "K": 0,
+            "DEF": 0
+          },
+          "bp": {
+            "QB": 0,
+            "RB": 0,
+            "WR": 0,
+            "TE": 0,
+            "K": 0,
+            "DEF": 0
+          },
+          "as": [
+            {
+              "n": "Trevor Lawrence",
+              "pos": "QB",
+              "pts": 0
+            },
+            {
+              "n": "Kenneth Walker III",
+              "pos": "RB",
+              "pts": 0
+            },
+            {
+              "n": "Bucky Irving",
+              "pos": "RB",
+              "pts": 0
+            },
+            {
+              "n": "Rome Odunze",
+              "pos": "WR",
+              "pts": 0
+            },
+            {
+              "n": "Ja'Marr Chase",
+              "pos": "WR",
+              "pts": 0
+            },
+            {
+              "n": "Harold Fannin Jr.",
+              "pos": "TE",
+              "pts": 0
+            },
+            {
+              "n": "Carnell Tate",
+              "pos": "WR",
+              "pts": 0
+            },
+            {
+              "n": "Drake London",
+              "pos": "WR",
+              "pts": 0
+            },
+            {
+              "n": "Ka'imi Fairbairn",
+              "pos": "K",
+              "pts": 0
+            },
+            {
+              "n": "TB",
+              "pos": "DEF",
+              "pts": 0
+            }
+          ],
+          "bs": [
+            {
+              "n": "Jayden Daniels",
+              "pos": "QB",
+              "pts": 0
+            },
+            {
+              "n": "Quinshon Judkins",
+              "pos": "RB",
+              "pts": 0
+            },
+            {
+              "n": "Christian McCaffrey",
+              "pos": "RB",
+              "pts": 0
+            },
+            {
+              "n": "Jaxon Smith-Njigba",
+              "pos": "WR",
+              "pts": 0
+            },
+            {
+              "n": "Malik Nabers",
+              "pos": "WR",
+              "pts": 0
+            },
+            {
+              "n": "Travis Kelce",
+              "pos": "TE",
+              "pts": 0
+            },
+            {
+              "n": "KC Concepcion Jr.",
+              "pos": "WR",
+              "pts": 0
+            },
+            {
+              "n": "Jordyn Tyson",
+              "pos": "WR",
+              "pts": 0
+            },
+            {
+              "n": "Cam Little",
+              "pos": "K",
+              "pts": 0
+            },
+            {
+              "n": "NYG",
+              "pos": "DEF",
+              "pts": 0
+            }
+          ],
+          "ab": [
+            {
+              "n": "Brock Bowers",
+              "pos": "TE",
+              "pts": 0
+            },
+            {
+              "n": "Jadarian Price",
+              "pos": "RB",
+              "pts": 0
+            },
+            {
+              "n": "Stefon Diggs",
+              "pos": "WR",
+              "pts": 0
+            },
+            {
+              "n": "Kenny Gainwell",
+              "pos": "RB",
+              "pts": 0
+            },
+            {
+              "n": "Javonte Williams",
+              "pos": "RB",
+              "pts": 0
+            }
+          ],
+          "bb": [
+            {
+              "n": "Jonathon Brooks",
+              "pos": "RB",
+              "pts": 0
+            },
+            {
+              "n": "Brian Thomas Jr.",
+              "pos": "WR",
+              "pts": 0
+            },
+            {
+              "n": "Bhayshul Tuten",
+              "pos": "RB",
+              "pts": 0
+            },
+            {
+              "n": "Colston Loveland",
+              "pos": "TE",
+              "pts": 0
+            },
+            {
+              "n": "Jeremiyah Love",
+              "pos": "RB",
+              "pts": 0
+            },
+            {
+              "n": "Caleb Douglas",
+              "pos": "WR",
+              "pts": 0
+            },
+            {
+              "n": "Antonio Williams",
+              "pos": "WR",
+              "pts": 0
+            },
+            {
+              "n": "Kaelon Black",
+              "pos": "RB",
+              "pts": 0
+            },
+            {
+              "n": "Lamar Jackson",
+              "pos": "QB",
+              "pts": 0
+            }
+          ]
+        },
+        {
+          "week": 13,
+          "status": "live",
+          "phase": "regular",
+          "playoff": false,
+          "a": "dpol",
+          "b": "drjkay",
+          "pa": 0,
+          "pb": 0,
+          "ap": {
+            "QB": 0,
+            "RB": 0,
+            "WR": 0,
+            "TE": 0,
+            "K": 0,
+            "DEF": 0
+          },
+          "bp": {
+            "QB": 0,
+            "RB": 0,
+            "WR": 0,
+            "TE": 0,
+            "K": 0,
+            "DEF": 0
+          },
+          "as": [
+            {
+              "n": "Jordan Love",
+              "pos": "QB",
+              "pts": 0
+            },
+            {
+              "n": "Jahmyr Gibbs",
+              "pos": "RB",
+              "pts": 0
+            },
+            {
               "n": "Chuba Hubbard",
               "pos": "RB",
               "pts": 0
             },
             {
+              "n": "Justin Jefferson",
+              "pos": "WR",
+              "pts": 0
+            },
+            {
+              "n": "George Pickens",
+              "pos": "WR",
+              "pts": 0
+            },
+            {
+              "n": "T.J. Hockenson",
+              "pos": "TE",
+              "pts": 0
+            },
+            {
+              "n": "Jaylen Warren",
+              "pos": "RB",
+              "pts": 0
+            },
+            {
+              "n": "DJ Moore",
+              "pos": "WR",
+              "pts": 0
+            },
+            {
+              "n": "Will Reichard",
+              "pos": "K",
+              "pts": 0
+            },
+            {
+              "n": "MIN",
+              "pos": "DEF",
+              "pts": 0
+            }
+          ],
+          "bs": [
+            {
+              "n": "Josh Allen",
+              "pos": "QB",
+              "pts": 0
+            },
+            {
+              "n": "Jonah Coleman",
+              "pos": "RB",
+              "pts": 0
+            },
+            {
+              "n": "D'Andre Swift",
+              "pos": "RB",
+              "pts": 0
+            },
+            {
+              "n": "Chris Olave",
+              "pos": "WR",
+              "pts": 0
+            },
+            {
+              "n": "Luther Burden III",
+              "pos": "WR",
+              "pts": 0
+            },
+            {
+              "n": "George Kittle",
+              "pos": "TE",
+              "pts": 0
+            },
+            {
+              "n": "Omarion Hampton",
+              "pos": "RB",
+              "pts": 0
+            },
+            {
+              "n": "Mike Evans",
+              "pos": "WR",
+              "pts": 0
+            },
+            {
+              "n": "Jason Sanders",
+              "pos": "K",
+              "pts": 0
+            },
+            {
+              "n": "WAS",
+              "pos": "DEF",
+              "pts": 0
+            }
+          ],
+          "ab": [
+            {
+              "n": "Emmett Johnson",
+              "pos": "RB",
+              "pts": 0
+            },
+            {
+              "n": "Patrick Mahomes",
+              "pos": "QB",
+              "pts": 0
+            },
+            {
+              "n": "Chase Brown",
+              "pos": "RB",
+              "pts": 0
+            },
+            {
               "n": "Parker Washington",
+              "pos": "WR",
+              "pts": 0
+            },
+            {
+              "n": "Tank Dell",
+              "pos": "WR",
+              "pts": 0
+            }
+          ],
+          "bb": [
+            {
+              "n": "Matthew Golden",
+              "pos": "WR",
+              "pts": 0
+            },
+            {
+              "n": "Kyle Monangai",
+              "pos": "RB",
+              "pts": 0
+            },
+            {
+              "n": "Denzel Boston",
+              "pos": "WR",
+              "pts": 0
+            },
+            {
+              "n": "Davante Adams",
+              "pos": "WR",
+              "pts": 0
+            },
+            {
+              "n": "Jonathan Taylor",
+              "pos": "RB",
+              "pts": 0
+            },
+            {
+              "n": "Garrett Wilson",
               "pos": "WR",
               "pts": 0
             }
@@ -49040,26 +49856,6 @@
       ],
       "byes": [],
       "schedule": [
-        {
-          "week": 13,
-          "a": "saulgoat",
-          "b": "sanfbe"
-        },
-        {
-          "week": 13,
-          "a": "benjlev",
-          "b": "GSac"
-        },
-        {
-          "week": 13,
-          "a": "joshjr11",
-          "b": "AlastairL"
-        },
-        {
-          "week": 13,
-          "a": "dpol",
-          "b": "drjkay"
-        },
         {
           "week": 14,
           "a": "GSac",
@@ -49084,6 +49880,6 @@
     }
   ],
   "meta": {
-    "generated": "2026-11-30T20:49:14.198Z"
+    "generated": "2026-12-02T05:23:12.646Z"
   }
 }

@@ -2240,87 +2240,87 @@
       "name": "Borehamwood",
       "champion": null,
       "complete": false,
-      "lastFinalWeek": 11,
-      "liveWeek": 12,
+      "lastFinalWeek": 12,
+      "liveWeek": 13,
       "standings": [
-        {
-          "manager": "GSac",
-          "team": "Jewish McCaffrey",
-          "wins": 7,
-          "losses": 4,
-          "ties": 0,
-          "pf": 1352.42,
-          "pa": 1316.14,
-          "high": 182.36
-        },
         {
           "manager": "joshjr11",
           "team": "Denver Brochos",
-          "wins": 6,
+          "wins": 7,
           "losses": 5,
           "ties": 0,
-          "pf": 1501.42,
-          "pa": 1477.7,
+          "pf": 1662.94,
+          "pa": 1616.16,
           "high": 185.48
-        },
-        {
-          "manager": "AlastairL",
-          "team": "Fourth and Goalda Meir",
-          "wins": 6,
-          "losses": 5,
-          "ties": 0,
-          "pf": 1442.84,
-          "pa": 1387.6,
-          "high": 164.7
         },
         {
           "manager": "drjkay",
           "team": "Lloyd of the Rings",
-          "wins": 6,
+          "wins": 7,
           "losses": 5,
           "ties": 0,
-          "pf": 1385.2,
-          "pa": 1384.72,
+          "pf": 1517.44,
+          "pa": 1491.02,
           "high": 151.46
         },
         {
           "manager": "sanfbe",
           "team": "Twinder Swindler",
-          "wins": 6,
+          "wins": 7,
           "losses": 5,
           "ties": 0,
-          "pf": 1314.8,
-          "pa": 1237.06,
-          "high": 150.5
+          "pf": 1491.44,
+          "pa": 1333.3,
+          "high": 176.64
+        },
+        {
+          "manager": "GSac",
+          "team": "Jewish McCaffrey",
+          "wins": 7,
+          "losses": 5,
+          "ties": 0,
+          "pf": 1458.72,
+          "pa": 1448.38,
+          "high": 182.36
         },
         {
           "manager": "saulgoat",
           "team": "A jeanty angle ",
-          "wins": 5,
+          "wins": 6,
           "losses": 6,
           "ties": 0,
-          "pf": 1415.18,
-          "pa": 1421.62,
+          "pf": 1555,
+          "pa": 1522.52,
           "high": 160.5
+        },
+        {
+          "manager": "AlastairL",
+          "team": "Fourth and Goalda Meir",
+          "wins": 6,
+          "losses": 6,
+          "ties": 0,
+          "pf": 1543.74,
+          "pa": 1527.42,
+          "high": 164.7
         },
         {
           "manager": "dpol",
           "team": "Plancey Neutral",
           "wins": 4,
-          "losses": 7,
+          "losses": 8,
           "ties": 0,
-          "pf": 1496.2,
-          "pa": 1563.16,
+          "pf": 1634.66,
+          "pa": 1724.68,
           "high": 218.12
         },
         {
           "manager": "benjlev",
           "team": "benjlev",
           "wins": 4,
-          "losses": 7,
+          "losses": 8,
           "ties": 0,
-          "pf": 1242.72,
-          "pa": 1362.78,
+          "pf": 1338.96,
+          "pa": 1539.42,
           "high": 148.58
         }
       ],
@@ -2767,67 +2767,87 @@
         },
         {
           "week": 12,
-          "status": "live",
+          "status": "final",
           "phase": "regular",
           "playoff": false,
           "a": "benjlev",
           "b": "sanfbe",
-          "pa": 68.64,
+          "pa": 96.24,
           "pb": 176.64
         },
         {
           "week": 12,
-          "status": "live",
+          "status": "final",
           "phase": "regular",
           "playoff": false,
           "a": "saulgoat",
           "b": "AlastairL",
-          "pa": 133.92,
+          "pa": 139.82,
           "pb": 100.9
         },
         {
           "week": 12,
-          "status": "live",
+          "status": "final",
           "phase": "regular",
           "playoff": false,
           "a": "drjkay",
           "b": "GSac",
           "pa": 132.24,
-          "pb": 104.3
+          "pb": 106.3
         },
         {
           "week": 12,
-          "status": "live",
+          "status": "final",
           "phase": "regular",
           "playoff": false,
           "a": "joshjr11",
           "b": "dpol",
-          "pa": 132.82,
+          "pa": 161.52,
           "pb": 138.46
+        },
+        {
+          "week": 13,
+          "status": "live",
+          "phase": "regular",
+          "playoff": false,
+          "a": "saulgoat",
+          "b": "sanfbe",
+          "pa": 0,
+          "pb": 0
+        },
+        {
+          "week": 13,
+          "status": "live",
+          "phase": "regular",
+          "playoff": false,
+          "a": "benjlev",
+          "b": "GSac",
+          "pa": 0,
+          "pb": 0
+        },
+        {
+          "week": 13,
+          "status": "live",
+          "phase": "regular",
+          "playoff": false,
+          "a": "joshjr11",
+          "b": "AlastairL",
+          "pa": 0,
+          "pb": 0
+        },
+        {
+          "week": 13,
+          "status": "live",
+          "phase": "regular",
+          "playoff": false,
+          "a": "dpol",
+          "b": "drjkay",
+          "pa": 0,
+          "pb": 0
         }
       ],
       "byes": [],
       "schedule": [
-        {
-          "week": 13,
-          "a": "saulgoat",
-          "b": "sanfbe"
-        },
-        {
-          "week": 13,
-          "a": "benjlev",
-          "b": "GSac"
-        },
-        {
-          "week": 13,
-          "a": "joshjr11",
-          "b": "AlastairL"
-        },
-        {
-          "week": 13,
-          "a": "dpol",
-          "b": "drjkay"
-        },
         {
           "week": 14,
           "a": "GSac",
@@ -2852,6 +2872,6 @@
     }
   ],
   "meta": {
-    "generated": "2026-11-30T20:49:14.207Z"
+    "generated": "2026-12-02T05:23:12.655Z"
   }
 }
