@@ -49074,7 +49074,7 @@
               "pts": 0
             },
             {
-              "n": "Cam Skattebo",
+              "n": "Blake Corum",
               "pos": "RB",
               "pts": 0
             },
@@ -49136,7 +49136,7 @@
               "pts": 0
             },
             {
-              "n": "Zay Flowers",
+              "n": "Christian Watson",
               "pos": "WR",
               "pts": 0
             },
@@ -49156,7 +49156,7 @@
               "pts": 0
             },
             {
-              "n": "Christian Watson",
+              "n": "Zay Flowers",
               "pos": "WR",
               "pts": 0
             },
@@ -49178,7 +49178,7 @@
               "pts": 0
             },
             {
-              "n": "Blake Corum",
+              "n": "Cam Skattebo",
               "pos": "RB",
               "pts": 0
             },
@@ -49210,18 +49210,13 @@
           ],
           "bb": [
             {
+              "n": "Joe Milton",
+              "pos": "QB",
+              "pts": 0
+            },
+            {
               "n": "Adonai Mitchell",
               "pos": "WR",
-              "pts": 0
-            },
-            {
-              "n": "Jalen Coker",
-              "pos": "WR",
-              "pts": 0
-            },
-            {
-              "n": "Kirk Cousins",
-              "pos": "QB",
               "pts": 0
             },
             {
@@ -49231,6 +49226,11 @@
             },
             {
               "n": "Darren Waller",
+              "pos": "TE",
+              "pts": 0
+            },
+            {
+              "n": "Dalton Schultz",
               "pos": "TE",
               "pts": 0
             },
@@ -49365,12 +49365,12 @@
               "pts": 0
             },
             {
-              "n": "Chase McLaughlin",
+              "n": "Tyler Bass",
               "pos": "K",
               "pts": 0
             },
             {
-              "n": "LAC",
+              "n": "SF",
               "pos": "DEF",
               "pts": 0
             }
@@ -49454,8 +49454,8 @@
               "pts": 0
             },
             {
-              "n": "Tyler Bass",
-              "pos": "K",
+              "n": "Jakobi Meyers",
+              "pos": "WR",
               "pts": 0
             }
           ]
@@ -49584,7 +49584,7 @@
               "pts": 0
             },
             {
-              "n": "NYG",
+              "n": "PHI",
               "pos": "DEF",
               "pts": 0
             }
@@ -49601,30 +49601,35 @@
               "pts": 0
             },
             {
-              "n": "Stefon Diggs",
+              "n": "Josh Cameron",
               "pos": "WR",
               "pts": 0
             },
             {
-              "n": "Kenny Gainwell",
-              "pos": "RB",
+              "n": "Stefon Diggs",
+              "pos": "WR",
               "pts": 0
             },
             {
               "n": "Javonte Williams",
               "pos": "RB",
               "pts": 0
+            },
+            {
+              "n": "Tyler Allgeier",
+              "pos": "RB",
+              "pts": 0
             }
           ],
           "bb": [
             {
-              "n": "Jonathon Brooks",
+              "n": "Will Shipley",
               "pos": "RB",
               "pts": 0
             },
             {
-              "n": "Brian Thomas Jr.",
-              "pos": "WR",
+              "n": "Jonathon Brooks",
+              "pos": "RB",
               "pts": 0
             },
             {
@@ -49644,11 +49649,6 @@
             },
             {
               "n": "Caleb Douglas",
-              "pos": "WR",
-              "pts": 0
-            },
-            {
-              "n": "Antonio Williams",
               "pos": "WR",
               "pts": 0
             },
@@ -49773,8 +49773,8 @@
               "pts": 0
             },
             {
-              "n": "Omarion Hampton",
-              "pos": "RB",
+              "n": "Matthew Golden",
+              "pos": "WR",
               "pts": 0
             },
             {
@@ -49783,12 +49783,12 @@
               "pts": 0
             },
             {
-              "n": "Jason Sanders",
+              "n": "Chris Boswell",
               "pos": "K",
               "pts": 0
             },
             {
-              "n": "WAS",
+              "n": "PIT",
               "pos": "DEF",
               "pts": 0
             }
@@ -49822,8 +49822,8 @@
           ],
           "bb": [
             {
-              "n": "Matthew Golden",
-              "pos": "WR",
+              "n": "Omarion Hampton",
+              "pos": "RB",
               "pts": 0
             },
             {
@@ -49839,6 +49839,11 @@
             {
               "n": "Davante Adams",
               "pos": "WR",
+              "pts": 0
+            },
+            {
+              "n": "Jason Sanders",
+              "pos": "K",
               "pts": 0
             },
             {
@@ -49880,6 +49885,6 @@
     }
   ],
   "meta": {
-    "generated": "2026-12-02T05:23:12.646Z"
+    "generated": "2026-12-03T09:48:46.565Z"
   }
 }
