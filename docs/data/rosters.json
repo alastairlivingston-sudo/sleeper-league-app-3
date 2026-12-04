@@ -16,6 +16,11 @@
       "pos": "WR"
     },
     {
+      "id": "11646",
+      "name": "Jalen Coker",
+      "pos": "WR"
+    },
+    {
       "id": "12506",
       "name": "Harold Fannin Jr.",
       "pos": "TE"
@@ -29,11 +34,6 @@
       "id": "13286",
       "name": "Jadarian Price",
       "pos": "RB"
-    },
-    {
-      "id": "13394",
-      "name": "Josh Cameron",
-      "pos": "WR"
     },
     {
       "id": "2449",
@@ -635,11 +635,6 @@
       "pos": "K"
     },
     {
-      "id": "2505",
-      "name": "Darren Waller",
-      "pos": "TE"
-    },
-    {
       "id": "5001",
       "name": "Dalton Schultz",
       "pos": "TE"
@@ -678,6 +673,11 @@
       "id": "8167",
       "name": "Christian Watson",
       "pos": "WR"
+    },
+    {
+      "id": "8408",
+      "name": "Jordan Mason",
+      "pos": "RB"
     },
     {
       "id": "9226",
