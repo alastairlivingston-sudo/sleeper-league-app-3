@@ -31,9 +31,9 @@
       "pos": "WR"
     },
     {
-      "id": "13286",
-      "name": "Jadarian Price",
-      "pos": "RB"
+      "id": "13394",
+      "name": "Josh Cameron",
+      "pos": "WR"
     },
     {
       "id": "2449",
@@ -83,11 +83,6 @@
   ],
   "benjlev (@benjlev)": [
     {
-      "id": "11783",
-      "name": "Ryan Flournoy",
-      "pos": "WR"
-    },
-    {
       "id": "12489",
       "name": "RJ Harvey",
       "pos": "RB"
@@ -121,11 +116,6 @@
       "id": "4866",
       "name": "Saquon Barkley",
       "pos": "RB"
-    },
-    {
-      "id": "4993",
-      "name": "Mike Gesicki",
-      "pos": "TE"
     },
     {
       "id": "5850",
@@ -183,6 +173,11 @@
       "id": "11792",
       "name": "Will Reichard",
       "pos": "K"
+    },
+    {
+      "id": "13285",
+      "name": "Malachi Fields",
+      "pos": "WR"
     },
     {
       "id": "13337",
@@ -245,11 +240,6 @@
       "pos": "WR"
     },
     {
-      "id": "9502",
-      "name": "Tank Dell",
-      "pos": "WR"
-    },
-    {
       "id": "MIN",
       "name": "Minnesota Vikings",
       "pos": "DEF"
@@ -302,11 +292,6 @@
       "pos": "WR"
     },
     {
-      "id": "12545",
-      "name": "Tyler Shough",
-      "pos": "QB"
-    },
-    {
       "id": "3163",
       "name": "Jared Goff",
       "pos": "QB"
@@ -314,6 +299,11 @@
     {
       "id": "5892",
       "name": "David Montgomery",
+      "pos": "RB"
+    },
+    {
+      "id": "6130",
+      "name": "Devin Singletary",
       "pos": "RB"
     },
     {
@@ -441,14 +431,14 @@
       "pos": "QB"
     },
     {
-      "id": "11577",
-      "name": "Will Shipley",
-      "pos": "RB"
-    },
-    {
       "id": "11583",
       "name": "Jonathon Brooks",
       "pos": "RB"
+    },
+    {
+      "id": "11628",
+      "name": "Marvin Harrison Jr.",
+      "pos": "WR"
     },
     {
       "id": "11632",

@@ -49084,7 +49084,7 @@
               "pts": 0
             },
             {
-              "n": "Tee Higgins",
+              "n": "DeVonta Smith",
               "pos": "WR",
               "pts": 0
             },
@@ -49099,7 +49099,7 @@
               "pts": 0
             },
             {
-              "n": "DeVonta Smith",
+              "n": "Tee Higgins",
               "pos": "WR",
               "pts": 0
             },
@@ -49156,8 +49156,8 @@
               "pts": 0
             },
             {
-              "n": "Zay Flowers",
-              "pos": "WR",
+              "n": "Jordan Mason",
+              "pos": "RB",
               "pts": 0
             },
             {
@@ -49193,12 +49193,12 @@
               "pts": 0
             },
             {
-              "n": "Tyler Shough",
-              "pos": "QB",
+              "n": "David Montgomery",
+              "pos": "RB",
               "pts": 0
             },
             {
-              "n": "David Montgomery",
+              "n": "Devin Singletary",
               "pos": "RB",
               "pts": 0
             },
@@ -49235,13 +49235,13 @@
               "pts": 0
             },
             {
-              "n": "Jordan Mason",
+              "n": "De'Von Achane",
               "pos": "RB",
               "pts": 0
             },
             {
-              "n": "De'Von Achane",
-              "pos": "RB",
+              "n": "Zay Flowers",
+              "pos": "WR",
               "pts": 0
             }
           ]
@@ -49382,11 +49382,6 @@
               "pts": 12.6
             },
             {
-              "n": "Ryan Flournoy",
-              "pos": "WR",
-              "pts": 0
-            },
-            {
               "n": "RJ Harvey",
               "pos": "RB",
               "pts": 0
@@ -49399,11 +49394,6 @@
             {
               "n": "Dak Prescott",
               "pos": "QB",
-              "pts": 0
-            },
-            {
-              "n": "Mike Gesicki",
-              "pos": "TE",
               "pts": 0
             },
             {
@@ -49502,7 +49492,7 @@
               "pts": 0
             },
             {
-              "n": "Rome Odunze",
+              "n": "Drake London",
               "pos": "WR",
               "pts": 0
             },
@@ -49522,8 +49512,8 @@
               "pts": 0
             },
             {
-              "n": "Drake London",
-              "pos": "WR",
+              "n": "Javonte Williams",
+              "pos": "RB",
               "pts": 0
             },
             {
@@ -49569,7 +49559,7 @@
               "pts": 0
             },
             {
-              "n": "KC Concepcion Jr.",
+              "n": "Caleb Douglas",
               "pos": "WR",
               "pts": 0
             },
@@ -49596,23 +49586,23 @@
               "pts": 0
             },
             {
+              "n": "Rome Odunze",
+              "pos": "WR",
+              "pts": 0
+            },
+            {
               "n": "Jalen Coker",
               "pos": "WR",
               "pts": 0
             },
             {
-              "n": "Jadarian Price",
-              "pos": "RB",
+              "n": "Josh Cameron",
+              "pos": "WR",
               "pts": 0
             },
             {
               "n": "Stefon Diggs",
               "pos": "WR",
-              "pts": 0
-            },
-            {
-              "n": "Javonte Williams",
-              "pos": "RB",
               "pts": 0
             },
             {
@@ -49623,13 +49613,13 @@
           ],
           "bb": [
             {
-              "n": "Will Shipley",
+              "n": "Jonathon Brooks",
               "pos": "RB",
               "pts": 0
             },
             {
-              "n": "Jonathon Brooks",
-              "pos": "RB",
+              "n": "Marvin Harrison Jr.",
+              "pos": "WR",
               "pts": 0
             },
             {
@@ -49648,7 +49638,7 @@
               "pts": 0
             },
             {
-              "n": "Caleb Douglas",
+              "n": "KC Concepcion Jr.",
               "pos": "WR",
               "pts": 0
             },
@@ -49805,17 +49795,17 @@
               "pts": 4.5
             },
             {
+              "n": "Malachi Fields",
+              "pos": "WR",
+              "pts": 0
+            },
+            {
               "n": "Chase Brown",
               "pos": "RB",
               "pts": 0
             },
             {
               "n": "Parker Washington",
-              "pos": "WR",
-              "pts": 0
-            },
-            {
-              "n": "Tank Dell",
               "pos": "WR",
               "pts": 0
             }
@@ -49885,6 +49875,6 @@
     }
   ],
   "meta": {
-    "generated": "2026-12-05T16:48:22.856Z"
+    "generated": "2026-12-06T16:48:43.284Z"
   }
 }
