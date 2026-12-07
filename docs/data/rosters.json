@@ -262,6 +262,11 @@
       "pos": "TE"
     },
     {
+      "id": "11435",
+      "name": "Emanuel Wilson",
+      "pos": "RB"
+    },
+    {
       "id": "11533",
       "name": "Brandon Aubrey",
       "pos": "K"
@@ -285,11 +290,6 @@
       "id": "12527",
       "name": "Ashton Jeanty",
       "pos": "RB"
-    },
-    {
-      "id": "12540",
-      "name": "Chimere Dike",
-      "pos": "WR"
     },
     {
       "id": "3163",
@@ -436,11 +436,6 @@
       "pos": "RB"
     },
     {
-      "id": "11628",
-      "name": "Marvin Harrison Jr.",
-      "pos": "WR"
-    },
-    {
       "id": "11632",
       "name": "Malik Nabers",
       "pos": "WR"
@@ -494,6 +489,11 @@
       "id": "1466",
       "name": "Travis Kelce",
       "pos": "TE"
+    },
+    {
+      "id": "2747",
+      "name": "Jason Myers",
+      "pos": "K"
     },
     {
       "id": "4034",
