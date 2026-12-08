@@ -1,86 +1,86 @@
 {
   "league": "Borehamwood",
   "season": "2026",
-  "throughWeek": 12,
+  "throughWeek": 13,
   "standings": [
     {
       "manager": "joshjr11",
       "team": "Denver Brochos",
-      "wins": 7,
+      "wins": 8,
       "losses": 5,
       "ties": 0,
-      "pf": 1662.94,
-      "pa": 1616.16,
+      "pf": 1810.4,
+      "pa": 1699.66,
+      "streak": 0
+    },
+    {
+      "manager": "GSac",
+      "team": "Jewish McCaffrey",
+      "wins": 8,
+      "losses": 5,
+      "ties": 0,
+      "pf": 1578.54,
+      "pa": 1554.42,
+      "streak": 0
+    },
+    {
+      "manager": "saulgoat",
+      "team": "A jeanty angle ",
+      "wins": 7,
+      "losses": 6,
+      "ties": 0,
+      "pf": 1664.32,
+      "pa": 1629.24,
       "streak": 0
     },
     {
       "manager": "drjkay",
       "team": "Lloyd of the Rings",
       "wins": 7,
-      "losses": 5,
+      "losses": 6,
       "ties": 0,
-      "pf": 1517.44,
-      "pa": 1491.02,
+      "pf": 1624.32,
+      "pa": 1629.38,
       "streak": 0
     },
     {
       "manager": "sanfbe",
       "team": "Twinder Swindler",
       "wins": 7,
-      "losses": 5,
-      "ties": 0,
-      "pf": 1491.44,
-      "pa": 1333.3,
-      "streak": 0
-    },
-    {
-      "manager": "GSac",
-      "team": "Jewish McCaffrey",
-      "wins": 7,
-      "losses": 5,
-      "ties": 0,
-      "pf": 1458.72,
-      "pa": 1448.38,
-      "streak": 0
-    },
-    {
-      "manager": "saulgoat",
-      "team": "A jeanty angle ",
-      "wins": 6,
       "losses": 6,
       "ties": 0,
-      "pf": 1555,
-      "pa": 1522.52,
+      "pf": 1598.16,
+      "pa": 1442.62,
       "streak": 0
     },
     {
       "manager": "AlastairL",
       "team": "Fourth and Goalda Meir",
       "wins": 6,
-      "losses": 6,
+      "losses": 7,
       "ties": 0,
-      "pf": 1543.74,
-      "pa": 1527.42,
+      "pf": 1627.24,
+      "pa": 1674.88,
       "streak": 0
     },
     {
       "manager": "dpol",
       "team": "Plancey Neutral",
-      "wins": 4,
+      "wins": 5,
       "losses": 8,
       "ties": 0,
-      "pf": 1634.66,
-      "pa": 1724.68,
+      "pf": 1773.02,
+      "pa": 1831.56,
       "streak": 0
     },
     {
       "manager": "benjlev",
       "team": "benjlev",
       "wins": 4,
-      "losses": 8,
+      "losses": 9,
       "ties": 0,
-      "pf": 1338.96,
-      "pa": 1539.42,
+      "pf": 1445,
+      "pa": 1659.24,
       "streak": 0
     }
   ],
@@ -117,10 +117,10 @@
         "pa": 344.88
       },
       "AlastairL": {
-        "wins": 0,
+        "wins": 1,
         "losses": 1,
-        "pf": 111.58,
-        "pa": 164.7
+        "pf": 259.04,
+        "pa": 248.2
       },
       "saulgoat": {
         "wins": 0,
@@ -162,9 +162,9 @@
       },
       "saulgoat": {
         "wins": 0,
-        "losses": 1,
-        "pf": 87.38,
-        "pa": 95.74
+        "losses": 2,
+        "pf": 194.1,
+        "pa": 205.06
       },
       "GSac": {
         "wins": 1,
@@ -205,10 +205,10 @@
         "pa": 298.66
       },
       "drjkay": {
-        "wins": 0,
+        "wins": 1,
         "losses": 1,
-        "pf": 105.14,
-        "pa": 137.2
+        "pf": 243.5,
+        "pa": 244.08
       },
       "benjlev": {
         "wins": 0,
@@ -249,10 +249,10 @@
         "pa": 269.64
       },
       "benjlev": {
-        "wins": 1,
+        "wins": 2,
         "losses": 0,
-        "pf": 111.56,
-        "pa": 87.02
+        "pf": 231.38,
+        "pa": 193.06
       },
       "sanfbe": {
         "wins": 0,
@@ -293,10 +293,10 @@
         "pa": 252.46
       },
       "sanfbe": {
-        "wins": 1,
+        "wins": 2,
         "losses": 0,
-        "pf": 95.74,
-        "pa": 87.38
+        "pf": 205.06,
+        "pa": 194.1
       },
       "joshjr11": {
         "wins": 1,
@@ -338,9 +338,9 @@
       },
       "dpol": {
         "wins": 1,
-        "losses": 0,
-        "pf": 137.2,
-        "pa": 105.14
+        "losses": 1,
+        "pf": 244.08,
+        "pa": 243.5
       },
       "AlastairL": {
         "wins": 0,
@@ -382,9 +382,9 @@
       },
       "GSac": {
         "wins": 0,
-        "losses": 1,
-        "pf": 87.02,
-        "pa": 111.56
+        "losses": 2,
+        "pf": 193.06,
+        "pa": 231.38
       },
       "dpol": {
         "wins": 1,
@@ -426,9 +426,9 @@
       },
       "joshjr11": {
         "wins": 1,
-        "losses": 0,
-        "pf": 164.7,
-        "pa": 111.58
+        "losses": 1,
+        "pf": 248.2,
+        "pa": 259.04
       },
       "drjkay": {
         "wins": 1,
@@ -1062,6 +1062,6 @@
     }
   },
   "meta": {
-    "generated": "2026-12-07T21:24:20.473Z"
+    "generated": "2026-12-08T20:00:22.180Z"
   }
 }
