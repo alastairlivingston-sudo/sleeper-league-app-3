@@ -21,6 +21,11 @@
       "pos": "WR"
     },
     {
+      "id": "11729",
+      "name": "Sione Vaki",
+      "pos": "RB"
+    },
+    {
       "id": "12506",
       "name": "Harold Fannin Jr.",
       "pos": "TE"
@@ -28,11 +33,6 @@
     {
       "id": "13279",
       "name": "Carnell Tate",
-      "pos": "WR"
-    },
-    {
-      "id": "13394",
-      "name": "Josh Cameron",
       "pos": "WR"
     },
     {
@@ -339,6 +339,11 @@
   ],
   "Lloyd of the Rings (@drjkay)": [
     {
+      "id": "12492",
+      "name": "Pat Bryant",
+      "pos": "WR"
+    },
+    {
       "id": "12501",
       "name": "Matthew Golden",
       "pos": "WR"
@@ -362,11 +367,6 @@
       "id": "13345",
       "name": "Jonah Coleman",
       "pos": "RB"
-    },
-    {
-      "id": "13346",
-      "name": "Denzel Boston",
-      "pos": "WR"
     },
     {
       "id": "1945",
@@ -419,22 +419,12 @@
       "pos": "WR"
     },
     {
-      "id": "PIT",
-      "name": "Pittsburgh Steelers",
+      "id": "CLE",
+      "name": "Cleveland Browns",
       "pos": "DEF"
     }
   ],
   "Fourth and Goalda Meir (@AlastairL)": [
-    {
-      "id": "11566",
-      "name": "Jayden Daniels",
-      "pos": "QB"
-    },
-    {
-      "id": "11583",
-      "name": "Jonathon Brooks",
-      "pos": "RB"
-    },
     {
       "id": "11632",
       "name": "Malik Nabers",
@@ -459,6 +449,16 @@
       "id": "12517",
       "name": "Colston Loveland",
       "pos": "TE"
+    },
+    {
+      "id": "12518",
+      "name": "Tyler Warren",
+      "pos": "TE"
+    },
+    {
+      "id": "12522",
+      "name": "Cam Ward",
+      "pos": "QB"
     },
     {
       "id": "13281",
@@ -491,11 +491,6 @@
       "pos": "TE"
     },
     {
-      "id": "2747",
-      "name": "Jason Myers",
-      "pos": "K"
-    },
-    {
       "id": "4034",
       "name": "Christian McCaffrey",
       "pos": "RB"
@@ -506,13 +501,18 @@
       "pos": "QB"
     },
     {
+      "id": "9228",
+      "name": "Bryce Young",
+      "pos": "QB"
+    },
+    {
       "id": "9488",
       "name": "Jaxon Smith-Njigba",
       "pos": "WR"
     },
     {
-      "id": "PHI",
-      "name": "Philadelphia Eagles",
+      "id": "CHI",
+      "name": "Chicago Bears",
       "pos": "DEF"
     }
   ],
