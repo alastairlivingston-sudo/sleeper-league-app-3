@@ -49947,12 +49947,12 @@
               "pts": 0
             },
             {
-              "n": "James Cook III",
+              "n": "Rhamondre Stevenson",
               "pos": "RB",
               "pts": 0
             },
             {
-              "n": "Christian Watson",
+              "n": "Zay Flowers",
               "pos": "WR",
               "pts": 0
             },
@@ -49967,13 +49967,13 @@
               "pts": 0
             },
             {
-              "n": "Rhamondre Stevenson",
+              "n": "Jordan Mason",
               "pos": "RB",
               "pts": 0
             },
             {
-              "n": "Zay Flowers",
-              "pos": "WR",
+              "n": "Jahmyr Gibbs",
+              "pos": "RB",
               "pts": 0
             },
             {
@@ -50036,13 +50036,13 @@
               "pts": 0
             },
             {
-              "n": "Drew Stevens",
-              "pos": "K",
+              "n": "Devaughn Vele",
+              "pos": "WR",
               "pts": 0
             },
             {
-              "n": "Jaylen Waddle",
-              "pos": "WR",
+              "n": "Drew Stevens",
+              "pos": "K",
               "pts": 0
             },
             {
@@ -50051,8 +50051,8 @@
               "pts": 0
             },
             {
-              "n": "Jordan Mason",
-              "pos": "RB",
+              "n": "George Pickens",
+              "pos": "WR",
               "pts": 0
             },
             {
@@ -50161,7 +50161,7 @@
               "pts": 0
             },
             {
-              "n": "CeeDee Lamb",
+              "n": "Tee Higgins",
               "pos": "WR",
               "pts": 0
             },
@@ -50171,12 +50171,7 @@
               "pts": 0
             },
             {
-              "n": "Tee Higgins",
-              "pos": "WR",
-              "pts": 0
-            },
-            {
-              "n": "Ollie Gordon II",
+              "n": "Ashton Jeanty",
               "pos": "RB",
               "pts": 0
             },
@@ -50198,7 +50193,7 @@
               "pts": 0
             },
             {
-              "n": "Sione Vaki",
+              "n": "Woody Marks",
               "pos": "RB",
               "pts": 0
             },
@@ -50208,8 +50203,8 @@
               "pts": 0
             },
             {
-              "n": "Stefon Diggs",
-              "pos": "WR",
+              "n": "Emmett Johnson",
+              "pos": "RB",
               "pts": 0
             },
             {
@@ -50240,7 +50235,7 @@
               "pts": 0
             },
             {
-              "n": "Ashton Jeanty",
+              "n": "Ollie Gordon II",
               "pos": "RB",
               "pts": 0
             },
@@ -50252,6 +50247,11 @@
             {
               "n": "Devin Singletary",
               "pos": "RB",
+              "pts": 0
+            },
+            {
+              "n": "CeeDee Lamb",
+              "pos": "WR",
               "pts": 0
             },
             {
@@ -50345,7 +50345,7 @@
               "pts": 0
             },
             {
-              "n": "Jahmyr Gibbs",
+              "n": "James Cook III",
               "pos": "RB",
               "pts": 0
             },
@@ -50370,8 +50370,8 @@
               "pts": 0
             },
             {
-              "n": "Jaylen Warren",
-              "pos": "RB",
+              "n": "Christian Watson",
+              "pos": "WR",
               "pts": 0
             },
             {
@@ -50429,13 +50429,13 @@
           ],
           "bb": [
             {
-              "n": "Malachi Fields",
-              "pos": "WR",
+              "n": "Sione Vaki",
+              "pos": "RB",
               "pts": 0
             },
             {
-              "n": "Emmett Johnson",
-              "pos": "RB",
+              "n": "Malachi Fields",
+              "pos": "WR",
               "pts": 0
             },
             {
@@ -50444,8 +50444,8 @@
               "pts": 0
             },
             {
-              "n": "George Pickens",
-              "pos": "WR",
+              "n": "Jaylen Warren",
+              "pos": "RB",
               "pts": 0
             },
             {
@@ -50469,7 +50469,8 @@
             "RB": 0,
             "WR": 0,
             "TE": 0,
-            "K": 0
+            "K": 0,
+            "DEF": 0
           },
           "bp": {
             "QB": 0,
@@ -50521,8 +50522,13 @@
               "pts": 0
             },
             {
-              "n": "Chris Boswell",
+              "n": "Jason Sanders",
               "pos": "K",
+              "pts": 0
+            },
+            {
+              "n": "CLE",
+              "pos": "DEF",
               "pts": 0
             }
           ],
@@ -50548,7 +50554,7 @@
               "pts": 0
             },
             {
-              "n": "Malik Nabers",
+              "n": "KC Concepcion Jr.",
               "pos": "WR",
               "pts": 0
             },
@@ -50563,7 +50569,7 @@
               "pts": 0
             },
             {
-              "n": "KC Concepcion Jr.",
+              "n": "Malik Nabers",
               "pos": "WR",
               "pts": 0
             },
@@ -50595,6 +50601,11 @@
               "pts": 0
             },
             {
+              "n": "Chris Boswell",
+              "pos": "K",
+              "pts": 0
+            },
+            {
               "n": "Davante Adams",
               "pos": "WR",
               "pts": 0
@@ -50605,17 +50616,17 @@
               "pts": 0
             },
             {
-              "n": "Jason Sanders",
-              "pos": "K",
-              "pts": 0
-            },
-            {
               "n": "Garrett Wilson",
               "pos": "WR",
               "pts": 0
             }
           ],
           "bb": [
+            {
+              "n": "Kirk Cousins",
+              "pos": "QB",
+              "pts": 0
+            },
             {
               "n": "Colston Loveland",
               "pos": "TE",
@@ -50650,11 +50661,6 @@
               "n": "Lamar Jackson",
               "pos": "QB",
               "pts": 0
-            },
-            {
-              "n": "Bryce Young",
-              "pos": "QB",
-              "pts": 0
             }
           ]
         }
@@ -50664,6 +50670,6 @@
     }
   ],
   "meta": {
-    "generated": "2026-12-09T23:04:23.196Z"
+    "generated": "2026-12-11T01:04:43.252Z"
   }
 }

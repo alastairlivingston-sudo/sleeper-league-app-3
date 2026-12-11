@@ -21,8 +21,8 @@
       "pos": "WR"
     },
     {
-      "id": "11729",
-      "name": "Sione Vaki",
+      "id": "12474",
+      "name": "Woody Marks",
       "pos": "RB"
     },
     {
@@ -36,9 +36,9 @@
       "pos": "WR"
     },
     {
-      "id": "2449",
-      "name": "Stefon Diggs",
-      "pos": "WR"
+      "id": "13337",
+      "name": "Emmett Johnson",
+      "pos": "RB"
     },
     {
       "id": "3451",
@@ -170,6 +170,11 @@
   ],
   "Plancey Neutral (@dpol)": [
     {
+      "id": "11729",
+      "name": "Sione Vaki",
+      "pos": "RB"
+    },
+    {
       "id": "11792",
       "name": "Will Reichard",
       "pos": "K"
@@ -178,11 +183,6 @@
       "id": "13285",
       "name": "Malachi Fields",
       "pos": "WR"
-    },
-    {
-      "id": "13337",
-      "name": "Emmett Johnson",
-      "pos": "RB"
     },
     {
       "id": "4046",
@@ -215,18 +215,18 @@
       "pos": "RB"
     },
     {
-      "id": "8137",
-      "name": "George Pickens",
+      "id": "8138",
+      "name": "James Cook III",
+      "pos": "RB"
+    },
+    {
+      "id": "8167",
+      "name": "Christian Watson",
       "pos": "WR"
     },
     {
       "id": "8228",
       "name": "Jaylen Warren",
-      "pos": "RB"
-    },
-    {
-      "id": "9221",
-      "name": "Jahmyr Gibbs",
       "pos": "RB"
     },
     {
@@ -431,6 +431,11 @@
       "pos": "WR"
     },
     {
+      "id": "1166",
+      "name": "Kirk Cousins",
+      "pos": "QB"
+    },
+    {
       "id": "11786",
       "name": "Cam Little",
       "pos": "K"
@@ -498,11 +503,6 @@
     {
       "id": "4881",
       "name": "Lamar Jackson",
-      "pos": "QB"
-    },
-    {
-      "id": "9228",
-      "name": "Bryce Young",
       "pos": "QB"
     },
     {
@@ -615,6 +615,11 @@
       "pos": "WR"
     },
     {
+      "id": "11834",
+      "name": "Devaughn Vele",
+      "pos": "WR"
+    },
+    {
       "id": "12185",
       "name": "Spencer Shrader",
       "pos": "K"
@@ -635,11 +640,6 @@
       "pos": "RB"
     },
     {
-      "id": "7526",
-      "name": "Jaylen Waddle",
-      "pos": "WR"
-    },
-    {
       "id": "7569",
       "name": "Nico Collins",
       "pos": "WR"
@@ -655,18 +655,18 @@
       "pos": "TE"
     },
     {
-      "id": "8138",
-      "name": "James Cook III",
-      "pos": "RB"
-    },
-    {
-      "id": "8167",
-      "name": "Christian Watson",
+      "id": "8137",
+      "name": "George Pickens",
       "pos": "WR"
     },
     {
       "id": "8408",
       "name": "Jordan Mason",
+      "pos": "RB"
+    },
+    {
+      "id": "9221",
+      "name": "Jahmyr Gibbs",
       "pos": "RB"
     },
     {

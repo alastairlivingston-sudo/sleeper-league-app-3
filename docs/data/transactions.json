@@ -589,5 +589,49 @@
         "pos": "WR"
       }
     ]
+  },
+  {
+    "season": "2026",
+    "week": 14,
+    "managerA": "dpol",
+    "managerB": "sanfbe",
+    "aReceives": [
+      {
+        "name": "James Cook III",
+        "pos": "RB"
+      },
+      {
+        "name": "Christian Watson",
+        "pos": "WR"
+      }
+    ],
+    "bReceives": [
+      {
+        "name": "George Pickens",
+        "pos": "WR"
+      },
+      {
+        "name": "Jahmyr Gibbs",
+        "pos": "RB"
+      }
+    ]
+  },
+  {
+    "season": "2026",
+    "week": 14,
+    "managerA": "joshjr11",
+    "managerB": "dpol",
+    "aReceives": [
+      {
+        "name": "Emmett Johnson",
+        "pos": "RB"
+      }
+    ],
+    "bReceives": [
+      {
+        "name": "Sione Vaki",
+        "pos": "RB"
+      }
+    ]
   }
 ]
