@@ -49865,11 +49865,11 @@
           "playoff": false,
           "a": "GSac",
           "b": "sanfbe",
-          "pa": 0,
-          "pb": 0,
+          "pa": 8.2,
+          "pb": 16,
           "ap": {
             "QB": 0,
-            "RB": 0,
+            "RB": 8.2,
             "WR": 0,
             "TE": 0,
             "K": 0,
@@ -49877,13 +49877,18 @@
           },
           "bp": {
             "QB": 0,
-            "RB": 0,
+            "RB": 16,
             "WR": 0,
             "TE": 0,
             "K": 0,
             "DEF": 0
           },
           "as": [
+            {
+              "n": "Aaron Jones Sr.",
+              "pos": "RB",
+              "pts": 8.2
+            },
             {
               "n": "Brock Purdy",
               "pos": "QB",
@@ -49920,11 +49925,6 @@
               "pts": 0
             },
             {
-              "n": "Aaron Jones Sr.",
-              "pos": "RB",
-              "pts": 0
-            },
-            {
               "n": "Tyler Bass",
               "pos": "K",
               "pts": 0
@@ -49937,17 +49937,22 @@
           ],
           "bs": [
             {
+              "n": "Jordan Mason",
+              "pos": "RB",
+              "pts": 10.5
+            },
+            {
+              "n": "Rhamondre Stevenson",
+              "pos": "RB",
+              "pts": 5.5
+            },
+            {
               "n": "C.J. Stroud",
               "pos": "QB",
               "pts": 0
             },
             {
               "n": "Tony Pollard",
-              "pos": "RB",
-              "pts": 0
-            },
-            {
-              "n": "Rhamondre Stevenson",
               "pos": "RB",
               "pts": 0
             },
@@ -49964,11 +49969,6 @@
             {
               "n": "Dalton Schultz",
               "pos": "TE",
-              "pts": 0
-            },
-            {
-              "n": "Jordan Mason",
-              "pos": "RB",
               "pts": 0
             },
             {
@@ -50171,12 +50171,17 @@
               "pts": 0
             },
             {
+              "n": "Ollie Gordon II",
+              "pos": "RB",
+              "pts": 0
+            },
+            {
               "n": "Ashton Jeanty",
               "pos": "RB",
               "pts": 0
             },
             {
-              "n": "Brandon Aubrey",
+              "n": "Matt Gay",
               "pos": "K",
               "pts": 0
             },
@@ -50225,17 +50230,17 @@
               "pts": 0
             },
             {
-              "n": "Emanuel Wilson",
+              "n": "Brandon Aubrey",
+              "pos": "K",
+              "pts": 0
+            },
+            {
+              "n": "Audric Estime",
               "pos": "RB",
               "pts": 0
             },
             {
               "n": "Cam Skattebo",
-              "pos": "RB",
-              "pts": 0
-            },
-            {
-              "n": "Ollie Gordon II",
               "pos": "RB",
               "pts": 0
             },
@@ -50269,7 +50274,7 @@
           "a": "benjlev",
           "b": "dpol",
           "pa": 0,
-          "pb": 0,
+          "pb": 37.8,
           "ap": {
             "QB": 0,
             "RB": 0,
@@ -50281,10 +50286,10 @@
           "bp": {
             "QB": 0,
             "RB": 0,
-            "WR": 0,
-            "TE": 0,
-            "K": 0,
-            "DEF": 0
+            "WR": 11.8,
+            "TE": 7.3,
+            "K": 6.7,
+            "DEF": 12
           },
           "as": [
             {
@@ -50340,6 +50345,26 @@
           ],
           "bs": [
             {
+              "n": "MIN",
+              "pos": "DEF",
+              "pts": 12
+            },
+            {
+              "n": "Justin Jefferson",
+              "pos": "WR",
+              "pts": 11.8
+            },
+            {
+              "n": "T.J. Hockenson",
+              "pos": "TE",
+              "pts": 7.3
+            },
+            {
+              "n": "Will Reichard",
+              "pos": "K",
+              "pts": 6.7
+            },
+            {
               "n": "Patrick Mahomes",
               "pos": "QB",
               "pts": 0
@@ -50355,18 +50380,8 @@
               "pts": 0
             },
             {
-              "n": "Justin Jefferson",
-              "pos": "WR",
-              "pts": 0
-            },
-            {
               "n": "DJ Moore",
               "pos": "WR",
-              "pts": 0
-            },
-            {
-              "n": "T.J. Hockenson",
-              "pos": "TE",
               "pts": 0
             },
             {
@@ -50378,19 +50393,14 @@
               "n": "Parker Washington",
               "pos": "WR",
               "pts": 0
-            },
-            {
-              "n": "Will Reichard",
-              "pos": "K",
-              "pts": 0
-            },
-            {
-              "n": "MIN",
-              "pos": "DEF",
-              "pts": 0
             }
           ],
           "ab": [
+            {
+              "n": "Romeo Doubs",
+              "pos": "WR",
+              "pts": 7.4
+            },
             {
               "n": "RJ Harvey",
               "pos": "RB",
@@ -50404,11 +50414,6 @@
             {
               "n": "Dak Prescott",
               "pos": "QB",
-              "pts": 0
-            },
-            {
-              "n": "Romeo Doubs",
-              "pos": "WR",
               "pts": 0
             },
             {
@@ -50539,7 +50544,7 @@
               "pts": 0
             },
             {
-              "n": "Quinshon Judkins",
+              "n": "Dylan Sampson",
               "pos": "RB",
               "pts": 0
             },
@@ -50625,6 +50630,11 @@
             {
               "n": "Kirk Cousins",
               "pos": "QB",
+              "pts": 4.54
+            },
+            {
+              "n": "Quinshon Judkins",
+              "pos": "RB",
               "pts": 0
             },
             {
@@ -50670,6 +50680,6 @@
     }
   ],
   "meta": {
-    "generated": "2026-12-11T01:04:43.252Z"
+    "generated": "2026-12-12T01:08:53.862Z"
   }
 }

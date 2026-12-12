@@ -262,14 +262,14 @@
       "pos": "TE"
     },
     {
-      "id": "11435",
-      "name": "Emanuel Wilson",
-      "pos": "RB"
-    },
-    {
       "id": "11533",
       "name": "Brandon Aubrey",
       "pos": "K"
+    },
+    {
+      "id": "11579",
+      "name": "Audric Estime",
+      "pos": "RB"
     },
     {
       "id": "11586",
@@ -300,6 +300,11 @@
       "id": "5892",
       "name": "David Montgomery",
       "pos": "RB"
+    },
+    {
+      "id": "6083",
+      "name": "Matt Gay",
+      "pos": "K"
     },
     {
       "id": "6130",
@@ -431,14 +436,14 @@
       "pos": "WR"
     },
     {
-      "id": "1166",
-      "name": "Kirk Cousins",
-      "pos": "QB"
-    },
-    {
       "id": "11786",
       "name": "Cam Little",
       "pos": "K"
+    },
+    {
+      "id": "12469",
+      "name": "Dylan Sampson",
+      "pos": "RB"
     },
     {
       "id": "12490",
