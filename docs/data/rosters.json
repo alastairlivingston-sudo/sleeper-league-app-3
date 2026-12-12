@@ -252,11 +252,6 @@
   ],
   "A jeanty angle  (@saulgoat)": [
     {
-      "id": "10219",
-      "name": "Chris Rodriguez Jr.",
-      "pos": "RB"
-    },
-    {
       "id": "10859",
       "name": "Sam LaPorta",
       "pos": "TE"
@@ -265,6 +260,11 @@
       "id": "11533",
       "name": "Brandon Aubrey",
       "pos": "K"
+    },
+    {
+      "id": "11576",
+      "name": "Braelon Allen",
+      "pos": "RB"
     },
     {
       "id": "11579",
@@ -307,11 +307,6 @@
       "pos": "K"
     },
     {
-      "id": "6130",
-      "name": "Devin Singletary",
-      "pos": "RB"
-    },
-    {
       "id": "6786",
       "name": "CeeDee Lamb",
       "pos": "WR"
@@ -325,6 +320,11 @@
       "id": "7525",
       "name": "DeVonta Smith",
       "pos": "WR"
+    },
+    {
+      "id": "8205",
+      "name": "Isiah Pacheco",
+      "pos": "RB"
     },
     {
       "id": "9493",

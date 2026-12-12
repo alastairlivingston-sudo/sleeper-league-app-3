@@ -50171,7 +50171,7 @@
               "pts": 0
             },
             {
-              "n": "Ollie Gordon II",
+              "n": "Audric Estime",
               "pos": "RB",
               "pts": 0
             },
@@ -50225,17 +50225,12 @@
           ],
           "bb": [
             {
-              "n": "Chris Rodriguez Jr.",
-              "pos": "RB",
-              "pts": 0
-            },
-            {
               "n": "Brandon Aubrey",
               "pos": "K",
               "pts": 0
             },
             {
-              "n": "Audric Estime",
+              "n": "Braelon Allen",
               "pos": "RB",
               "pts": 0
             },
@@ -50245,18 +50240,23 @@
               "pts": 0
             },
             {
-              "n": "David Montgomery",
+              "n": "Ollie Gordon II",
               "pos": "RB",
               "pts": 0
             },
             {
-              "n": "Devin Singletary",
+              "n": "David Montgomery",
               "pos": "RB",
               "pts": 0
             },
             {
               "n": "CeeDee Lamb",
               "pos": "WR",
+              "pts": 0
+            },
+            {
+              "n": "Isiah Pacheco",
+              "pos": "RB",
               "pts": 0
             },
             {
@@ -50390,8 +50390,8 @@
               "pts": 0
             },
             {
-              "n": "Parker Washington",
-              "pos": "WR",
+              "n": "Jaylen Warren",
+              "pos": "RB",
               "pts": 0
             }
           ],
@@ -50449,13 +50449,13 @@
               "pts": 0
             },
             {
-              "n": "Jaylen Warren",
+              "n": "Chase Brown",
               "pos": "RB",
               "pts": 0
             },
             {
-              "n": "Chase Brown",
-              "pos": "RB",
+              "n": "Parker Washington",
+              "pos": "WR",
               "pts": 0
             }
           ]
@@ -50680,6 +50680,6 @@
     }
   ],
   "meta": {
-    "generated": "2026-12-12T01:08:53.862Z"
+    "generated": "2026-12-12T23:41:19.303Z"
   }
 }
