@@ -40,6 +40,11 @@ function runChecks(history) {
   const noLeg = { status: "in_season", settings: { playoff_week_start: 15 } };
   eq([10, 11, 12].map((w) => L.weekStatus(noLeg, w, state)), ["final", "live", "scheduled"],
     "DR-3 fallback to state.week when last_scored_leg missing");
+  // Playoffs: Sleeper flips league.status to "post_season" once the regular season
+  // ends; scored weeks must stay final (Dec 2026 refresh outage).
+  const postSeason = { status: "post_season", settings: { last_scored_leg: 14, playoff_week_start: 15 } };
+  eq([1, 14, 15, 16].map((w) => L.weekStatus(postSeason, w, { week: 15 })),
+    ["final", "final", "live", "scheduled"], "DR-3 post_season league keeps scored weeks final");
 }
 
 // ── DR-3: phase + byes from the brackets ─────────────────────────────────────
