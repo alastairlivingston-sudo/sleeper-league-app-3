@@ -167,7 +167,7 @@ function playoffWeekStart(league) {
 //   in_season: week <= last_scored_leg → final; week <= state.week → live; else scheduled
 function weekStatus(league, week, state) {
   if (league.status === "complete") return "final";
-  if (league.status !== "in_season") return "scheduled";
+  if (league.status !== "in_season" && league.status !== "post_season") return "scheduled";
   const stWeek = Number(state && state.week) || 0;
   const scored = league.settings && league.settings.last_scored_leg != null
     ? Number(league.settings.last_scored_leg)
