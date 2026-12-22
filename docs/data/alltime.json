@@ -3,98 +3,98 @@
     {
       "manager": "saulgoat",
       "wins": 34,
-      "losses": 21,
+      "losses": 22,
       "ties": 0,
-      "pf": 7080.88,
-      "pa": 6625.16,
+      "pf": 7173.22,
+      "pa": 6746.96,
       "seasons": 4,
       "championships": 2,
-      "playoffAppearances": 3,
-      "winPct": 0.618
+      "playoffAppearances": 4,
+      "winPct": 0.607
+    },
+    {
+      "manager": "dpol",
+      "wins": 33,
+      "losses": 23,
+      "ties": 0,
+      "pf": 7195.26,
+      "pa": 6970.74,
+      "seasons": 4,
+      "championships": 0,
+      "playoffAppearances": 4,
+      "winPct": 0.589
     },
     {
       "manager": "AlastairL",
       "wins": 32,
-      "losses": 23,
+      "losses": 24,
       "ties": 0,
-      "pf": 7166.22,
-      "pa": 6849.38,
+      "pf": 7318.46,
+      "pa": 7029.62,
       "seasons": 4,
       "championships": 1,
-      "playoffAppearances": 3,
-      "winPct": 0.582
-    },
-    {
-      "manager": "dpol",
-      "wins": 32,
-      "losses": 23,
-      "ties": 0,
-      "pf": 7052.74,
-      "pa": 6860.46,
-      "seasons": 4,
-      "championships": 0,
-      "playoffAppearances": 3,
-      "winPct": 0.582
+      "playoffAppearances": 4,
+      "winPct": 0.571
     },
     {
       "manager": "joshjr11",
-      "wins": 31,
+      "wins": 32,
       "losses": 24,
       "ties": 0,
-      "pf": 7090.6,
-      "pa": 6914.78,
+      "pf": 7212.4,
+      "pa": 7007.12,
       "seasons": 4,
       "championships": 0,
       "playoffAppearances": 3,
-      "winPct": 0.564
+      "winPct": 0.571
     },
     {
       "manager": "drjkay",
-      "wins": 28,
+      "wins": 29,
       "losses": 27,
       "ties": 0,
-      "pf": 6931.16,
-      "pa": 6972.36,
+      "pf": 7111.4,
+      "pa": 7124.6,
       "seasons": 4,
       "championships": 0,
-      "playoffAppearances": 3,
-      "winPct": 0.509
+      "playoffAppearances": 4,
+      "winPct": 0.518
     },
     {
       "manager": "sanfbe",
       "wins": 27,
-      "losses": 28,
+      "losses": 29,
       "ties": 0,
-      "pf": 6544.46,
-      "pa": 6659.44,
+      "pf": 6653.42,
+      "pa": 6796.62,
       "seasons": 4,
       "championships": 0,
-      "playoffAppearances": 3,
-      "winPct": 0.491
+      "playoffAppearances": 4,
+      "winPct": 0.482
     },
     {
       "manager": "GSac",
-      "wins": 25,
+      "wins": 26,
       "losses": 30,
       "ties": 0,
-      "pf": 6675.12,
-      "pa": 6802.78,
+      "pf": 6812.3,
+      "pa": 6911.74,
       "seasons": 4,
       "championships": 0,
       "playoffAppearances": 3,
-      "winPct": 0.455
+      "winPct": 0.464
     },
     {
       "manager": "benjlev",
       "wins": 11,
-      "losses": 44,
+      "losses": 45,
       "ties": 0,
-      "pf": 6066.46,
-      "pa": 6923.28,
+      "pf": 6176.74,
+      "pa": 7065.8,
       "seasons": 4,
       "championships": 0,
-      "playoffAppearances": 3,
-      "winPct": 0.2
+      "playoffAppearances": 4,
+      "winPct": 0.196
     }
   ],
   "allTimeH2H": {
@@ -113,9 +113,9 @@
       },
       "drjkay": {
         "wins": 7,
-        "losses": 0,
-        "pf": 1041.96,
-        "pa": 831.82
+        "losses": 1,
+        "pf": 1194.2,
+        "pa": 1012.06
       },
       "joshjr11": {
         "wins": 4,
@@ -180,10 +180,10 @@
         "pa": 981.42
       },
       "benjlev": {
-        "wins": 5,
+        "wins": 6,
         "losses": 2,
-        "pf": 847.44,
-        "pa": 804.52
+        "pf": 989.96,
+        "pa": 914.8
       }
     },
     "benjlev": {
@@ -225,9 +225,9 @@
       },
       "dpol": {
         "wins": 2,
-        "losses": 5,
-        "pf": 804.52,
-        "pa": 847.44
+        "losses": 6,
+        "pf": 914.8,
+        "pa": 989.96
       }
     },
     "saulgoat": {
@@ -263,9 +263,9 @@
       },
       "joshjr11": {
         "wins": 5,
-        "losses": 2,
-        "pf": 977.62,
-        "pa": 883.68
+        "losses": 3,
+        "pf": 1069.96,
+        "pa": 1005.48
       },
       "AlastairL": {
         "wins": 3,
@@ -306,10 +306,10 @@
         "pa": 1186.06
       },
       "saulgoat": {
-        "wins": 2,
+        "wins": 3,
         "losses": 5,
-        "pf": 883.68,
-        "pa": 977.62
+        "pf": 1005.48,
+        "pa": 1069.96
       },
       "GSac": {
         "wins": 7,
@@ -345,9 +345,9 @@
       },
       "GSac": {
         "wins": 3,
-        "losses": 4,
-        "pf": 784.78,
-        "pa": 835.44
+        "losses": 5,
+        "pf": 893.74,
+        "pa": 972.62
       },
       "AlastairL": {
         "wins": 5,
@@ -376,10 +376,10 @@
         "pa": 1078
       },
       "AlastairL": {
-        "wins": 0,
+        "wins": 1,
         "losses": 7,
-        "pf": 831.82,
-        "pa": 1041.96
+        "pf": 1012.06,
+        "pa": 1194.2
       },
       "benjlev": {
         "wins": 7,
@@ -432,10 +432,10 @@
         "pa": 945.04
       },
       "sanfbe": {
-        "wins": 4,
+        "wins": 5,
         "losses": 3,
-        "pf": 835.44,
-        "pa": 784.78
+        "pf": 972.62,
+        "pa": 893.74
       },
       "benjlev": {
         "wins": 7,
@@ -1553,10 +1553,10 @@
           "pa": 248.2
         },
         "saulgoat": {
-          "wins": 0,
+          "wins": 1,
           "losses": 1,
-          "pf": 127.1,
-          "pa": 155.72
+          "pf": 248.9,
+          "pa": 248.06
         }
       },
       "sanfbe": {
@@ -1598,9 +1598,9 @@
         },
         "GSac": {
           "wins": 1,
-          "losses": 0,
-          "pf": 135.38,
-          "pa": 82.92
+          "losses": 1,
+          "pf": 244.34,
+          "pa": 220.1
         }
       },
       "dpol": {
@@ -1641,10 +1641,10 @@
           "pa": 244.08
         },
         "benjlev": {
-          "wins": 0,
+          "wins": 1,
           "losses": 1,
-          "pf": 109.76,
-          "pa": 148.58
+          "pf": 252.28,
+          "pa": 258.86
         }
       },
       "GSac": {
@@ -1685,10 +1685,10 @@
           "pa": 193.06
         },
         "sanfbe": {
-          "wins": 0,
+          "wins": 1,
           "losses": 1,
-          "pf": 82.92,
-          "pa": 135.38
+          "pf": 220.1,
+          "pa": 244.34
         }
       },
       "drjkay": {
@@ -1729,10 +1729,10 @@
           "pa": 243.5
         },
         "AlastairL": {
-          "wins": 0,
+          "wins": 1,
           "losses": 1,
-          "pf": 117.62,
-          "pa": 152.64
+          "pf": 297.86,
+          "pa": 304.88
         }
       },
       "saulgoat": {
@@ -1774,9 +1774,9 @@
         },
         "joshjr11": {
           "wins": 1,
-          "losses": 0,
-          "pf": 155.72,
-          "pa": 127.1
+          "losses": 1,
+          "pf": 248.06,
+          "pa": 248.9
         }
       },
       "AlastairL": {
@@ -1818,9 +1818,9 @@
         },
         "drjkay": {
           "wins": 1,
-          "losses": 0,
-          "pf": 152.64,
-          "pa": 117.62
+          "losses": 1,
+          "pf": 304.88,
+          "pa": 297.86
         }
       },
       "benjlev": {
@@ -1862,9 +1862,9 @@
         },
         "dpol": {
           "wins": 1,
-          "losses": 0,
-          "pf": 148.58,
-          "pa": 109.76
+          "losses": 1,
+          "pf": 258.86,
+          "pa": 252.28
         }
       }
     }
@@ -1926,12 +1926,12 @@
     },
     "drjkay": {
       "opponent": "AlastairL",
-      "wins": 0,
+      "wins": 1,
       "losses": 7,
-      "games": 7,
-      "winPct": 0,
-      "pf": 831.82,
-      "pa": 1041.96
+      "games": 8,
+      "winPct": 0.125,
+      "pf": 1012.06,
+      "pa": 1194.2
     },
     "GSac": {
       "opponent": "joshjr11",
@@ -1947,11 +1947,11 @@
     "AlastairL": {
       "opponent": "drjkay",
       "wins": 7,
-      "losses": 0,
-      "games": 7,
-      "winPct": 1,
-      "pf": 1041.96,
-      "pa": 831.82
+      "losses": 1,
+      "games": 8,
+      "winPct": 0.875,
+      "pf": 1194.2,
+      "pa": 1012.06
     },
     "dpol": {
       "opponent": "joshjr11",
@@ -2211,58 +2211,58 @@
         {
           "rank": 1,
           "manager": "joshjr11",
-          "wins": 8,
+          "wins": 9,
           "losses": 5,
-          "pf": 1810.4
+          "pf": 1932.2
         },
         {
           "rank": 2,
           "manager": "GSac",
-          "wins": 8,
+          "wins": 9,
           "losses": 5,
-          "pf": 1578.54
+          "pf": 1715.72
         },
         {
           "rank": 3,
-          "manager": "saulgoat",
-          "wins": 7,
+          "manager": "drjkay",
+          "wins": 8,
           "losses": 6,
-          "pf": 1664.32
+          "pf": 1804.56
         },
         {
           "rank": 4,
-          "manager": "drjkay",
+          "manager": "saulgoat",
           "wins": 7,
-          "losses": 6,
-          "pf": 1624.32
+          "losses": 7,
+          "pf": 1756.66
         },
         {
           "rank": 5,
           "manager": "sanfbe",
           "wins": 7,
-          "losses": 6,
-          "pf": 1598.16
+          "losses": 7,
+          "pf": 1707.12
         },
         {
           "rank": 6,
-          "manager": "AlastairL",
+          "manager": "dpol",
           "wins": 6,
-          "losses": 7,
-          "pf": 1627.24
+          "losses": 8,
+          "pf": 1915.54
         },
         {
           "rank": 7,
-          "manager": "dpol",
-          "wins": 5,
+          "manager": "AlastairL",
+          "wins": 6,
           "losses": 8,
-          "pf": 1773.02
+          "pf": 1779.48
         },
         {
           "rank": 8,
           "manager": "benjlev",
           "wins": 4,
-          "losses": 9,
-          "pf": 1445
+          "losses": 10,
+          "pf": 1555.28
         }
       ]
     }
@@ -3103,55 +3103,55 @@
     }
   },
   "benchStats": {
-    "gamesWithData": 244,
+    "gamesWithData": 251,
     "perManager": [
       {
-        "manager": "AlastairL",
-        "totalBenchPts": 2733.4,
-        "games": 62,
-        "avgBenchPts": 44.09
+        "manager": "drjkay",
+        "totalBenchPts": 2790.26,
+        "games": 63,
+        "avgBenchPts": 44.29
       },
       {
-        "manager": "drjkay",
-        "totalBenchPts": 2673.66,
-        "games": 61,
-        "avgBenchPts": 43.83
+        "manager": "AlastairL",
+        "totalBenchPts": 2801.54,
+        "games": 64,
+        "avgBenchPts": 43.77
       },
       {
         "manager": "saulgoat",
-        "totalBenchPts": 2745.62,
-        "games": 63,
-        "avgBenchPts": 43.58
-      },
-      {
-        "manager": "sanfbe",
-        "totalBenchPts": 2555.54,
-        "games": 62,
-        "avgBenchPts": 41.22
+        "totalBenchPts": 2814.3,
+        "games": 65,
+        "avgBenchPts": 43.3
       },
       {
         "manager": "dpol",
-        "totalBenchPts": 2474,
-        "games": 61,
-        "avgBenchPts": 40.56
+        "totalBenchPts": 2581.74,
+        "games": 63,
+        "avgBenchPts": 40.98
+      },
+      {
+        "manager": "sanfbe",
+        "totalBenchPts": 2617.2,
+        "games": 64,
+        "avgBenchPts": 40.89
       },
       {
         "manager": "GSac",
-        "totalBenchPts": 2262.38,
-        "games": 59,
-        "avgBenchPts": 38.35
+        "totalBenchPts": 2334.86,
+        "games": 60,
+        "avgBenchPts": 38.91
       },
       {
         "manager": "joshjr11",
-        "totalBenchPts": 2333.34,
-        "games": 61,
-        "avgBenchPts": 38.25
+        "totalBenchPts": 2367.24,
+        "games": 62,
+        "avgBenchPts": 38.18
       },
       {
         "manager": "benjlev",
-        "totalBenchPts": 2115.42,
-        "games": 59,
-        "avgBenchPts": 35.85
+        "totalBenchPts": 2193.96,
+        "games": 61,
+        "avgBenchPts": 35.97
       }
     ]
   },
@@ -3383,6 +3383,10 @@
         {
           "week": 13,
           "score": 138.36
+        },
+        {
+          "week": 14,
+          "score": 142.52
         }
       ]
     },
@@ -3613,6 +3617,10 @@
         {
           "week": 13,
           "score": 83.5
+        },
+        {
+          "week": 14,
+          "score": 152.24
         }
       ]
     },
@@ -3843,6 +3851,10 @@
         {
           "week": 13,
           "score": 106.04
+        },
+        {
+          "week": 14,
+          "score": 110.28
         }
       ]
     },
@@ -4073,6 +4085,10 @@
         {
           "week": 13,
           "score": 109.32
+        },
+        {
+          "week": 14,
+          "score": 92.34
         }
       ]
     },
@@ -4303,6 +4319,10 @@
         {
           "week": 13,
           "score": 147.46
+        },
+        {
+          "week": 14,
+          "score": 121.8
         }
       ]
     },
@@ -4533,6 +4553,10 @@
         {
           "week": 13,
           "score": 106.72
+        },
+        {
+          "week": 14,
+          "score": 108.96
         }
       ]
     },
@@ -4763,6 +4787,10 @@
         {
           "week": 13,
           "score": 106.88
+        },
+        {
+          "week": 14,
+          "score": 180.24
         }
       ]
     },
@@ -4993,6 +5021,10 @@
         {
           "week": 13,
           "score": 119.82
+        },
+        {
+          "week": 14,
+          "score": 137.18
         }
       ]
     }
@@ -5000,11 +5032,11 @@
   "consistencyStats": {
     "dpol": {
       "allTime": {
-        "avg": 128.23,
-        "stdDev": 28.61,
+        "avg": 128.49,
+        "stdDev": 28.42,
         "high": 218.12,
         "low": 69,
-        "games": 55
+        "games": 56
       },
       "perSeason": {
         "2023": {
@@ -5029,21 +5061,21 @@
           "games": 14
         },
         "2026": {
-          "avg": 136.39,
-          "stdDev": 36.41,
+          "avg": 136.82,
+          "stdDev": 35.12,
           "high": 218.12,
           "low": 100.78,
-          "games": 13
+          "games": 14
         }
       }
     },
     "AlastairL": {
       "allTime": {
-        "avg": 130.29,
+        "avg": 130.69,
         "stdDev": 21.95,
         "high": 178.94,
         "low": 83.5,
-        "games": 55
+        "games": 56
       },
       "perSeason": {
         "2023": {
@@ -5068,21 +5100,21 @@
           "games": 14
         },
         "2026": {
-          "avg": 125.17,
-          "stdDev": 24.16,
+          "avg": 127.11,
+          "stdDev": 24.31,
           "high": 164.7,
           "low": 83.5,
-          "games": 13
+          "games": 14
         }
       }
     },
     "benjlev": {
       "allTime": {
         "avg": 110.3,
-        "stdDev": 18.97,
+        "stdDev": 18.8,
         "high": 163.26,
         "low": 78.68,
-        "games": 55
+        "games": 56
       },
       "perSeason": {
         "2023": {
@@ -5107,21 +5139,21 @@
           "games": 14
         },
         "2026": {
-          "avg": 111.15,
-          "stdDev": 18.22,
+          "avg": 111.09,
+          "stdDev": 17.56,
           "high": 148.58,
           "low": 87.02,
-          "games": 13
+          "games": 14
         }
       }
     },
     "saulgoat": {
       "allTime": {
-        "avg": 128.74,
-        "stdDev": 22.11,
+        "avg": 128.09,
+        "stdDev": 22.43,
         "high": 196.9,
         "low": 82.48,
-        "games": 55
+        "games": 56
       },
       "perSeason": {
         "2023": {
@@ -5146,21 +5178,21 @@
           "games": 14
         },
         "2026": {
-          "avg": 128.02,
-          "stdDev": 17.24,
+          "avg": 125.48,
+          "stdDev": 18.99,
           "high": 160.5,
-          "low": 95.74,
-          "games": 13
+          "low": 92.34,
+          "games": 14
         }
       }
     },
     "joshjr11": {
       "allTime": {
-        "avg": 128.92,
-        "stdDev": 26.99,
+        "avg": 128.79,
+        "stdDev": 26.77,
         "high": 185.48,
         "low": 54.84,
-        "games": 55
+        "games": 56
       },
       "perSeason": {
         "2023": {
@@ -5185,21 +5217,21 @@
           "games": 14
         },
         "2026": {
-          "avg": 139.26,
-          "stdDev": 24.6,
+          "avg": 138.01,
+          "stdDev": 24.13,
           "high": 185.48,
           "low": 92.22,
-          "games": 13
+          "games": 14
         }
       }
     },
     "sanfbe": {
       "allTime": {
-        "avg": 118.99,
-        "stdDev": 25.66,
+        "avg": 118.81,
+        "stdDev": 25.46,
         "high": 176.64,
         "low": 69.88,
-        "games": 55
+        "games": 56
       },
       "perSeason": {
         "2023": {
@@ -5224,21 +5256,21 @@
           "games": 14
         },
         "2026": {
-          "avg": 122.94,
-          "stdDev": 26.62,
+          "avg": 121.94,
+          "stdDev": 25.9,
           "high": 176.64,
           "low": 82.82,
-          "games": 13
+          "games": 14
         }
       }
     },
     "drjkay": {
       "allTime": {
-        "avg": 126.02,
-        "stdDev": 18.94,
-        "high": 169.02,
+        "avg": 126.99,
+        "stdDev": 20.09,
+        "high": 180.24,
         "low": 76,
-        "games": 55
+        "games": 56
       },
       "perSeason": {
         "2023": {
@@ -5263,21 +5295,21 @@
           "games": 14
         },
         "2026": {
-          "avg": 124.95,
-          "stdDev": 18.04,
-          "high": 151.46,
+          "avg": 128.9,
+          "stdDev": 22.47,
+          "high": 180.24,
           "low": 86.54,
-          "games": 13
+          "games": 14
         }
       }
     },
     "GSac": {
       "allTime": {
-        "avg": 121.37,
-        "stdDev": 25.03,
+        "avg": 121.65,
+        "stdDev": 24.89,
         "high": 202.36,
         "low": 67.9,
-        "games": 55
+        "games": 56
       },
       "perSeason": {
         "2023": {
@@ -5302,11 +5334,11 @@
           "games": 14
         },
         "2026": {
-          "avg": 121.43,
-          "stdDev": 26.51,
+          "avg": 122.55,
+          "stdDev": 25.87,
           "high": 182.36,
           "low": 79.28,
-          "games": 13
+          "games": 14
         }
       }
     }
@@ -5482,10 +5514,10 @@
     },
     "drjkay": {
       "highWeek": {
-        "score": 169.02,
-        "opp": "benjlev",
-        "season": "2025",
-        "week": 4
+        "score": 180.24,
+        "opp": "AlastairL",
+        "season": "2026",
+        "week": 14
       },
       "lowWeek": {
         "score": 76,
@@ -5539,39 +5571,39 @@
   },
   "playoffRecords": {
     "AlastairL": {
-      "wins": 5,
+      "wins": 6,
       "losses": 2,
-      "pf": 937.32,
-      "pa": 887.66,
-      "appearances": 3
+      "pf": 1070.98,
+      "pa": 1016.34,
+      "appearances": 4
     },
     "sanfbe": {
-      "wins": 4,
+      "wins": 5,
       "losses": 3,
-      "pf": 922.5,
-      "pa": 805.64,
-      "appearances": 3
+      "pf": 1062.1,
+      "pa": 916.42,
+      "appearances": 4
     },
     "dpol": {
-      "wins": 2,
+      "wins": 3,
       "losses": 4,
-      "pf": 790.04,
-      "pa": 840.52,
-      "appearances": 3
+      "pf": 947.84,
+      "pa": 976.06,
+      "appearances": 4
     },
     "saulgoat": {
       "wins": 6,
-      "losses": 2,
-      "pf": 1032.06,
-      "pa": 925.86,
-      "appearances": 3
+      "losses": 3,
+      "pf": 1142.84,
+      "pa": 1065.46,
+      "appearances": 4
     },
     "benjlev": {
       "wins": 1,
-      "losses": 3,
-      "pf": 441.2,
-      "pa": 461.2,
-      "appearances": 3
+      "losses": 4,
+      "pf": 569.88,
+      "pa": 594.86,
+      "appearances": 4
     },
     "GSac": {
       "wins": 2,
@@ -5582,10 +5614,10 @@
     },
     "drjkay": {
       "wins": 2,
-      "losses": 4,
-      "pf": 754.16,
-      "pa": 868.7,
-      "appearances": 3
+      "losses": 5,
+      "pf": 889.7,
+      "pa": 1026.5,
+      "appearances": 4
     },
     "joshjr11": {
       "wins": 2,
@@ -5623,11 +5655,11 @@
       },
       {
         "season": "2026",
-        "pf": 1624.32,
-        "wins": 7,
+        "pf": 1804.56,
+        "wins": 8,
         "losses": 6,
-        "ppg": 124.95,
-        "rank": 4
+        "ppg": 128.9,
+        "rank": 3
       }
     ],
     "joshjr11": [
@@ -5657,10 +5689,10 @@
       },
       {
         "season": "2026",
-        "pf": 1810.4,
-        "wins": 8,
+        "pf": 1932.2,
+        "wins": 9,
         "losses": 5,
-        "ppg": 139.26,
+        "ppg": 138.01,
         "rank": 1
       }
     ],
@@ -5691,11 +5723,11 @@
       },
       {
         "season": "2026",
-        "pf": 1664.32,
+        "pf": 1756.66,
         "wins": 7,
-        "losses": 6,
-        "ppg": 128.02,
-        "rank": 3
+        "losses": 7,
+        "ppg": 125.48,
+        "rank": 4
       }
     ],
     "sanfbe": [
@@ -5725,10 +5757,10 @@
       },
       {
         "season": "2026",
-        "pf": 1598.16,
+        "pf": 1707.12,
         "wins": 7,
-        "losses": 6,
-        "ppg": 122.94,
+        "losses": 7,
+        "ppg": 121.94,
         "rank": 5
       }
     ],
@@ -5759,11 +5791,11 @@
       },
       {
         "season": "2026",
-        "pf": 1627.24,
+        "pf": 1779.48,
         "wins": 6,
-        "losses": 7,
-        "ppg": 125.17,
-        "rank": 6
+        "losses": 8,
+        "ppg": 127.11,
+        "rank": 7
       }
     ],
     "dpol": [
@@ -5793,11 +5825,11 @@
       },
       {
         "season": "2026",
-        "pf": 1773.02,
-        "wins": 5,
+        "pf": 1915.54,
+        "wins": 6,
         "losses": 8,
-        "ppg": 136.39,
-        "rank": 7
+        "ppg": 136.82,
+        "rank": 6
       }
     ],
     "GSac": [
@@ -5827,10 +5859,10 @@
       },
       {
         "season": "2026",
-        "pf": 1578.54,
-        "wins": 8,
+        "pf": 1715.72,
+        "wins": 9,
         "losses": 5,
-        "ppg": 121.43,
+        "ppg": 122.55,
         "rank": 2
       }
     ],
@@ -5861,10 +5893,10 @@
       },
       {
         "season": "2026",
-        "pf": 1445,
+        "pf": 1555.28,
         "wins": 4,
-        "losses": 9,
-        "ppg": 111.15,
+        "losses": 10,
+        "ppg": 111.09,
         "rank": 8
       }
     ]
@@ -5891,8 +5923,8 @@
       },
       {
         "season": "2026",
-        "actualWins": 7,
-        "expectedWins": 6.43,
+        "actualWins": 8,
+        "expectedWins": 7.43,
         "luckScore": 0.57
       }
     ],
@@ -5917,9 +5949,9 @@
       },
       {
         "season": "2026",
-        "actualWins": 8,
-        "expectedWins": 8.57,
-        "luckScore": -0.57
+        "actualWins": 9,
+        "expectedWins": 9,
+        "luckScore": 0
       }
     ],
     "saulgoat": [
@@ -5970,8 +6002,8 @@
       {
         "season": "2026",
         "actualWins": 7,
-        "expectedWins": 6.14,
-        "luckScore": 0.86
+        "expectedWins": 6.29,
+        "luckScore": 0.71
       }
     ],
     "AlastairL": [
@@ -5996,8 +6028,8 @@
       {
         "season": "2026",
         "actualWins": 6,
-        "expectedWins": 6.57,
-        "luckScore": -0.57
+        "expectedWins": 7.43,
+        "luckScore": -1.43
       }
     ],
     "dpol": [
@@ -6021,9 +6053,9 @@
       },
       {
         "season": "2026",
-        "actualWins": 5,
-        "expectedWins": 6.86,
-        "luckScore": -1.86
+        "actualWins": 6,
+        "expectedWins": 7.57,
+        "luckScore": -1.57
       }
     ],
     "GSac": [
@@ -6047,9 +6079,9 @@
       },
       {
         "season": "2026",
-        "actualWins": 8,
-        "expectedWins": 6.71,
-        "luckScore": 1.29
+        "actualWins": 9,
+        "expectedWins": 7.29,
+        "luckScore": 1.71
       }
     ],
     "benjlev": [
@@ -6074,8 +6106,8 @@
       {
         "season": "2026",
         "actualWins": 4,
-        "expectedWins": 3.29,
-        "luckScore": 0.71
+        "expectedWins": 3.57,
+        "luckScore": 0.43
       }
     ]
   },
@@ -6109,13 +6141,13 @@
         "DEF": 5.64
       },
       "2026": {
-        "games": 13,
-        "QB": 17.42,
-        "RB": 63.56,
-        "WR": 26.77,
-        "TE": 7.75,
-        "K": 10.65,
-        "DEF": 10.23
+        "games": 14,
+        "QB": 17.17,
+        "RB": 64.52,
+        "WR": 26.68,
+        "TE": 7.72,
+        "K": 10.37,
+        "DEF": 10.36
       }
     },
     "AlastairL": {
@@ -6147,13 +6179,13 @@
         "DEF": 7.43
       },
       "2026": {
-        "games": 13,
-        "QB": 18.31,
-        "RB": 41.26,
-        "WR": 34,
-        "TE": 10.66,
-        "K": 11.62,
-        "DEF": 9.31
+        "games": 14,
+        "QB": 18.54,
+        "RB": 41.11,
+        "WR": 35.94,
+        "TE": 11.29,
+        "K": 11.44,
+        "DEF": 8.79
       }
     },
     "benjlev": {
@@ -6185,13 +6217,13 @@
         "DEF": 5.86
       },
       "2026": {
-        "games": 13,
-        "QB": 22.51,
-        "RB": 31.76,
-        "WR": 36.81,
-        "TE": 6.89,
-        "K": 8.49,
-        "DEF": 4.69
+        "games": 14,
+        "QB": 21.95,
+        "RB": 31.59,
+        "WR": 37.19,
+        "TE": 6.88,
+        "K": 8.84,
+        "DEF": 4.64
       }
     },
     "saulgoat": {
@@ -6223,13 +6255,13 @@
         "DEF": 9.07
       },
       "2026": {
-        "games": 13,
-        "QB": 17.42,
-        "RB": 36.3,
-        "WR": 47.75,
-        "TE": 8.31,
-        "K": 9.62,
-        "DEF": 8.62
+        "games": 14,
+        "QB": 18.03,
+        "RB": 36.48,
+        "WR": 44.78,
+        "TE": 8.02,
+        "K": 10.1,
+        "DEF": 8.07
       }
     },
     "joshjr11": {
@@ -6261,13 +6293,13 @@
         "DEF": 8.64
       },
       "2026": {
-        "games": 13,
-        "QB": 17.89,
-        "RB": 51.01,
-        "WR": 37.87,
-        "TE": 13.51,
-        "K": 10.06,
-        "DEF": 8.92
+        "games": 14,
+        "QB": 17.13,
+        "RB": 48.56,
+        "WR": 39.64,
+        "TE": 13.04,
+        "K": 10.5,
+        "DEF": 9.14
       }
     },
     "sanfbe": {
@@ -6299,13 +6331,13 @@
         "DEF": 8.21
       },
       "2026": {
-        "games": 13,
-        "QB": 14.96,
-        "RB": 39.32,
-        "WR": 37.57,
-        "TE": 13.98,
-        "K": 10.18,
-        "DEF": 6.92
+        "games": 14,
+        "QB": 14.84,
+        "RB": 39.25,
+        "WR": 37.26,
+        "TE": 13.31,
+        "K": 10.14,
+        "DEF": 7.14
       }
     },
     "drjkay": {
@@ -6337,13 +6369,13 @@
         "DEF": 11.29
       },
       "2026": {
-        "games": 13,
-        "QB": 21.26,
-        "RB": 36.8,
-        "WR": 40.65,
-        "TE": 10.82,
-        "K": 9.18,
-        "DEF": 6.23
+        "games": 14,
+        "QB": 22.25,
+        "RB": 38.46,
+        "WR": 41.14,
+        "TE": 10.73,
+        "K": 10.04,
+        "DEF": 6.29
       }
     },
     "GSac": {
@@ -6375,13 +6407,13 @@
         "DEF": 7.93
       },
       "2026": {
-        "games": 13,
-        "QB": 19.8,
-        "RB": 48.08,
-        "WR": 22.35,
-        "TE": 13.18,
-        "K": 10.71,
-        "DEF": 7.31
+        "games": 14,
+        "QB": 19.78,
+        "RB": 47.73,
+        "WR": 23.86,
+        "TE": 13.39,
+        "K": 10.09,
+        "DEF": 7.71
       }
     }
   },
@@ -6508,6 +6540,6 @@
     }
   ],
   "meta": {
-    "generated": "2026-12-15T04:28:57.715Z"
+    "generated": "2026-12-22T15:33:21.692Z"
   }
 }

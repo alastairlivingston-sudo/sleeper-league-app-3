@@ -39185,87 +39185,87 @@
       "name": "Borehamwood",
       "champion": null,
       "complete": false,
-      "lastFinalWeek": 13,
-      "liveWeek": 14,
+      "lastFinalWeek": 15,
+      "liveWeek": null,
       "standings": [
         {
           "manager": "joshjr11",
           "team": "Denver Brochos",
-          "wins": 8,
+          "wins": 9,
           "losses": 5,
           "ties": 0,
-          "pf": 1810.4,
-          "pa": 1699.66,
+          "pf": 1932.2,
+          "pa": 1792,
           "high": 185.48
         },
         {
           "manager": "GSac",
           "team": "Jewish McCaffrey",
-          "wins": 8,
+          "wins": 9,
           "losses": 5,
           "ties": 0,
-          "pf": 1578.54,
-          "pa": 1554.42,
+          "pf": 1715.72,
+          "pa": 1663.38,
           "high": 182.36
+        },
+        {
+          "manager": "drjkay",
+          "team": "Lloyd of the Rings",
+          "wins": 8,
+          "losses": 6,
+          "ties": 0,
+          "pf": 1804.56,
+          "pa": 1781.62,
+          "high": 180.24
         },
         {
           "manager": "saulgoat",
           "team": "A jeanty angle ",
           "wins": 7,
-          "losses": 6,
+          "losses": 7,
           "ties": 0,
-          "pf": 1664.32,
-          "pa": 1629.24,
+          "pf": 1756.66,
+          "pa": 1751.04,
           "high": 160.5
-        },
-        {
-          "manager": "drjkay",
-          "team": "Lloyd of the Rings",
-          "wins": 7,
-          "losses": 6,
-          "ties": 0,
-          "pf": 1624.32,
-          "pa": 1629.38,
-          "high": 151.46
         },
         {
           "manager": "sanfbe",
           "team": "Twinder Swindler",
           "wins": 7,
-          "losses": 6,
+          "losses": 7,
           "ties": 0,
-          "pf": 1598.16,
-          "pa": 1442.62,
+          "pf": 1707.12,
+          "pa": 1579.8,
           "high": 176.64
+        },
+        {
+          "manager": "dpol",
+          "team": "Plancey Neutral",
+          "wins": 6,
+          "losses": 8,
+          "ties": 0,
+          "pf": 1915.54,
+          "pa": 1941.84,
+          "high": 218.12
         },
         {
           "manager": "AlastairL",
           "team": "Fourth and Goalda Meir",
           "wins": 6,
-          "losses": 7,
-          "ties": 0,
-          "pf": 1627.24,
-          "pa": 1674.88,
-          "high": 164.7
-        },
-        {
-          "manager": "dpol",
-          "team": "Plancey Neutral",
-          "wins": 5,
           "losses": 8,
           "ties": 0,
-          "pf": 1773.02,
-          "pa": 1831.56,
-          "high": 218.12
+          "pf": 1779.48,
+          "pa": 1855.12,
+          "high": 164.7
         },
         {
           "manager": "benjlev",
           "team": "benjlev",
           "wins": 4,
-          "losses": 9,
+          "losses": 10,
           "ties": 0,
-          "pf": 1445,
-          "pa": 1659.24,
+          "pf": 1555.28,
+          "pa": 1801.76,
           "high": 148.58
         }
       ],
@@ -49860,7 +49860,7 @@
         },
         {
           "week": 14,
-          "status": "live",
+          "status": "final",
           "phase": "regular",
           "playoff": false,
           "a": "GSac",
@@ -50064,7 +50064,7 @@
         },
         {
           "week": 14,
-          "status": "live",
+          "status": "final",
           "phase": "regular",
           "playoff": false,
           "a": "joshjr11",
@@ -50268,7 +50268,7 @@
         },
         {
           "week": 14,
-          "status": "live",
+          "status": "final",
           "phase": "regular",
           "playoff": false,
           "a": "benjlev",
@@ -50462,7 +50462,7 @@
         },
         {
           "week": 14,
-          "status": "live",
+          "status": "final",
           "phase": "regular",
           "playoff": false,
           "a": "drjkay",
@@ -50678,13 +50678,621 @@
               "pts": 0
             }
           ]
+        },
+        {
+          "week": 15,
+          "status": "final",
+          "phase": "playoff",
+          "playoff": true,
+          "a": "saulgoat",
+          "b": "sanfbe",
+          "pa": 110.78,
+          "pb": 139.6,
+          "ap": {
+            "QB": 3.88,
+            "RB": 69.2,
+            "WR": 21.7,
+            "TE": 4.2,
+            "K": 5.8,
+            "DEF": 6
+          },
+          "bp": {
+            "QB": 30.5,
+            "RB": 59.9,
+            "WR": 25.1,
+            "TE": 10.1,
+            "K": 2,
+            "DEF": 12
+          },
+          "as": [
+            {
+              "n": "Blake Corum",
+              "pos": "RB",
+              "pts": 22.4
+            },
+            {
+              "n": "Ashton Jeanty",
+              "pos": "RB",
+              "pts": 20.5
+            },
+            {
+              "n": "Braelon Allen",
+              "pos": "RB",
+              "pts": 19.1
+            },
+            {
+              "n": "Tee Higgins",
+              "pos": "WR",
+              "pts": 18.6
+            },
+            {
+              "n": "Zach Charbonnet",
+              "pos": "RB",
+              "pts": 7.2
+            },
+            {
+              "n": "DEN",
+              "pos": "DEF",
+              "pts": 6
+            },
+            {
+              "n": "Brandon Aubrey",
+              "pos": "K",
+              "pts": 5.8
+            },
+            {
+              "n": "Cade Otton",
+              "pos": "TE",
+              "pts": 4.2
+            },
+            {
+              "n": "Baker Mayfield",
+              "pos": "QB",
+              "pts": 3.88
+            },
+            {
+              "n": "CeeDee Lamb",
+              "pos": "WR",
+              "pts": 3.1
+            }
+          ],
+          "bs": [
+            {
+              "n": "Bryce Young",
+              "pos": "QB",
+              "pts": 30.5
+            },
+            {
+              "n": "Jahmyr Gibbs",
+              "pos": "RB",
+              "pts": 28.7
+            },
+            {
+              "n": "Tony Pollard",
+              "pos": "RB",
+              "pts": 16.8
+            },
+            {
+              "n": "Rhamondre Stevenson",
+              "pos": "RB",
+              "pts": 14.4
+            },
+            {
+              "n": "WAS",
+              "pos": "DEF",
+              "pts": 12
+            },
+            {
+              "n": "George Pickens",
+              "pos": "WR",
+              "pts": 11.5
+            },
+            {
+              "n": "Trey McBride",
+              "pos": "TE",
+              "pts": 10.1
+            },
+            {
+              "n": "Zay Flowers",
+              "pos": "WR",
+              "pts": 7.4
+            },
+            {
+              "n": "Nico Collins",
+              "pos": "WR",
+              "pts": 6.2
+            },
+            {
+              "n": "Spencer Shrader",
+              "pos": "K",
+              "pts": 2
+            }
+          ],
+          "ab": [
+            {
+              "n": "Cam Skattebo",
+              "pos": "RB",
+              "pts": 18.7
+            },
+            {
+              "n": "DeVonta Smith",
+              "pos": "WR",
+              "pts": 17.9
+            },
+            {
+              "n": "Jared Goff",
+              "pos": "QB",
+              "pts": 6.58
+            },
+            {
+              "n": "Sam LaPorta",
+              "pos": "TE",
+              "pts": 3.8
+            },
+            {
+              "n": "Ollie Gordon II",
+              "pos": "RB",
+              "pts": 0
+            },
+            {
+              "n": "David Montgomery",
+              "pos": "RB",
+              "pts": 0
+            },
+            {
+              "n": "Isiah Pacheco",
+              "pos": "RB",
+              "pts": 0
+            },
+            {
+              "n": "Puka Nacua",
+              "pos": "WR",
+              "pts": 0
+            }
+          ],
+          "bb": [
+            {
+              "n": "Khalil Shakir",
+              "pos": "WR",
+              "pts": 22.5
+            },
+            {
+              "n": "C.J. Stroud",
+              "pos": "QB",
+              "pts": 8.9
+            },
+            {
+              "n": "Adonai Mitchell",
+              "pos": "WR",
+              "pts": 5.9
+            },
+            {
+              "n": "Jordan Mason",
+              "pos": "RB",
+              "pts": 3.3
+            },
+            {
+              "n": "Drew Stevens",
+              "pos": "K",
+              "pts": 3
+            },
+            {
+              "n": "De'Von Achane",
+              "pos": "RB",
+              "pts": 0
+            }
+          ]
+        },
+        {
+          "week": 15,
+          "status": "final",
+          "phase": "playoff",
+          "playoff": true,
+          "a": "dpol",
+          "b": "drjkay",
+          "pa": 157.8,
+          "pb": 135.54,
+          "ap": {
+            "QB": 27.3,
+            "RB": 46.1,
+            "WR": 56.3,
+            "TE": 12.2,
+            "K": 7.9,
+            "DEF": 8
+          },
+          "bp": {
+            "QB": 32.54,
+            "RB": 37.8,
+            "WR": 42.2,
+            "TE": 11.8,
+            "K": 9.2,
+            "DEF": 2
+          },
+          "as": [
+            {
+              "n": "Jordan Love",
+              "pos": "QB",
+              "pts": 27.3
+            },
+            {
+              "n": "DJ Moore",
+              "pos": "WR",
+              "pts": 26.3
+            },
+            {
+              "n": "Chuba Hubbard",
+              "pos": "RB",
+              "pts": 24.5
+            },
+            {
+              "n": "Justin Jefferson",
+              "pos": "WR",
+              "pts": 15.4
+            },
+            {
+              "n": "Christian Watson",
+              "pos": "WR",
+              "pts": 14.6
+            },
+            {
+              "n": "T.J. Hockenson",
+              "pos": "TE",
+              "pts": 12.2
+            },
+            {
+              "n": "James Cook III",
+              "pos": "RB",
+              "pts": 11.5
+            },
+            {
+              "n": "Chase Brown",
+              "pos": "RB",
+              "pts": 10.1
+            },
+            {
+              "n": "SEA",
+              "pos": "DEF",
+              "pts": 8
+            },
+            {
+              "n": "Will Reichard",
+              "pos": "K",
+              "pts": 7.9
+            }
+          ],
+          "bs": [
+            {
+              "n": "Josh Allen",
+              "pos": "QB",
+              "pts": 32.54
+            },
+            {
+              "n": "Chris Olave",
+              "pos": "WR",
+              "pts": 17.9
+            },
+            {
+              "n": "Pat Bryant",
+              "pos": "WR",
+              "pts": 17.9
+            },
+            {
+              "n": "Jonah Coleman",
+              "pos": "RB",
+              "pts": 16.2
+            },
+            {
+              "n": "D'Andre Swift",
+              "pos": "RB",
+              "pts": 14.5
+            },
+            {
+              "n": "George Kittle",
+              "pos": "TE",
+              "pts": 11.8
+            },
+            {
+              "n": "Jason Sanders",
+              "pos": "K",
+              "pts": 9.2
+            },
+            {
+              "n": "Jonathan Taylor",
+              "pos": "RB",
+              "pts": 7.1
+            },
+            {
+              "n": "Matthew Golden",
+              "pos": "WR",
+              "pts": 6.4
+            },
+            {
+              "n": "CLE",
+              "pos": "DEF",
+              "pts": 2
+            }
+          ],
+          "ab": [
+            {
+              "n": "Emanuel Wilson",
+              "pos": "RB",
+              "pts": 10.1
+            },
+            {
+              "n": "Stefon Diggs",
+              "pos": "WR",
+              "pts": 9.9
+            },
+            {
+              "n": "Patrick Mahomes",
+              "pos": "QB",
+              "pts": 6.46
+            },
+            {
+              "n": "Parker Washington",
+              "pos": "WR",
+              "pts": 5.8
+            },
+            {
+              "n": "Jaylen Warren",
+              "pos": "RB",
+              "pts": 3.9
+            }
+          ],
+          "bb": [
+            {
+              "n": "Luther Burden III",
+              "pos": "WR",
+              "pts": 18.2
+            },
+            {
+              "n": "Garrett Wilson",
+              "pos": "WR",
+              "pts": 15.7
+            },
+            {
+              "n": "Mike Evans",
+              "pos": "WR",
+              "pts": 13.1
+            },
+            {
+              "n": "Kyle Monangai",
+              "pos": "RB",
+              "pts": 12.4
+            },
+            {
+              "n": "Omarion Hampton",
+              "pos": "RB",
+              "pts": 6.6
+            },
+            {
+              "n": "Chris Boswell",
+              "pos": "K",
+              "pts": 0
+            },
+            {
+              "n": "Davante Adams",
+              "pos": "WR",
+              "pts": 0
+            }
+          ]
+        },
+        {
+          "week": 15,
+          "status": "final",
+          "phase": "consolation",
+          "playoff": true,
+          "a": "benjlev",
+          "b": "AlastairL",
+          "pa": 128.68,
+          "pb": 133.66,
+          "ap": {
+            "QB": 16.18,
+            "RB": 56.1,
+            "WR": 36.5,
+            "TE": 6.9,
+            "K": 4,
+            "DEF": 9
+          },
+          "bp": {
+            "QB": 18.76,
+            "RB": 49.3,
+            "WR": 38,
+            "TE": 8.7,
+            "K": 12.9,
+            "DEF": 6
+          },
+          "as": [
+            {
+              "n": "Tetairoa McMillan",
+              "pos": "WR",
+              "pts": 31.6
+            },
+            {
+              "n": "Sean Tucker",
+              "pos": "RB",
+              "pts": 21.3
+            },
+            {
+              "n": "Josh Jacobs",
+              "pos": "RB",
+              "pts": 17
+            },
+            {
+              "n": "Joe Burrow",
+              "pos": "QB",
+              "pts": 16.18
+            },
+            {
+              "n": "Kyren Williams",
+              "pos": "RB",
+              "pts": 12.4
+            },
+            {
+              "n": "GB",
+              "pos": "DEF",
+              "pts": 9
+            },
+            {
+              "n": "Pat Freiermuth",
+              "pos": "TE",
+              "pts": 6.9
+            },
+            {
+              "n": "Breece Hall",
+              "pos": "RB",
+              "pts": 5.4
+            },
+            {
+              "n": "Amon-Ra St. Brown",
+              "pos": "WR",
+              "pts": 4.9
+            },
+            {
+              "n": "Cairo Santos",
+              "pos": "K",
+              "pts": 4
+            }
+          ],
+          "bs": [
+            {
+              "n": "Christian McCaffrey",
+              "pos": "RB",
+              "pts": 24.7
+            },
+            {
+              "n": "Cam Ward",
+              "pos": "QB",
+              "pts": 18.76
+            },
+            {
+              "n": "Malik Nabers",
+              "pos": "WR",
+              "pts": 18.4
+            },
+            {
+              "n": "Jaxon Smith-Njigba",
+              "pos": "WR",
+              "pts": 15
+            },
+            {
+              "n": "Bhayshul Tuten",
+              "pos": "RB",
+              "pts": 13.4
+            },
+            {
+              "n": "Cam Little",
+              "pos": "K",
+              "pts": 12.9
+            },
+            {
+              "n": "Raheim Sanders",
+              "pos": "RB",
+              "pts": 11.2
+            },
+            {
+              "n": "Travis Kelce",
+              "pos": "TE",
+              "pts": 8.7
+            },
+            {
+              "n": "KC",
+              "pos": "DEF",
+              "pts": 6
+            },
+            {
+              "n": "KC Concepcion Jr.",
+              "pos": "WR",
+              "pts": 4.6
+            }
+          ],
+          "ab": [
+            {
+              "n": "Dak Prescott",
+              "pos": "QB",
+              "pts": 28.04
+            },
+            {
+              "n": "RJ Harvey",
+              "pos": "RB",
+              "pts": 8.7
+            },
+            {
+              "n": "Saquon Barkley",
+              "pos": "RB",
+              "pts": 6.6
+            },
+            {
+              "n": "Emeka Egbuka",
+              "pos": "WR",
+              "pts": 3.1
+            },
+            {
+              "n": "Ted Hurst III",
+              "pos": "WR",
+              "pts": 2.4
+            },
+            {
+              "n": "Josh Downs",
+              "pos": "WR",
+              "pts": 1.1
+            }
+          ],
+          "bb": [
+            {
+              "n": "Kaelon Black",
+              "pos": "RB",
+              "pts": 9.1
+            },
+            {
+              "n": "Dylan Sampson",
+              "pos": "RB",
+              "pts": 7.2
+            },
+            {
+              "n": "Jordyn Tyson",
+              "pos": "WR",
+              "pts": 5.8
+            },
+            {
+              "n": "Caleb Douglas",
+              "pos": "WR",
+              "pts": 3.1
+            },
+            {
+              "n": "Quinshon Judkins",
+              "pos": "RB",
+              "pts": 0
+            },
+            {
+              "n": "Jeremiyah Love",
+              "pos": "RB",
+              "pts": 0
+            },
+            {
+              "n": "Lamar Jackson",
+              "pos": "QB",
+              "pts": 0
+            }
+          ]
         }
       ],
-      "byes": [],
+      "byes": [
+        {
+          "week": 15,
+          "manager": "joshjr11",
+          "pts": 0
+        },
+        {
+          "week": 15,
+          "manager": "GSac",
+          "pts": 77.88
+        }
+      ],
       "schedule": []
     }
   ],
   "meta": {
-    "generated": "2026-12-15T04:28:50.922Z"
+    "generated": "2026-12-22T15:33:15.200Z"
   }
 }
