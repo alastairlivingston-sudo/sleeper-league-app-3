@@ -230,7 +230,12 @@ async function main() {
     await flush();
   }
   ok("FR-12", !!card && (card.textContent || "").includes(`Week ${cur.lastFinalWeek}`), "This Week card shows the last final week");
-  ok("FR-12", !!card && card.querySelectorAll(".tw-game").length === 4 && card.querySelectorAll("tbody tr").length === 8, "card lists 4 results and an 8-row mini standings table");
+  // Counts come from the data: a playoff week has fewer games (byes) than a regular week.
+  const weekGames = (cur.games || []).filter((g) => g.week === cur.lastFinalWeek && (g.status || "final") === "final").length;
+  const nTeams = (cur.standings || []).length;
+  const twGames = card ? card.querySelectorAll(".tw-game").length : -1;
+  const twRows = card ? card.querySelectorAll("tbody tr").length : -1;
+  ok("FR-12", !!card && weekGames > 0 && twGames === weekGames && twRows === nTeams, `card lists ${weekGames} result(s) and a ${nTeams}-row mini standings table (got ${twGames}, ${twRows})`);
 
   // FR-13: Record Book renders every named record.
   const rbBtn = [...doc.querySelectorAll("button.tw-rb")].find((b) => /record book/i.test(b.textContent || ""));
@@ -242,7 +247,10 @@ async function main() {
     ok("FR-13", items.length === 17, `Record Book lists all 17 named records (got ${items.length})`);
     ok("FR-13", items.filter((i) => i.querySelector(".rb-row") && !/^—$/.test(i.querySelector(".rb-row").textContent)).length >= 16, "named records have rows");
     const mpl = items.find((i) => i.getAttribute("data-record") === "highestScoreInLoss");
-    ok("FR-13", !!mpl && /Alastair 151\.40 – 168\.56 Josh/.test(mpl.textContent), "a record row shows both sides of the game");
+    // Expected holder comes from the current data, so a new record can't make this stale.
+    const rec = expectedFromData();
+    const want = `${rec.loser} ${rec.lpf} – ${rec.wpf} ${rec.winner}`;
+    ok("FR-13", !!mpl && mpl.textContent.includes(want), `a record row shows both sides of the game (want "${want}")`);
     const close = [...doc.querySelectorAll("[data-testid=record-book] button")].find((b) => /close/i.test(b.textContent || ""));
     if (close) { await act(async () => { close.dispatchEvent(new window.Event("click", { bubbles: true })); }); await flush(); }
   }
