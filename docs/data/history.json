@@ -2241,7 +2241,7 @@
       "champion": null,
       "complete": false,
       "lastFinalWeek": 15,
-      "liveWeek": null,
+      "liveWeek": 16,
       "standings": [
         {
           "manager": "joshjr11",
@@ -2914,6 +2914,36 @@
           "b": "AlastairL",
           "pa": 128.68,
           "pb": 133.66
+        },
+        {
+          "week": 16,
+          "status": "live",
+          "phase": "playoff",
+          "playoff": true,
+          "a": "joshjr11",
+          "b": "sanfbe",
+          "pa": 0,
+          "pb": 0
+        },
+        {
+          "week": 16,
+          "status": "live",
+          "phase": "playoff",
+          "playoff": true,
+          "a": "dpol",
+          "b": "GSac",
+          "pa": 0,
+          "pb": 0
+        },
+        {
+          "week": 16,
+          "status": "live",
+          "phase": "consolation",
+          "playoff": true,
+          "a": "saulgoat",
+          "b": "drjkay",
+          "pa": 0,
+          "pb": 0
         }
       ],
       "byes": [
@@ -2932,6 +2962,6 @@
     }
   ],
   "meta": {
-    "generated": "2026-12-22T15:33:15.208Z"
+    "generated": "2026-12-23T15:30:03.798Z"
   }
 }

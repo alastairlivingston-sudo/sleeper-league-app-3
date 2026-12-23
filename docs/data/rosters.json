@@ -16,11 +16,6 @@
       "pos": "WR"
     },
     {
-      "id": "11646",
-      "name": "Jalen Coker",
-      "pos": "WR"
-    },
-    {
       "id": "12506",
       "name": "Harold Fannin Jr.",
       "pos": "TE"
@@ -38,6 +33,11 @@
     {
       "id": "13337",
       "name": "Emmett Johnson",
+      "pos": "RB"
+    },
+    {
+      "id": "4147",
+      "name": "Samaje Perine",
       "pos": "RB"
     },
     {
@@ -71,9 +71,9 @@
       "pos": "RB"
     },
     {
-      "id": "9229",
-      "name": "Anthony Richardson Sr.",
-      "pos": "QB"
+      "id": "9756",
+      "name": "Jordan Addison",
+      "pos": "WR"
     },
     {
       "id": "TB",
@@ -175,8 +175,8 @@
       "pos": "K"
     },
     {
-      "id": "2449",
-      "name": "Stefon Diggs",
+      "id": "13670",
+      "name": "Harrison Wallace III",
       "pos": "WR"
     },
     {
@@ -436,11 +436,6 @@
       "pos": "K"
     },
     {
-      "id": "12469",
-      "name": "Dylan Sampson",
-      "pos": "RB"
-    },
-    {
       "id": "12472",
       "name": "Raheim Sanders",
       "pos": "RB"
@@ -501,6 +496,11 @@
       "pos": "QB"
     },
     {
+      "id": "9225",
+      "name": "Tank Bigsby",
+      "pos": "RB"
+    },
+    {
       "id": "9488",
       "name": "Jaxon Smith-Njigba",
       "pos": "WR"
@@ -511,8 +511,8 @@
       "pos": "DEF"
     },
     {
-      "id": "KC",
-      "name": "Kansas City Chiefs",
+      "id": "LAR",
+      "name": "Los Angeles Rams",
       "pos": "DEF"
     }
   ],
@@ -558,11 +558,6 @@
       "pos": "RB"
     },
     {
-      "id": "5872",
-      "name": "Deebo Samuel Sr.",
-      "pos": "WR"
-    },
-    {
       "id": "5947",
       "name": "Jakobi Meyers",
       "pos": "WR"
@@ -586,6 +581,11 @@
       "id": "8148",
       "name": "Jameson Williams",
       "pos": "WR"
+    },
+    {
+      "id": "8154",
+      "name": "Brian Robinson Jr.",
+      "pos": "RB"
     },
     {
       "id": "8183",
@@ -615,14 +615,19 @@
       "pos": "K"
     },
     {
-      "id": "13968",
-      "name": "Drew Stevens",
-      "pos": "K"
+      "id": "13269",
+      "name": "Fernando Mendoza",
+      "pos": "QB"
     },
     {
       "id": "5967",
       "name": "Tony Pollard",
       "pos": "RB"
+    },
+    {
+      "id": "6083",
+      "name": "Matt Gay",
+      "pos": "K"
     },
     {
       "id": "7569",
@@ -670,18 +675,13 @@
       "pos": "QB"
     },
     {
-      "id": "9758",
-      "name": "C.J. Stroud",
-      "pos": "QB"
-    },
-    {
       "id": "9997",
       "name": "Zay Flowers",
       "pos": "WR"
     },
     {
-      "id": "JAX",
-      "name": "Jacksonville Jaguars",
+      "id": "DET",
+      "name": "Detroit Lions",
       "pos": "DEF"
     },
     {
