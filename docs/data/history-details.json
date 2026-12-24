@@ -51279,10 +51279,10 @@
         {
           "week": 16,
           "status": "live",
-          "phase": "playoff",
+          "phase": "consolation",
           "playoff": true,
           "a": "joshjr11",
-          "b": "sanfbe",
+          "b": "GSac",
           "pa": 0,
           "pb": 0,
           "ap": {
@@ -51349,52 +51349,52 @@
           ],
           "bs": [
             {
-              "n": "Bryce Young",
+              "n": "Brock Purdy",
               "pos": "QB",
               "pts": 0
             },
             {
-              "n": "Tony Pollard",
+              "n": "Bijan Robinson",
               "pos": "RB",
               "pts": 0
             },
             {
-              "n": "Rhamondre Stevenson",
+              "n": "Derrick Henry",
               "pos": "RB",
               "pts": 0
             },
             {
-              "n": "Zay Flowers",
+              "n": "Jameson Williams",
               "pos": "WR",
               "pts": 0
             },
             {
-              "n": "Nico Collins",
+              "n": "Ladd McConkey",
               "pos": "WR",
               "pts": 0
             },
             {
-              "n": "Trey McBride",
+              "n": "Isaiah Likely",
               "pos": "TE",
               "pts": 0
             },
             {
-              "n": "Jahmyr Gibbs",
+              "n": "Travis Etienne Jr.",
               "pos": "RB",
               "pts": 0
             },
             {
-              "n": "George Pickens",
+              "n": "Jakobi Meyers",
               "pos": "WR",
               "pts": 0
             },
             {
-              "n": "Spencer Shrader",
+              "n": "Tyler Bass",
               "pos": "K",
               "pts": 0
             },
             {
-              "n": "WAS",
+              "n": "NYJ",
               "pos": "DEF",
               "pts": 0
             }
@@ -51438,32 +51438,32 @@
           ],
           "bb": [
             {
-              "n": "Adonai Mitchell",
+              "n": "Rashee Rice",
               "pos": "WR",
               "pts": 0
             },
             {
-              "n": "Fernando Mendoza",
+              "n": "Caleb Williams",
               "pos": "QB",
               "pts": 0
             },
             {
-              "n": "Matt Gay",
-              "pos": "K",
+              "n": "Terrance Ferguson",
+              "pos": "TE",
               "pts": 0
             },
             {
-              "n": "Khalil Shakir",
-              "pos": "WR",
-              "pts": 0
-            },
-            {
-              "n": "Jordan Mason",
+              "n": "Jacory Croskey-Merritt",
               "pos": "RB",
               "pts": 0
             },
             {
-              "n": "De'Von Achane",
+              "n": "Aaron Jones Sr.",
+              "pos": "RB",
+              "pts": 0
+            },
+            {
+              "n": "Brian Robinson Jr.",
               "pos": "RB",
               "pts": 0
             }
@@ -51475,7 +51475,7 @@
           "phase": "playoff",
           "playoff": true,
           "a": "dpol",
-          "b": "GSac",
+          "b": "sanfbe",
           "pa": 0,
           "pb": 0,
           "ap": {
@@ -51548,52 +51548,52 @@
           ],
           "bs": [
             {
-              "n": "Brock Purdy",
+              "n": "Fernando Mendoza",
               "pos": "QB",
               "pts": 0
             },
             {
-              "n": "Bijan Robinson",
+              "n": "Tony Pollard",
               "pos": "RB",
               "pts": 0
             },
             {
-              "n": "Derrick Henry",
+              "n": "Rhamondre Stevenson",
               "pos": "RB",
               "pts": 0
             },
             {
-              "n": "Jameson Williams",
+              "n": "Zay Flowers",
               "pos": "WR",
               "pts": 0
             },
             {
-              "n": "Ladd McConkey",
+              "n": "Nico Collins",
               "pos": "WR",
               "pts": 0
             },
             {
-              "n": "Isaiah Likely",
+              "n": "Trey McBride",
               "pos": "TE",
               "pts": 0
             },
             {
-              "n": "Travis Etienne Jr.",
+              "n": "Jahmyr Gibbs",
               "pos": "RB",
               "pts": 0
             },
             {
-              "n": "Jakobi Meyers",
+              "n": "George Pickens",
               "pos": "WR",
               "pts": 0
             },
             {
-              "n": "Tyler Bass",
+              "n": "Matt Gay",
               "pos": "K",
               "pts": 0
             },
             {
-              "n": "SF",
+              "n": "DET",
               "pos": "DEF",
               "pts": 0
             }
@@ -51627,38 +51627,33 @@
           ],
           "bb": [
             {
-              "n": "Rashee Rice",
+              "n": "Adonai Mitchell",
               "pos": "WR",
               "pts": 0
             },
             {
-              "n": "Caleb Williams",
+              "n": "Spencer Shrader",
+              "pos": "K",
+              "pts": 0
+            },
+            {
+              "n": "Khalil Shakir",
+              "pos": "WR",
+              "pts": 0
+            },
+            {
+              "n": "Jordan Mason",
+              "pos": "RB",
+              "pts": 0
+            },
+            {
+              "n": "De'Von Achane",
+              "pos": "RB",
+              "pts": 0
+            },
+            {
+              "n": "Bryce Young",
               "pos": "QB",
-              "pts": 0
-            },
-            {
-              "n": "Terrance Ferguson",
-              "pos": "TE",
-              "pts": 0
-            },
-            {
-              "n": "Jacory Croskey-Merritt",
-              "pos": "RB",
-              "pts": 0
-            },
-            {
-              "n": "Konata Mumpfield",
-              "pos": "WR",
-              "pts": 0
-            },
-            {
-              "n": "Aaron Jones Sr.",
-              "pos": "RB",
-              "pts": 0
-            },
-            {
-              "n": "Brian Robinson Jr.",
-              "pos": "RB",
               "pts": 0
             }
           ]
@@ -51690,7 +51685,7 @@
           },
           "as": [
             {
-              "n": "Baker Mayfield",
+              "n": "Jared Goff",
               "pos": "QB",
               "pts": 0
             },
@@ -51809,7 +51804,7 @@
               "pts": 0
             },
             {
-              "n": "Jared Goff",
+              "n": "Baker Mayfield",
               "pos": "QB",
               "pts": 0
             },
@@ -51878,17 +51873,12 @@
           "week": 15,
           "manager": "joshjr11",
           "pts": 0
-        },
-        {
-          "week": 15,
-          "manager": "GSac",
-          "pts": 77.88
         }
       ],
       "schedule": []
     }
   ],
   "meta": {
-    "generated": "2026-12-23T15:30:03.789Z"
+    "generated": "2026-12-24T15:25:42.130Z"
   }
 }

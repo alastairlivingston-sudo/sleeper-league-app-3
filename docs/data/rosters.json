@@ -436,11 +436,6 @@
       "pos": "K"
     },
     {
-      "id": "12472",
-      "name": "Raheim Sanders",
-      "pos": "RB"
-    },
-    {
       "id": "12490",
       "name": "Bhayshul Tuten",
       "pos": "RB"
@@ -449,6 +444,11 @@
       "id": "12512",
       "name": "Quinshon Judkins",
       "pos": "RB"
+    },
+    {
+      "id": "12517",
+      "name": "Colston Loveland",
+      "pos": "TE"
     },
     {
       "id": "12522",
@@ -543,11 +543,6 @@
       "pos": "RB"
     },
     {
-      "id": "12718",
-      "name": "Konata Mumpfield",
-      "pos": "WR"
-    },
-    {
       "id": "3198",
       "name": "Derrick Henry",
       "pos": "RB"
@@ -596,6 +591,11 @@
       "id": "9509",
       "name": "Bijan Robinson",
       "pos": "RB"
+    },
+    {
+      "id": "NYJ",
+      "name": "New York Jets",
+      "pos": "DEF"
     },
     {
       "id": "SF",
