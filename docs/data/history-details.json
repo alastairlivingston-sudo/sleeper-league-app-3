@@ -51332,12 +51332,12 @@
               "pts": 0
             },
             {
-              "n": "Drake London",
-              "pos": "WR",
+              "n": "Harold Fannin Jr.",
+              "pos": "TE",
               "pts": 0
             },
             {
-              "n": "Carnell Tate",
+              "n": "Drake London",
               "pos": "WR",
               "pts": 0
             },
@@ -51406,13 +51406,13 @@
               "pts": 0
             },
             {
-              "n": "Harold Fannin Jr.",
-              "pos": "TE",
+              "n": "TreVeyon Henderson",
+              "pos": "RB",
               "pts": 0
             },
             {
-              "n": "TreVeyon Henderson",
-              "pos": "RB",
+              "n": "Carnell Tate",
+              "pos": "WR",
               "pts": 0
             },
             {
@@ -51477,7 +51477,7 @@
           "a": "dpol",
           "b": "sanfbe",
           "pa": 0,
-          "pb": 0,
+          "pb": 2.8,
           "ap": {
             "QB": 0,
             "RB": 0,
@@ -51489,7 +51489,7 @@
           "bp": {
             "QB": 0,
             "RB": 0,
-            "WR": 0,
+            "WR": 2.8,
             "TE": 0,
             "K": 0,
             "DEF": 0
@@ -51548,6 +51548,11 @@
           ],
           "bs": [
             {
+              "n": "Nico Collins",
+              "pos": "WR",
+              "pts": 2.8
+            },
+            {
               "n": "Fernando Mendoza",
               "pos": "QB",
               "pts": 0
@@ -51564,11 +51569,6 @@
             },
             {
               "n": "Zay Flowers",
-              "pos": "WR",
-              "pts": 0
-            },
-            {
-              "n": "Nico Collins",
               "pos": "WR",
               "pts": 0
             },
@@ -51672,8 +51672,7 @@
             "RB": 0,
             "WR": 0,
             "TE": 0,
-            "K": 0,
-            "DEF": 0
+            "K": 0
           },
           "bp": {
             "QB": 0,
@@ -51695,7 +51694,7 @@
               "pts": 0
             },
             {
-              "n": "Zach Charbonnet",
+              "n": "Braelon Allen",
               "pos": "RB",
               "pts": 0
             },
@@ -51710,12 +51709,12 @@
               "pts": 0
             },
             {
-              "n": "Cade Otton",
+              "n": "Sam LaPorta",
               "pos": "TE",
               "pts": 0
             },
             {
-              "n": "Braelon Allen",
+              "n": "Cam Skattebo",
               "pos": "RB",
               "pts": 0
             },
@@ -51728,11 +51727,6 @@
               "n": "Brandon Aubrey",
               "pos": "K",
               "pts": 0
-            },
-            {
-              "n": "DEN",
-              "pos": "DEF",
-              "pts": 0
             }
           ],
           "bs": [
@@ -51742,7 +51736,7 @@
               "pts": 0
             },
             {
-              "n": "Jonathan Taylor",
+              "n": "Omarion Hampton",
               "pos": "RB",
               "pts": 0
             },
@@ -51789,14 +51783,9 @@
           ],
           "ab": [
             {
-              "n": "Sam LaPorta",
-              "pos": "TE",
-              "pts": 0
-            },
-            {
-              "n": "Cam Skattebo",
-              "pos": "RB",
-              "pts": 0
+              "n": "DeVonta Smith",
+              "pos": "WR",
+              "pts": 5.9
             },
             {
               "n": "Ollie Gordon II",
@@ -51814,8 +51803,8 @@
               "pts": 0
             },
             {
-              "n": "DeVonta Smith",
-              "pos": "WR",
+              "n": "Cade Otton",
+              "pos": "TE",
               "pts": 0
             },
             {
@@ -51827,14 +51816,14 @@
               "n": "Puka Nacua",
               "pos": "WR",
               "pts": 0
+            },
+            {
+              "n": "Zach Charbonnet",
+              "pos": "RB",
+              "pts": 0
             }
           ],
           "bb": [
-            {
-              "n": "Omarion Hampton",
-              "pos": "RB",
-              "pts": 0
-            },
             {
               "n": "Luther Burden III",
               "pos": "WR",
@@ -51861,6 +51850,11 @@
               "pts": 0
             },
             {
+              "n": "Jonathan Taylor",
+              "pos": "RB",
+              "pts": 0
+            },
+            {
               "n": "Garrett Wilson",
               "pos": "WR",
               "pts": 0
@@ -51879,6 +51873,6 @@
     }
   ],
   "meta": {
-    "generated": "2026-12-24T15:25:42.130Z"
+    "generated": "2026-12-25T15:28:21.427Z"
   }
 }
