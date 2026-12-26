@@ -2922,8 +2922,8 @@
           "playoff": true,
           "a": "joshjr11",
           "b": "GSac",
-          "pa": 0,
-          "pb": 0
+          "pa": 8.6,
+          "pb": 7.3
         },
         {
           "week": 16,
@@ -2932,7 +2932,7 @@
           "playoff": true,
           "a": "dpol",
           "b": "sanfbe",
-          "pa": 0,
+          "pa": 47.36,
           "pb": 2.8
         },
         {
@@ -2942,8 +2942,8 @@
           "playoff": true,
           "a": "saulgoat",
           "b": "drjkay",
-          "pa": 0,
-          "pb": 0
+          "pa": 14,
+          "pb": 90.44
         }
       ],
       "byes": [
@@ -2957,6 +2957,6 @@
     }
   ],
   "meta": {
-    "generated": "2026-12-25T15:28:21.437Z"
+    "generated": "2026-12-26T14:40:18.591Z"
   }
 }

@@ -1,6 +1,11 @@
 {
   "Denver Brochos (@joshjr11)": [
     {
+      "id": "11539",
+      "name": "Jake Bates",
+      "pos": "K"
+    },
+    {
       "id": "11584",
       "name": "Bucky Irving",
       "pos": "RB"
@@ -19,11 +24,6 @@
       "id": "12506",
       "name": "Harold Fannin Jr.",
       "pos": "TE"
-    },
-    {
-      "id": "12529",
-      "name": "TreVeyon Henderson",
-      "pos": "RB"
     },
     {
       "id": "13279",
@@ -56,14 +56,14 @@
       "pos": "RB"
     },
     {
+      "id": "7839",
+      "name": "Evan McPherson",
+      "pos": "K"
+    },
+    {
       "id": "8112",
       "name": "Drake London",
       "pos": "WR"
-    },
-    {
-      "id": "8132",
-      "name": "Tyler Allgeier",
-      "pos": "RB"
     },
     {
       "id": "8151",
@@ -464,11 +464,6 @@
       "id": "13287",
       "name": "Jeremiyah Love",
       "pos": "RB"
-    },
-    {
-      "id": "13296",
-      "name": "Caleb Douglas",
-      "pos": "WR"
     },
     {
       "id": "13298",

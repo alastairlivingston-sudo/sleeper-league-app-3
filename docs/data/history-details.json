@@ -51283,13 +51283,14 @@
           "playoff": true,
           "a": "joshjr11",
           "b": "GSac",
-          "pa": 0,
-          "pb": 0,
+          "pa": 8.6,
+          "pb": 7.3,
           "ap": {
             "QB": 0,
             "RB": 0,
-            "WR": 0,
+            "WR": 8.6,
             "TE": 0,
+            "K": 0,
             "DEF": 0
           },
           "bp": {
@@ -51297,10 +51298,15 @@
             "RB": 0,
             "WR": 0,
             "TE": 0,
-            "K": 0,
+            "K": 7.3,
             "DEF": 0
           },
           "as": [
+            {
+              "n": "Rome Odunze",
+              "pos": "WR",
+              "pts": 8.6
+            },
             {
               "n": "Trevor Lawrence",
               "pos": "QB",
@@ -51314,11 +51320,6 @@
             {
               "n": "Javonte Williams",
               "pos": "RB",
-              "pts": 0
-            },
-            {
-              "n": "Rome Odunze",
-              "pos": "WR",
               "pts": 0
             },
             {
@@ -51337,8 +51338,13 @@
               "pts": 0
             },
             {
-              "n": "Drake London",
+              "n": "Jordan Addison",
               "pos": "WR",
+              "pts": 0
+            },
+            {
+              "n": "Jake Bates",
+              "pos": "K",
               "pts": 0
             },
             {
@@ -51348,6 +51354,11 @@
             }
           ],
           "bs": [
+            {
+              "n": "Tyler Bass",
+              "pos": "K",
+              "pts": 7.3
+            },
             {
               "n": "Brock Purdy",
               "pos": "QB",
@@ -51389,11 +51400,6 @@
               "pts": 0
             },
             {
-              "n": "Tyler Bass",
-              "pos": "K",
-              "pts": 0
-            },
-            {
               "n": "NYJ",
               "pos": "DEF",
               "pts": 0
@@ -51402,11 +51408,6 @@
           "ab": [
             {
               "n": "Bucky Irving",
-              "pos": "RB",
-              "pts": 0
-            },
-            {
-              "n": "TreVeyon Henderson",
               "pos": "RB",
               "pts": 0
             },
@@ -51426,25 +51427,25 @@
               "pts": 0
             },
             {
-              "n": "Tyler Allgeier",
-              "pos": "RB",
+              "n": "Evan McPherson",
+              "pos": "K",
               "pts": 0
             },
             {
-              "n": "Jordan Addison",
+              "n": "Drake London",
               "pos": "WR",
               "pts": 0
             }
           ],
           "bb": [
             {
-              "n": "Rashee Rice",
-              "pos": "WR",
-              "pts": 0
-            },
-            {
               "n": "Caleb Williams",
               "pos": "QB",
+              "pts": 7.4
+            },
+            {
+              "n": "Rashee Rice",
+              "pos": "WR",
               "pts": 0
             },
             {
@@ -51476,12 +51477,12 @@
           "playoff": true,
           "a": "dpol",
           "b": "sanfbe",
-          "pa": 0,
+          "pa": 47.36,
           "pb": 2.8,
           "ap": {
-            "QB": 0,
-            "RB": 0,
-            "WR": 0,
+            "QB": 15.2,
+            "RB": 11.6,
+            "WR": 20.56,
             "TE": 0,
             "K": 0,
             "DEF": 0
@@ -51498,26 +51499,26 @@
             {
               "n": "Jordan Love",
               "pos": "QB",
-              "pts": 0
+              "pts": 15.2
+            },
+            {
+              "n": "DJ Moore",
+              "pos": "WR",
+              "pts": 12.5
             },
             {
               "n": "James Cook III",
               "pos": "RB",
-              "pts": 0
-            },
-            {
-              "n": "Chuba Hubbard",
-              "pos": "RB",
-              "pts": 0
-            },
-            {
-              "n": "Justin Jefferson",
-              "pos": "WR",
-              "pts": 0
+              "pts": 11.6
             },
             {
               "n": "Christian Watson",
               "pos": "WR",
+              "pts": 8.06
+            },
+            {
+              "n": "Chuba Hubbard",
+              "pos": "RB",
               "pts": 0
             },
             {
@@ -51526,8 +51527,8 @@
               "pts": 0
             },
             {
-              "n": "Jaylen Warren",
-              "pos": "RB",
+              "n": "Justin Jefferson",
+              "pos": "WR",
               "pts": 0
             },
             {
@@ -51602,7 +51603,7 @@
             {
               "n": "Emanuel Wilson",
               "pos": "RB",
-              "pts": 0
+              "pts": 12.9
             },
             {
               "n": "Harrison Wallace III",
@@ -51615,8 +51616,8 @@
               "pts": 0
             },
             {
-              "n": "DJ Moore",
-              "pos": "WR",
+              "n": "Jaylen Warren",
+              "pos": "RB",
               "pts": 0
             },
             {
@@ -51627,6 +51628,11 @@
           ],
           "bb": [
             {
+              "n": "Khalil Shakir",
+              "pos": "WR",
+              "pts": 19.8
+            },
+            {
               "n": "Adonai Mitchell",
               "pos": "WR",
               "pts": 0
@@ -51634,11 +51640,6 @@
             {
               "n": "Spencer Shrader",
               "pos": "K",
-              "pts": 0
-            },
-            {
-              "n": "Khalil Shakir",
-              "pos": "WR",
               "pts": 0
             },
             {
@@ -51665,32 +51666,32 @@
           "playoff": true,
           "a": "saulgoat",
           "b": "drjkay",
-          "pa": 0,
-          "pb": 0,
+          "pa": 14,
+          "pb": 90.44,
           "ap": {
             "QB": 0,
-            "RB": 0,
+            "RB": 14,
             "WR": 0,
             "TE": 0,
             "K": 0
           },
           "bp": {
-            "QB": 0,
-            "RB": 0,
-            "WR": 0,
+            "QB": 26.14,
+            "RB": 27.7,
+            "WR": 36.6,
             "TE": 0,
             "K": 0,
             "DEF": 0
           },
           "as": [
             {
-              "n": "Jared Goff",
-              "pos": "QB",
-              "pts": 0
-            },
-            {
               "n": "Blake Corum",
               "pos": "RB",
+              "pts": 14
+            },
+            {
+              "n": "Jared Goff",
+              "pos": "QB",
               "pts": 0
             },
             {
@@ -51733,15 +51734,30 @@
             {
               "n": "Josh Allen",
               "pos": "QB",
-              "pts": 0
+              "pts": 26.14
             },
             {
-              "n": "Omarion Hampton",
-              "pos": "RB",
-              "pts": 0
+              "n": "Pat Bryant",
+              "pos": "WR",
+              "pts": 22.1
             },
             {
               "n": "D'Andre Swift",
+              "pos": "RB",
+              "pts": 21
+            },
+            {
+              "n": "Matthew Golden",
+              "pos": "WR",
+              "pts": 14.5
+            },
+            {
+              "n": "Jonah Coleman",
+              "pos": "RB",
+              "pts": 6.7
+            },
+            {
+              "n": "Omarion Hampton",
               "pos": "RB",
               "pts": 0
             },
@@ -51751,23 +51767,8 @@
               "pts": 0
             },
             {
-              "n": "Matthew Golden",
-              "pos": "WR",
-              "pts": 0
-            },
-            {
               "n": "George Kittle",
               "pos": "TE",
-              "pts": 0
-            },
-            {
-              "n": "Pat Bryant",
-              "pos": "WR",
-              "pts": 0
-            },
-            {
-              "n": "Jonah Coleman",
-              "pos": "RB",
               "pts": 0
             },
             {
@@ -51825,14 +51826,14 @@
           ],
           "bb": [
             {
-              "n": "Luther Burden III",
-              "pos": "WR",
-              "pts": 0
-            },
-            {
               "n": "Kyle Monangai",
               "pos": "RB",
-              "pts": 0
+              "pts": 7.3
+            },
+            {
+              "n": "Luther Burden III",
+              "pos": "WR",
+              "pts": 3.7
             },
             {
               "n": "Chris Boswell",
@@ -51873,6 +51874,6 @@
     }
   ],
   "meta": {
-    "generated": "2026-12-25T15:28:21.427Z"
+    "generated": "2026-12-26T14:40:18.580Z"
   }
 }
