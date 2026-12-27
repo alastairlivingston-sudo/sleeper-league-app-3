@@ -51283,12 +51283,12 @@
           "playoff": true,
           "a": "joshjr11",
           "b": "GSac",
-          "pa": 8.6,
+          "pa": 50.2,
           "pb": 7.3,
           "ap": {
             "QB": 0,
-            "RB": 0,
-            "WR": 8.6,
+            "RB": 30.1,
+            "WR": 20.1,
             "TE": 0,
             "K": 0,
             "DEF": 0
@@ -51302,6 +51302,16 @@
             "DEF": 0
           },
           "as": [
+            {
+              "n": "Samaje Perine",
+              "pos": "RB",
+              "pts": 30.1
+            },
+            {
+              "n": "Ja'Marr Chase",
+              "pos": "WR",
+              "pts": 11.5
+            },
             {
               "n": "Rome Odunze",
               "pos": "WR",
@@ -51318,16 +51328,6 @@
               "pts": 0
             },
             {
-              "n": "Javonte Williams",
-              "pos": "RB",
-              "pts": 0
-            },
-            {
-              "n": "Ja'Marr Chase",
-              "pos": "WR",
-              "pts": 0
-            },
-            {
               "n": "Brock Bowers",
               "pos": "TE",
               "pts": 0
@@ -51338,8 +51338,8 @@
               "pts": 0
             },
             {
-              "n": "Jordan Addison",
-              "pos": "WR",
+              "n": "Javonte Williams",
+              "pos": "RB",
               "pts": 0
             },
             {
@@ -51365,7 +51365,7 @@
               "pts": 0
             },
             {
-              "n": "Bijan Robinson",
+              "n": "Travis Etienne Jr.",
               "pos": "RB",
               "pts": 0
             },
@@ -51390,7 +51390,7 @@
               "pts": 0
             },
             {
-              "n": "Travis Etienne Jr.",
+              "n": "Brian Robinson Jr.",
               "pos": "RB",
               "pts": 0
             },
@@ -51407,8 +51407,23 @@
           ],
           "ab": [
             {
+              "n": "Evan McPherson",
+              "pos": "K",
+              "pts": 14.1
+            },
+            {
+              "n": "Jordan Addison",
+              "pos": "WR",
+              "pts": 4.7
+            },
+            {
               "n": "Bucky Irving",
               "pos": "RB",
+              "pts": 0
+            },
+            {
+              "n": "Elic Ayomanor",
+              "pos": "WR",
               "pts": 0
             },
             {
@@ -51422,22 +51437,22 @@
               "pts": 0
             },
             {
-              "n": "Samaje Perine",
-              "pos": "RB",
-              "pts": 0
-            },
-            {
-              "n": "Evan McPherson",
-              "pos": "K",
-              "pts": 0
-            },
-            {
               "n": "Drake London",
               "pos": "WR",
               "pts": 0
             }
           ],
           "bb": [
+            {
+              "n": "Jacory Croskey-Merritt",
+              "pos": "RB",
+              "pts": 20.7
+            },
+            {
+              "n": "Aaron Jones Sr.",
+              "pos": "RB",
+              "pts": 11
+            },
             {
               "n": "Caleb Williams",
               "pos": "QB",
@@ -51454,17 +51469,7 @@
               "pts": 0
             },
             {
-              "n": "Jacory Croskey-Merritt",
-              "pos": "RB",
-              "pts": 0
-            },
-            {
-              "n": "Aaron Jones Sr.",
-              "pos": "RB",
-              "pts": 0
-            },
-            {
-              "n": "Brian Robinson Jr.",
+              "n": "Bijan Robinson",
               "pos": "RB",
               "pts": 0
             }
@@ -51477,15 +51482,15 @@
           "playoff": true,
           "a": "dpol",
           "b": "sanfbe",
-          "pa": 47.36,
+          "pa": 76.16,
           "pb": 2.8,
           "ap": {
             "QB": 15.2,
             "RB": 11.6,
-            "WR": 20.56,
-            "TE": 0,
-            "K": 0,
-            "DEF": 0
+            "WR": 29.46,
+            "TE": 6.4,
+            "K": 6.5,
+            "DEF": 7
           },
           "bp": {
             "QB": 0,
@@ -51512,9 +51517,29 @@
               "pts": 11.6
             },
             {
+              "n": "Justin Jefferson",
+              "pos": "WR",
+              "pts": 8.9
+            },
+            {
               "n": "Christian Watson",
               "pos": "WR",
               "pts": 8.06
+            },
+            {
+              "n": "MIN",
+              "pos": "DEF",
+              "pts": 7
+            },
+            {
+              "n": "Will Reichard",
+              "pos": "K",
+              "pts": 6.5
+            },
+            {
+              "n": "T.J. Hockenson",
+              "pos": "TE",
+              "pts": 6.4
             },
             {
               "n": "Chuba Hubbard",
@@ -51522,28 +51547,8 @@
               "pts": 0
             },
             {
-              "n": "T.J. Hockenson",
-              "pos": "TE",
-              "pts": 0
-            },
-            {
-              "n": "Justin Jefferson",
-              "pos": "WR",
-              "pts": 0
-            },
-            {
               "n": "Parker Washington",
               "pos": "WR",
-              "pts": 0
-            },
-            {
-              "n": "Will Reichard",
-              "pos": "K",
-              "pts": 0
-            },
-            {
-              "n": "MIN",
-              "pos": "DEF",
               "pts": 0
             }
           ],
@@ -51633,18 +51638,18 @@
               "pts": 19.8
             },
             {
-              "n": "Adonai Mitchell",
-              "pos": "WR",
-              "pts": 0
+              "n": "Jordan Mason",
+              "pos": "RB",
+              "pts": 7.5
             },
             {
               "n": "Spencer Shrader",
               "pos": "K",
-              "pts": 0
+              "pts": 4.1
             },
             {
-              "n": "Jordan Mason",
-              "pos": "RB",
+              "n": "Adonai Mitchell",
+              "pos": "WR",
               "pts": 0
             },
             {
@@ -51666,12 +51671,12 @@
           "playoff": true,
           "a": "saulgoat",
           "b": "drjkay",
-          "pa": 14,
+          "pa": 20.8,
           "pb": 90.44,
           "ap": {
             "QB": 0,
             "RB": 14,
-            "WR": 0,
+            "WR": 6.8,
             "TE": 0,
             "K": 0
           },
@@ -51690,6 +51695,11 @@
               "pts": 14
             },
             {
+              "n": "Tee Higgins",
+              "pos": "WR",
+              "pts": 6.8
+            },
+            {
               "n": "Jared Goff",
               "pos": "QB",
               "pts": 0
@@ -51701,11 +51711,6 @@
             },
             {
               "n": "CeeDee Lamb",
-              "pos": "WR",
-              "pts": 0
-            },
-            {
-              "n": "Tee Higgins",
               "pos": "WR",
               "pts": 0
             },
@@ -51826,6 +51831,11 @@
           ],
           "bb": [
             {
+              "n": "Jonathan Taylor",
+              "pos": "RB",
+              "pts": 13
+            },
+            {
               "n": "Kyle Monangai",
               "pos": "RB",
               "pts": 7.3
@@ -51851,11 +51861,6 @@
               "pts": 0
             },
             {
-              "n": "Jonathan Taylor",
-              "pos": "RB",
-              "pts": 0
-            },
-            {
               "n": "Garrett Wilson",
               "pos": "WR",
               "pts": 0
@@ -51874,6 +51879,6 @@
     }
   ],
   "meta": {
-    "generated": "2026-12-26T14:40:18.580Z"
+    "generated": "2026-12-27T15:03:25.515Z"
   }
 }

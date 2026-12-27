@@ -21,6 +21,11 @@
       "pos": "WR"
     },
     {
+      "id": "12499",
+      "name": "Elic Ayomanor",
+      "pos": "WR"
+    },
+    {
       "id": "12506",
       "name": "Harold Fannin Jr.",
       "pos": "TE"
@@ -56,11 +61,6 @@
       "pos": "RB"
     },
     {
-      "id": "7839",
-      "name": "Evan McPherson",
-      "pos": "K"
-    },
-    {
       "id": "8112",
       "name": "Drake London",
       "pos": "WR"
@@ -71,9 +71,9 @@
       "pos": "RB"
     },
     {
-      "id": "9756",
-      "name": "Jordan Addison",
-      "pos": "WR"
+      "id": "KC",
+      "name": "Kansas City Chiefs",
+      "pos": "DEF"
     },
     {
       "id": "TB",
