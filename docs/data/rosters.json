@@ -21,9 +21,14 @@
       "pos": "WR"
     },
     {
-      "id": "12499",
-      "name": "Elic Ayomanor",
-      "pos": "WR"
+      "id": "11655",
+      "name": "Tyrone Tracy Jr.",
+      "pos": "RB"
+    },
+    {
+      "id": "11729",
+      "name": "Sione Vaki",
+      "pos": "RB"
     },
     {
       "id": "12506",
@@ -34,11 +39,6 @@
       "id": "13279",
       "name": "Carnell Tate",
       "pos": "WR"
-    },
-    {
-      "id": "13337",
-      "name": "Emmett Johnson",
-      "pos": "RB"
     },
     {
       "id": "4147",
@@ -441,23 +441,23 @@
       "pos": "RB"
     },
     {
-      "id": "12512",
-      "name": "Quinshon Judkins",
-      "pos": "RB"
-    },
-    {
-      "id": "12517",
-      "name": "Colston Loveland",
-      "pos": "TE"
-    },
-    {
       "id": "12522",
       "name": "Cam Ward",
       "pos": "QB"
     },
     {
+      "id": "12535",
+      "name": "Isaac TeSlaa",
+      "pos": "WR"
+    },
+    {
       "id": "13281",
       "name": "Jordyn Tyson",
+      "pos": "WR"
+    },
+    {
+      "id": "13285",
+      "name": "Malachi Fields",
       "pos": "WR"
     },
     {
@@ -600,6 +600,11 @@
   ],
   "Twinder Swindler (@sanfbe)": [
     {
+      "id": "11565",
+      "name": "J.J. McCarthy",
+      "pos": "QB"
+    },
+    {
       "id": "11625",
       "name": "Adonai Mitchell",
       "pos": "WR"
@@ -677,11 +682,6 @@
     {
       "id": "DET",
       "name": "Detroit Lions",
-      "pos": "DEF"
-    },
-    {
-      "id": "WAS",
-      "name": "Washington Commanders",
       "pos": "DEF"
     }
   ]
