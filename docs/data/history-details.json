@@ -39185,8 +39185,8 @@
       "name": "Borehamwood",
       "champion": null,
       "complete": false,
-      "lastFinalWeek": 15,
-      "liveWeek": 16,
+      "lastFinalWeek": 16,
+      "liveWeek": null,
       "standings": [
         {
           "manager": "joshjr11",
@@ -51278,26 +51278,26 @@
         },
         {
           "week": 16,
-          "status": "live",
+          "status": "final",
           "phase": "consolation",
           "playoff": true,
           "a": "joshjr11",
           "b": "GSac",
-          "pa": 118.74,
-          "pb": 57.04,
+          "pa": 124.44,
+          "pb": 89.14,
           "ap": {
             "QB": 13.64,
             "RB": 51.1,
             "WR": 20.1,
             "TE": 22.9,
-            "K": 0,
+            "K": 5.7,
             "DEF": 11
           },
           "bp": {
             "QB": 2.64,
             "RB": 10.8,
-            "WR": 21.3,
-            "TE": 0,
+            "WR": 34.3,
+            "TE": 19.1,
             "K": 7.3,
             "DEF": 15
           },
@@ -51343,17 +51343,22 @@
               "pts": 8.4
             },
             {
+              "n": "Jake Bates",
+              "pos": "K",
+              "pts": 5.7
+            },
+            {
               "n": "Javonte Williams",
               "pos": "RB",
               "pts": 5.4
-            },
-            {
-              "n": "Jake Bates",
-              "pos": "K",
-              "pts": 0
             }
           ],
           "bs": [
+            {
+              "n": "Isaiah Likely",
+              "pos": "TE",
+              "pts": 19.1
+            },
             {
               "n": "NYJ",
               "pos": "DEF",
@@ -51363,6 +51368,11 @@
               "n": "Jakobi Meyers",
               "pos": "WR",
               "pts": 13.6
+            },
+            {
+              "n": "Jameson Williams",
+              "pos": "WR",
+              "pts": 13
             },
             {
               "n": "Ladd McConkey",
@@ -51393,16 +51403,6 @@
               "n": "Derrick Henry",
               "pos": "RB",
               "pts": 0.4
-            },
-            {
-              "n": "Jameson Williams",
-              "pos": "WR",
-              "pts": 0
-            },
-            {
-              "n": "Isaiah Likely",
-              "pos": "TE",
-              "pts": 0
             }
           ],
           "ab": [
@@ -51410,6 +51410,11 @@
               "n": "Evan McPherson",
               "pos": "K",
               "pts": 14.1
+            },
+            {
+              "n": "Tyrone Tracy Jr.",
+              "pos": "RB",
+              "pts": 5.8
             },
             {
               "n": "Elic Ayomanor",
@@ -51427,17 +51432,12 @@
               "pts": 4.3
             },
             {
-              "n": "Bucky Irving",
-              "pos": "RB",
-              "pts": 0
-            },
-            {
-              "n": "Tyrone Tracy Jr.",
-              "pos": "RB",
-              "pts": 0
-            },
-            {
               "n": "Sione Vaki",
+              "pos": "RB",
+              "pts": 4.2
+            },
+            {
+              "n": "Bucky Irving",
               "pos": "RB",
               "pts": 0
             },
@@ -51487,13 +51487,13 @@
         },
         {
           "week": 16,
-          "status": "live",
+          "status": "final",
           "phase": "playoff",
           "playoff": true,
           "a": "dpol",
           "b": "sanfbe",
           "pa": 93.76,
-          "pb": 88.14,
+          "pb": 117.54,
           "ap": {
             "QB": 15.2,
             "RB": 28.3,
@@ -51504,11 +51504,11 @@
           },
           "bp": {
             "QB": 11.24,
-            "RB": 24.4,
+            "RB": 46.8,
             "WR": 37.5,
             "TE": 3.2,
             "K": 11.8,
-            "DEF": 0
+            "DEF": 7
           },
           "as": [
             {
@@ -51569,6 +51569,11 @@
               "pts": 26.3
             },
             {
+              "n": "Jahmyr Gibbs",
+              "pos": "RB",
+              "pts": 22.4
+            },
+            {
               "n": "Tony Pollard",
               "pos": "RB",
               "pts": 18
@@ -51589,6 +51594,11 @@
               "pts": 8.4
             },
             {
+              "n": "DET",
+              "pos": "DEF",
+              "pts": 7
+            },
+            {
               "n": "Rhamondre Stevenson",
               "pos": "RB",
               "pts": 6.4
@@ -51602,16 +51612,6 @@
               "n": "Nico Collins",
               "pos": "WR",
               "pts": 2.8
-            },
-            {
-              "n": "Jahmyr Gibbs",
-              "pos": "RB",
-              "pts": 0
-            },
-            {
-              "n": "DET",
-              "pos": "DEF",
-              "pts": 0
             }
           ],
           "ab": [
@@ -51653,6 +51653,11 @@
               "pts": 13.28
             },
             {
+              "n": "J.J. McCarthy",
+              "pos": "QB",
+              "pts": 11.78
+            },
+            {
               "n": "Jordan Mason",
               "pos": "RB",
               "pts": 7.5
@@ -51661,11 +51666,6 @@
               "n": "Spencer Shrader",
               "pos": "K",
               "pts": 4.1
-            },
-            {
-              "n": "J.J. McCarthy",
-              "pos": "QB",
-              "pts": 0
             },
             {
               "n": "Adonai Mitchell",
@@ -51681,18 +51681,18 @@
         },
         {
           "week": 16,
-          "status": "live",
+          "status": "final",
           "phase": "consolation",
           "playoff": true,
           "a": "saulgoat",
           "b": "drjkay",
-          "pa": 80.5,
+          "pa": 100.8,
           "pb": 147.14,
           "ap": {
-            "QB": 0,
-            "RB": 56.2,
+            "QB": 13,
+            "RB": 59.5,
             "WR": 16,
-            "TE": 0,
+            "TE": 4,
             "K": 8.3
           },
           "bp": {
@@ -51720,6 +51720,11 @@
               "pts": 14
             },
             {
+              "n": "Jared Goff",
+              "pos": "QB",
+              "pts": 13
+            },
+            {
               "n": "CeeDee Lamb",
               "pos": "WR",
               "pts": 9.2
@@ -51735,19 +51740,14 @@
               "pts": 6.8
             },
             {
-              "n": "Jared Goff",
-              "pos": "QB",
-              "pts": 0
-            },
-            {
               "n": "Sam LaPorta",
               "pos": "TE",
-              "pts": 0
+              "pts": 4
             },
             {
               "n": "Cam Skattebo",
               "pos": "RB",
-              "pts": 0
+              "pts": 3.3
             }
           ],
           "bs": [
@@ -51894,6 +51894,6 @@
     }
   ],
   "meta": {
-    "generated": "2026-12-28T18:32:40.157Z"
+    "generated": "2026-12-29T16:12:37.215Z"
   }
 }

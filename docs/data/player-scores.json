@@ -22,6 +22,16 @@
   {
     "player": "Josh Allen",
     "pos": "QB",
+    "manager": "drjkay",
+    "season": "2026",
+    "games": 15,
+    "pts": 353.72,
+    "best": 40.82,
+    "avg": 23.58
+  },
+  {
+    "player": "Josh Allen",
+    "pos": "QB",
     "manager": "sanfbe",
     "season": "2023",
     "games": 15,
@@ -48,16 +58,6 @@
     "pts": 330.4,
     "best": 44.2,
     "avg": 22.03
-  },
-  {
-    "player": "Josh Allen",
-    "pos": "QB",
-    "manager": "drjkay",
-    "season": "2026",
-    "games": 14,
-    "pts": 327.58,
-    "best": 40.82,
-    "avg": 23.4
   },
   {
     "player": "Bijan Robinson",
@@ -200,6 +200,16 @@
     "avg": 17.83
   },
   {
+    "player": "Chuba Hubbard",
+    "pos": "RB",
+    "manager": "dpol",
+    "season": "2026",
+    "games": 13,
+    "pts": 260,
+    "best": 38.5,
+    "avg": 20
+  },
+  {
     "player": "Jonathan Taylor",
     "pos": "RB",
     "manager": "GSac",
@@ -220,6 +230,16 @@
     "avg": 17.17
   },
   {
+    "player": "CeeDee Lamb",
+    "pos": "WR",
+    "manager": "saulgoat",
+    "season": "2026",
+    "games": 15,
+    "pts": 255.8,
+    "best": 32.8,
+    "avg": 17.05
+  },
+  {
     "player": "Patrick Mahomes",
     "pos": "QB",
     "manager": "benjlev",
@@ -228,26 +248,6 @@
     "pts": 251.52,
     "best": 33.86,
     "avg": 17.97
-  },
-  {
-    "player": "CeeDee Lamb",
-    "pos": "WR",
-    "manager": "saulgoat",
-    "season": "2026",
-    "games": 14,
-    "pts": 246.6,
-    "best": 32.8,
-    "avg": 17.61
-  },
-  {
-    "player": "Chuba Hubbard",
-    "pos": "RB",
-    "manager": "dpol",
-    "season": "2026",
-    "games": 12,
-    "pts": 243.3,
-    "best": 38.5,
-    "avg": 20.28
   },
   {
     "player": "Drake Maye",
@@ -330,6 +330,16 @@
     "avg": 20.52
   },
   {
+    "player": "Kenneth Walker III",
+    "pos": "RB",
+    "manager": "joshjr11",
+    "season": "2026",
+    "games": 11,
+    "pts": 225.5,
+    "best": 34.3,
+    "avg": 20.5
+  },
+  {
     "player": "Keenan Allen",
     "pos": "WR",
     "manager": "drjkay",
@@ -370,6 +380,16 @@
     "avg": 17.03
   },
   {
+    "player": "Javonte Williams",
+    "pos": "RB",
+    "manager": "joshjr11",
+    "season": "2026",
+    "games": 14,
+    "pts": 220.7,
+    "best": 31.8,
+    "avg": 15.76
+  },
+  {
     "player": "Justin Herbert",
     "pos": "QB",
     "manager": "drjkay",
@@ -400,6 +420,26 @@
     "avg": 18.19
   },
   {
+    "player": "D'Andre Swift",
+    "pos": "RB",
+    "manager": "drjkay",
+    "season": "2026",
+    "games": 14,
+    "pts": 217.4,
+    "best": 31.9,
+    "avg": 15.53
+  },
+  {
+    "player": "Ja'Marr Chase",
+    "pos": "WR",
+    "manager": "joshjr11",
+    "season": "2026",
+    "games": 14,
+    "pts": 215.6,
+    "best": 28.6,
+    "avg": 15.4
+  },
+  {
     "player": "Amon-Ra St. Brown",
     "pos": "WR",
     "manager": "benjlev",
@@ -408,16 +448,6 @@
     "pts": 215.4,
     "best": 30.7,
     "avg": 15.39
-  },
-  {
-    "player": "Javonte Williams",
-    "pos": "RB",
-    "manager": "joshjr11",
-    "season": "2026",
-    "games": 13,
-    "pts": 215.3,
-    "best": 31.8,
-    "avg": 16.56
   },
   {
     "player": "Travis Etienne Jr.",
@@ -480,14 +510,14 @@
     "avg": 15
   },
   {
-    "player": "Kenneth Walker III",
-    "pos": "RB",
-    "manager": "joshjr11",
+    "player": "Chris Olave",
+    "pos": "WR",
+    "manager": "drjkay",
     "season": "2026",
-    "games": 10,
-    "pts": 209.9,
-    "best": 34.3,
-    "avg": 20.99
+    "games": 15,
+    "pts": 207.8,
+    "best": 24.1,
+    "avg": 13.85
   },
   {
     "player": "Jahmyr Gibbs",
@@ -500,14 +530,14 @@
     "avg": 14.79
   },
   {
-    "player": "Ja'Marr Chase",
-    "pos": "WR",
-    "manager": "joshjr11",
+    "player": "Brock Purdy",
+    "pos": "QB",
+    "manager": "GSac",
     "season": "2026",
-    "games": 13,
-    "pts": 204.1,
-    "best": 28.6,
-    "avg": 15.7
+    "games": 10,
+    "pts": 204.82,
+    "best": 31.66,
+    "avg": 20.48
   },
   {
     "player": "George Pickens",
@@ -538,16 +568,6 @@
     "pts": 203,
     "best": 33,
     "avg": 13.53
-  },
-  {
-    "player": "Brock Purdy",
-    "pos": "QB",
-    "manager": "GSac",
-    "season": "2026",
-    "games": 9,
-    "pts": 202.18,
-    "best": 31.66,
-    "avg": 22.46
   },
   {
     "player": "Lamar Jackson",
@@ -590,16 +610,6 @@
     "avg": 22.12
   },
   {
-    "player": "D'Andre Swift",
-    "pos": "RB",
-    "manager": "drjkay",
-    "season": "2026",
-    "games": 13,
-    "pts": 196.4,
-    "best": 31.9,
-    "avg": 15.11
-  },
-  {
     "player": "Bijan Robinson",
     "pos": "RB",
     "manager": "joshjr11",
@@ -618,16 +628,6 @@
     "pts": 194.4,
     "best": 28.5,
     "avg": 13.89
-  },
-  {
-    "player": "Chris Olave",
-    "pos": "WR",
-    "manager": "drjkay",
-    "season": "2026",
-    "games": 14,
-    "pts": 192.4,
-    "best": 24.1,
-    "avg": 13.74
   },
   {
     "player": "Derrick Henry",
@@ -704,10 +704,20 @@
     "pos": "RB",
     "manager": "GSac",
     "season": "2026",
-    "games": 13,
-    "pts": 187.58,
+    "games": 14,
+    "pts": 187.98,
     "best": 34.8,
-    "avg": 14.43
+    "avg": 13.43
+  },
+  {
+    "player": "Tee Higgins",
+    "pos": "WR",
+    "manager": "saulgoat",
+    "season": "2026",
+    "games": 13,
+    "pts": 187.7,
+    "best": 32.5,
+    "avg": 14.44
   },
   {
     "player": "Derrick Henry",
@@ -760,6 +770,16 @@
     "avg": 18.51
   },
   {
+    "player": "Trey McBride",
+    "pos": "TE",
+    "manager": "sanfbe",
+    "season": "2026",
+    "games": 15,
+    "pts": 183.7,
+    "best": 22.1,
+    "avg": 12.25
+  },
+  {
     "player": "David Montgomery",
     "pos": "RB",
     "manager": "AlastairL",
@@ -778,26 +798,6 @@
     "pts": 183,
     "best": 28.1,
     "avg": 15.25
-  },
-  {
-    "player": "Tee Higgins",
-    "pos": "WR",
-    "manager": "saulgoat",
-    "season": "2026",
-    "games": 12,
-    "pts": 180.9,
-    "best": 32.5,
-    "avg": 15.08
-  },
-  {
-    "player": "Trey McBride",
-    "pos": "TE",
-    "manager": "sanfbe",
-    "season": "2026",
-    "games": 14,
-    "pts": 180.5,
-    "best": 22.1,
-    "avg": 12.89
   },
   {
     "player": "Puka Nacua",
@@ -870,6 +870,16 @@
     "avg": 25.13
   },
   {
+    "player": "Rhamondre Stevenson",
+    "pos": "RB",
+    "manager": "sanfbe",
+    "season": "2026",
+    "games": 13,
+    "pts": 175.3,
+    "best": 40,
+    "avg": 13.48
+  },
+  {
     "player": "Travis Etienne Jr.",
     "pos": "RB",
     "manager": "saulgoat",
@@ -890,6 +900,16 @@
     "avg": 19.4
   },
   {
+    "player": "Isaiah Likely",
+    "pos": "TE",
+    "manager": "GSac",
+    "season": "2026",
+    "games": 12,
+    "pts": 174.5,
+    "best": 26.9,
+    "avg": 14.54
+  },
+  {
     "player": "Kyren Williams",
     "pos": "RB",
     "manager": "benjlev",
@@ -908,6 +928,16 @@
     "pts": 173.9,
     "best": 27.4,
     "avg": 12.42
+  },
+  {
+    "player": "Tony Pollard",
+    "pos": "RB",
+    "manager": "sanfbe",
+    "season": "2026",
+    "games": 9,
+    "pts": 173.1,
+    "best": 35,
+    "avg": 19.23
   },
   {
     "player": "Travis Kelce",
@@ -940,14 +970,14 @@
     "avg": 17.23
   },
   {
-    "player": "Rhamondre Stevenson",
+    "player": "Ashton Jeanty",
     "pos": "RB",
-    "manager": "sanfbe",
+    "manager": "saulgoat",
     "season": "2026",
     "games": 12,
-    "pts": 168.9,
-    "best": 40,
-    "avg": 14.08
+    "pts": 172,
+    "best": 29.7,
+    "avg": 14.33
   },
   {
     "player": "D'Andre Swift",
@@ -980,6 +1010,16 @@
     "avg": 11.09
   },
   {
+    "player": "Zay Flowers",
+    "pos": "WR",
+    "manager": "sanfbe",
+    "season": "2026",
+    "games": 13,
+    "pts": 166,
+    "best": 23.7,
+    "avg": 12.77
+  },
+  {
     "player": "Joe Burrow",
     "pos": "QB",
     "manager": "AlastairL",
@@ -1008,6 +1048,16 @@
     "pts": 165.1,
     "best": 23.6,
     "avg": 11.79
+  },
+  {
+    "player": "Matthew Golden",
+    "pos": "WR",
+    "manager": "drjkay",
+    "season": "2026",
+    "games": 10,
+    "pts": 164.8,
+    "best": 27.4,
+    "avg": 16.48
   },
   {
     "player": "Mike Evans",
@@ -1100,16 +1150,6 @@
     "avg": 11.29
   },
   {
-    "player": "Zay Flowers",
-    "pos": "WR",
-    "manager": "sanfbe",
-    "season": "2026",
-    "games": 12,
-    "pts": 157.6,
-    "best": 23.7,
-    "avg": 13.13
-  },
-  {
     "player": "Nico Collins",
     "pos": "WR",
     "manager": "dpol",
@@ -1120,14 +1160,24 @@
     "avg": 15.69
   },
   {
-    "player": "Isaiah Likely",
+    "player": "George Kittle",
     "pos": "TE",
-    "manager": "GSac",
+    "manager": "drjkay",
     "season": "2026",
-    "games": 11,
-    "pts": 155.4,
-    "best": 26.9,
-    "avg": 14.13
+    "games": 13,
+    "pts": 155.2,
+    "best": 23.2,
+    "avg": 11.94
+  },
+  {
+    "player": "Trevor Lawrence",
+    "pos": "QB",
+    "manager": "joshjr11",
+    "season": "2026",
+    "games": 10,
+    "pts": 155.14,
+    "best": 26.78,
+    "avg": 15.51
   },
   {
     "player": "Raheem Mostert",
@@ -1140,16 +1190,6 @@
     "avg": 17.23
   },
   {
-    "player": "Tony Pollard",
-    "pos": "RB",
-    "manager": "sanfbe",
-    "season": "2026",
-    "games": 8,
-    "pts": 155.1,
-    "best": 35,
-    "avg": 19.39
-  },
-  {
     "player": "Jaylen Warren",
     "pos": "RB",
     "manager": "dpol",
@@ -1158,16 +1198,6 @@
     "pts": 153.3,
     "best": 33.8,
     "avg": 12.78
-  },
-  {
-    "player": "George Kittle",
-    "pos": "TE",
-    "manager": "drjkay",
-    "season": "2026",
-    "games": 12,
-    "pts": 151.5,
-    "best": 23.2,
-    "avg": 12.63
   },
   {
     "player": "Drake London",
@@ -1180,16 +1210,6 @@
     "avg": 15.12
   },
   {
-    "player": "Matthew Golden",
-    "pos": "WR",
-    "manager": "drjkay",
-    "season": "2026",
-    "games": 9,
-    "pts": 150.3,
-    "best": 27.4,
-    "avg": 16.7
-  },
-  {
     "player": "Rachaad White",
     "pos": "RB",
     "manager": "saulgoat",
@@ -1200,14 +1220,14 @@
     "avg": 16.67
   },
   {
-    "player": "Ashton Jeanty",
-    "pos": "RB",
-    "manager": "saulgoat",
+    "player": "Nico Collins",
+    "pos": "WR",
+    "manager": "sanfbe",
     "season": "2026",
-    "games": 11,
-    "pts": 149.3,
-    "best": 29.7,
-    "avg": 13.57
+    "games": 13,
+    "pts": 147.8,
+    "best": 27.3,
+    "avg": 11.37
   },
   {
     "player": "Lamar Jackson",
@@ -1240,6 +1260,16 @@
     "avg": 18.3
   },
   {
+    "player": "Brock Bowers",
+    "pos": "TE",
+    "manager": "joshjr11",
+    "season": "2026",
+    "games": 10,
+    "pts": 146.3,
+    "best": 24.7,
+    "avg": 14.63
+  },
+  {
     "player": "Travis Kelce",
     "pos": "TE",
     "manager": "benjlev",
@@ -1248,16 +1278,6 @@
     "pts": 145.3,
     "best": 19.6,
     "avg": 10.38
-  },
-  {
-    "player": "Nico Collins",
-    "pos": "WR",
-    "manager": "sanfbe",
-    "season": "2026",
-    "games": 12,
-    "pts": 145,
-    "best": 27.3,
-    "avg": 12.08
   },
   {
     "player": "Chase Brown",
@@ -1320,16 +1340,6 @@
     "avg": 12.86
   },
   {
-    "player": "Trevor Lawrence",
-    "pos": "QB",
-    "manager": "joshjr11",
-    "season": "2026",
-    "games": 9,
-    "pts": 141.5,
-    "best": 26.78,
-    "avg": 15.72
-  },
-  {
     "player": "Rico Dowdle",
     "pos": "RB",
     "manager": "sanfbe",
@@ -1348,6 +1358,16 @@
     "pts": 141,
     "best": 30.2,
     "avg": 11.75
+  },
+  {
+    "player": "Brandon Aubrey",
+    "pos": "K",
+    "manager": "saulgoat",
+    "season": "2026",
+    "games": 15,
+    "pts": 139.2,
+    "best": 17.4,
+    "avg": 9.28
   },
   {
     "player": "James Cook III",
@@ -1408,6 +1428,26 @@
     "pts": 137.2,
     "best": 18.8,
     "avg": 11.43
+  },
+  {
+    "player": "Will Reichard",
+    "pos": "K",
+    "manager": "dpol",
+    "season": "2026",
+    "games": 13,
+    "pts": 137,
+    "best": 20.1,
+    "avg": 10.54
+  },
+  {
+    "player": "Jameson Williams",
+    "pos": "WR",
+    "manager": "GSac",
+    "season": "2026",
+    "games": 11,
+    "pts": 136.6,
+    "best": 28.5,
+    "avg": 12.42
   },
   {
     "player": "Brandon Aiyuk",
@@ -1500,34 +1540,14 @@
     "avg": 9.43
   },
   {
-    "player": "Brock Bowers",
-    "pos": "TE",
-    "manager": "joshjr11",
-    "season": "2026",
-    "games": 9,
-    "pts": 131.8,
-    "best": 24.7,
-    "avg": 14.64
-  },
-  {
-    "player": "Brandon Aubrey",
-    "pos": "K",
-    "manager": "saulgoat",
-    "season": "2026",
-    "games": 14,
-    "pts": 130.9,
-    "best": 17.4,
-    "avg": 9.35
-  },
-  {
-    "player": "Will Reichard",
-    "pos": "K",
+    "player": "Justin Jefferson",
+    "pos": "WR",
     "manager": "dpol",
     "season": "2026",
-    "games": 12,
-    "pts": 130.5,
-    "best": 20.1,
-    "avg": 10.88
+    "games": 10,
+    "pts": 129.5,
+    "best": 34.4,
+    "avg": 12.95
   },
   {
     "player": "Kenneth Walker III",
@@ -1650,16 +1670,6 @@
     "avg": 15.45
   },
   {
-    "player": "Jameson Williams",
-    "pos": "WR",
-    "manager": "GSac",
-    "season": "2026",
-    "games": 10,
-    "pts": 123.6,
-    "best": 28.5,
-    "avg": 12.36
-  },
-  {
     "player": "Zay Flowers",
     "pos": "WR",
     "manager": "sanfbe",
@@ -1740,16 +1750,6 @@
     "avg": 9.28
   },
   {
-    "player": "Justin Jefferson",
-    "pos": "WR",
-    "manager": "dpol",
-    "season": "2026",
-    "games": 9,
-    "pts": 120.6,
-    "best": 34.4,
-    "avg": 13.4
-  },
-  {
     "player": "Malik Nabers",
     "pos": "WR",
     "manager": "drjkay",
@@ -1768,6 +1768,16 @@
     "pts": 120,
     "best": 16,
     "avg": 10
+  },
+  {
+    "player": "MIN",
+    "pos": "DEF",
+    "manager": "dpol",
+    "season": "2026",
+    "games": 11,
+    "pts": 120,
+    "best": 21,
+    "avg": 10.91
   },
   {
     "player": "Courtland Sutton",
@@ -1830,6 +1840,16 @@
     "avg": 10.36
   },
   {
+    "player": "Jared Goff",
+    "pos": "QB",
+    "manager": "saulgoat",
+    "season": "2026",
+    "games": 7,
+    "pts": 113.72,
+    "best": 25.84,
+    "avg": 16.25
+  },
+  {
     "player": "Justin Tucker",
     "pos": "K",
     "manager": "joshjr11",
@@ -1838,16 +1858,6 @@
     "pts": 113,
     "best": 19,
     "avg": 10.27
-  },
-  {
-    "player": "MIN",
-    "pos": "DEF",
-    "manager": "dpol",
-    "season": "2026",
-    "games": 10,
-    "pts": 113,
-    "best": 21,
-    "avg": 11.3
   },
   {
     "player": "Mark Andrews",
@@ -1878,6 +1888,16 @@
     "pts": 112,
     "best": 21,
     "avg": 9.33
+  },
+  {
+    "player": "Jonah Coleman",
+    "pos": "RB",
+    "manager": "drjkay",
+    "season": "2026",
+    "games": 7,
+    "pts": 110,
+    "best": 32.9,
+    "avg": 15.71
   },
   {
     "player": "Austin Ekeler",
@@ -1960,6 +1980,16 @@
     "avg": 9.85
   },
   {
+    "player": "Blake Corum",
+    "pos": "RB",
+    "manager": "saulgoat",
+    "season": "2026",
+    "games": 6,
+    "pts": 106.9,
+    "best": 27.5,
+    "avg": 17.82
+  },
+  {
     "player": "Justin Jefferson",
     "pos": "WR",
     "manager": "benjlev",
@@ -2020,6 +2050,16 @@
     "avg": 10.55
   },
   {
+    "player": "Sam LaPorta",
+    "pos": "TE",
+    "manager": "saulgoat",
+    "season": "2026",
+    "games": 13,
+    "pts": 104.9,
+    "best": 18.4,
+    "avg": 8.07
+  },
+  {
     "player": "SF",
     "pos": "DEF",
     "manager": "benjlev",
@@ -2030,24 +2070,24 @@
     "avg": 8
   },
   {
-    "player": "Jonah Coleman",
-    "pos": "RB",
-    "manager": "drjkay",
-    "season": "2026",
-    "games": 6,
-    "pts": 103.3,
-    "best": 32.9,
-    "avg": 17.22
-  },
-  {
     "player": "Parker Washington",
     "pos": "WR",
     "manager": "dpol",
     "season": "2026",
-    "games": 8,
-    "pts": 103,
+    "games": 9,
+    "pts": 103.9,
     "best": 27.4,
-    "avg": 12.88
+    "avg": 11.54
+  },
+  {
+    "player": "Jordan Love",
+    "pos": "QB",
+    "manager": "dpol",
+    "season": "2026",
+    "games": 5,
+    "pts": 103.46,
+    "best": 27.3,
+    "avg": 20.69
   },
   {
     "player": "Adam Thielen",
@@ -2078,26 +2118,6 @@
     "pts": 101.3,
     "best": 49.9,
     "avg": 25.33
-  },
-  {
-    "player": "Sam LaPorta",
-    "pos": "TE",
-    "manager": "saulgoat",
-    "season": "2026",
-    "games": 12,
-    "pts": 100.9,
-    "best": 18.4,
-    "avg": 8.41
-  },
-  {
-    "player": "Jared Goff",
-    "pos": "QB",
-    "manager": "saulgoat",
-    "season": "2026",
-    "games": 6,
-    "pts": 100.72,
-    "best": 25.84,
-    "avg": 16.79
   },
   {
     "player": "Kenneth Walker III",
@@ -2270,16 +2290,6 @@
     "avg": 10.47
   },
   {
-    "player": "Blake Corum",
-    "pos": "RB",
-    "manager": "saulgoat",
-    "season": "2026",
-    "games": 5,
-    "pts": 92.9,
-    "best": 27.5,
-    "avg": 18.58
-  },
-  {
     "player": "Breece Hall",
     "pos": "RB",
     "manager": "benjlev",
@@ -2358,16 +2368,6 @@
     "pts": 89.2,
     "best": 19.1,
     "avg": 9.91
-  },
-  {
-    "player": "Jordan Love",
-    "pos": "QB",
-    "manager": "dpol",
-    "season": "2026",
-    "games": 4,
-    "pts": 88.26,
-    "best": 27.3,
-    "avg": 22.07
   },
   {
     "player": "Alvin Kamara",
@@ -2518,6 +2518,16 @@
     "pts": 84.2,
     "best": 23.3,
     "avg": 8.42
+  },
+  {
+    "player": "Omarion Hampton",
+    "pos": "RB",
+    "manager": "drjkay",
+    "season": "2026",
+    "games": 7,
+    "pts": 83.8,
+    "best": 18.9,
+    "avg": 11.97
   },
   {
     "player": "Michael Pittman Jr.",
@@ -2780,16 +2790,6 @@
     "avg": 18.58
   },
   {
-    "player": "Omarion Hampton",
-    "pos": "RB",
-    "manager": "drjkay",
-    "season": "2026",
-    "games": 6,
-    "pts": 74,
-    "best": 18.9,
-    "avg": 12.33
-  },
-  {
     "player": "Chris Godwin Jr.",
     "pos": "WR",
     "manager": "drjkay",
@@ -2838,6 +2838,16 @@
     "pts": 72.3,
     "best": 25,
     "avg": 18.08
+  },
+  {
+    "player": "Cam Skattebo",
+    "pos": "RB",
+    "manager": "saulgoat",
+    "season": "2026",
+    "games": 9,
+    "pts": 72.3,
+    "best": 25.7,
+    "avg": 8.03
   },
   {
     "player": "Emmett Johnson",
@@ -3000,16 +3010,6 @@
     "avg": 13.82
   },
   {
-    "player": "Cam Skattebo",
-    "pos": "RB",
-    "manager": "saulgoat",
-    "season": "2026",
-    "games": 8,
-    "pts": 69,
-    "best": 25.7,
-    "avg": 8.63
-  },
-  {
     "player": "Mike Evans",
     "pos": "WR",
     "manager": "AlastairL",
@@ -3100,6 +3100,16 @@
     "avg": 8.19
   },
   {
+    "player": "Travis Etienne Jr.",
+    "pos": "RB",
+    "manager": "GSac",
+    "season": "2026",
+    "games": 7,
+    "pts": 65.5,
+    "best": 13.4,
+    "avg": 9.36
+  },
+  {
     "player": "SF",
     "pos": "DEF",
     "manager": "benjlev",
@@ -3118,6 +3128,16 @@
     "pts": 64.4,
     "best": 18.4,
     "avg": 10.73
+  },
+  {
+    "player": "Jason Sanders",
+    "pos": "K",
+    "manager": "drjkay",
+    "season": "2026",
+    "games": 5,
+    "pts": 64.2,
+    "best": 21.1,
+    "avg": 12.84
   },
   {
     "player": "Dustin Hopkins",
@@ -3238,6 +3258,16 @@
     "pts": 61.96,
     "best": 26.12,
     "avg": 20.65
+  },
+  {
+    "player": "Rome Odunze",
+    "pos": "WR",
+    "manager": "joshjr11",
+    "season": "2026",
+    "games": 7,
+    "pts": 61.8,
+    "best": 23.7,
+    "avg": 8.83
   },
   {
     "player": "Jaxon Smith-Njigba",
@@ -3390,16 +3420,6 @@
     "avg": 19.93
   },
   {
-    "player": "Travis Etienne Jr.",
-    "pos": "RB",
-    "manager": "GSac",
-    "season": "2026",
-    "games": 6,
-    "pts": 59.3,
-    "best": 13.4,
-    "avg": 9.88
-  },
-  {
     "player": "Darnell Mooney",
     "pos": "WR",
     "manager": "drjkay",
@@ -3447,6 +3467,16 @@
     "games": 6,
     "pts": 59,
     "best": 17,
+    "avg": 9.83
+  },
+  {
+    "player": "T.J. Hockenson",
+    "pos": "TE",
+    "manager": "dpol",
+    "season": "2026",
+    "games": 6,
+    "pts": 59,
+    "best": 15.8,
     "avg": 9.83
   },
   {
@@ -3660,26 +3690,6 @@
     "avg": 17.83
   },
   {
-    "player": "Jason Sanders",
-    "pos": "K",
-    "manager": "drjkay",
-    "season": "2026",
-    "games": 4,
-    "pts": 53.4,
-    "best": 21.1,
-    "avg": 13.35
-  },
-  {
-    "player": "Rome Odunze",
-    "pos": "WR",
-    "manager": "joshjr11",
-    "season": "2026",
-    "games": 6,
-    "pts": 53.2,
-    "best": 23.7,
-    "avg": 8.87
-  },
-  {
     "player": "Justin Jefferson",
     "pos": "WR",
     "manager": "joshjr11",
@@ -3688,6 +3698,16 @@
     "pts": 53,
     "best": 13.7,
     "avg": 6.63
+  },
+  {
+    "player": "Ladd McConkey",
+    "pos": "WR",
+    "manager": "GSac",
+    "season": "2026",
+    "games": 5,
+    "pts": 53,
+    "best": 16.7,
+    "avg": 10.6
   },
   {
     "player": "Rashee Rice",
@@ -3700,14 +3720,14 @@
     "avg": 13.23
   },
   {
-    "player": "T.J. Hockenson",
-    "pos": "TE",
-    "manager": "dpol",
+    "player": "TB",
+    "pos": "DEF",
+    "manager": "joshjr11",
     "season": "2026",
     "games": 5,
-    "pts": 52.6,
-    "best": 15.8,
-    "avg": 10.52
+    "pts": 52,
+    "best": 18,
+    "avg": 10.4
   },
   {
     "player": "Bryce Young",
@@ -3788,6 +3808,16 @@
     "pts": 51.1,
     "best": 19.6,
     "avg": 12.78
+  },
+  {
+    "player": "Jahmyr Gibbs",
+    "pos": "RB",
+    "manager": "sanfbe",
+    "season": "2026",
+    "games": 2,
+    "pts": 51.1,
+    "best": 28.7,
+    "avg": 25.55
   },
   {
     "player": "Tank Dell",
@@ -4000,6 +4030,16 @@
     "avg": 16.1
   },
   {
+    "player": "James Cook III",
+    "pos": "RB",
+    "manager": "dpol",
+    "season": "2026",
+    "games": 3,
+    "pts": 48.3,
+    "best": 25.2,
+    "avg": 16.1
+  },
+  {
     "player": "Jordan Love",
     "pos": "QB",
     "manager": "saulgoat",
@@ -4170,16 +4210,6 @@
     "avg": 9.06
   },
   {
-    "player": "Ladd McConkey",
-    "pos": "WR",
-    "manager": "GSac",
-    "season": "2026",
-    "games": 4,
-    "pts": 45.3,
-    "best": 16.7,
-    "avg": 11.33
-  },
-  {
     "player": "Matthew Stafford",
     "pos": "QB",
     "manager": "saulgoat",
@@ -4260,6 +4290,16 @@
     "avg": 8.88
   },
   {
+    "player": "DJ Moore",
+    "pos": "WR",
+    "manager": "dpol",
+    "season": "2026",
+    "games": 3,
+    "pts": 44.3,
+    "best": 26.3,
+    "avg": 14.77
+  },
+  {
     "player": "Bucky Irving",
     "pos": "RB",
     "manager": "drjkay",
@@ -4297,6 +4337,16 @@
     "games": 5,
     "pts": 43.6,
     "best": 13.3,
+    "avg": 8.72
+  },
+  {
+    "player": "Tyler Bass",
+    "pos": "K",
+    "manager": "GSac",
+    "season": "2026",
+    "games": 5,
+    "pts": 43.6,
+    "best": 18.7,
     "avg": 8.72
   },
   {
@@ -4480,16 +4530,6 @@
     "avg": 8.2
   },
   {
-    "player": "TB",
-    "pos": "DEF",
-    "manager": "joshjr11",
-    "season": "2026",
-    "games": 4,
-    "pts": 41,
-    "best": 18,
-    "avg": 10.25
-  },
-  {
     "player": "Jerome Ford",
     "pos": "RB",
     "manager": "drjkay",
@@ -4570,6 +4610,16 @@
     "avg": 13.33
   },
   {
+    "player": "Pat Bryant",
+    "pos": "WR",
+    "manager": "drjkay",
+    "season": "2026",
+    "games": 2,
+    "pts": 40,
+    "best": 22.1,
+    "avg": 20
+  },
+  {
     "player": "Tua Tagovailoa",
     "pos": "QB",
     "manager": "GSac",
@@ -4640,6 +4690,16 @@
     "avg": 12.93
   },
   {
+    "player": "Braelon Allen",
+    "pos": "RB",
+    "manager": "saulgoat",
+    "season": "2026",
+    "games": 2,
+    "pts": 38.6,
+    "best": 19.5,
+    "avg": 19.3
+  },
+  {
     "player": "Terry McLaurin",
     "pos": "WR",
     "manager": "AlastairL",
@@ -4700,6 +4760,16 @@
     "avg": 12.63
   },
   {
+    "player": "George Pickens",
+    "pos": "WR",
+    "manager": "sanfbe",
+    "season": "2026",
+    "games": 2,
+    "pts": 37.8,
+    "best": 26.3,
+    "avg": 18.9
+  },
+  {
     "player": "Kyler Murray",
     "pos": "QB",
     "manager": "AlastairL",
@@ -4728,6 +4798,16 @@
     "pts": 37.52,
     "best": 37.52,
     "avg": 37.52
+  },
+  {
+    "player": "Harold Fannin Jr.",
+    "pos": "TE",
+    "manager": "joshjr11",
+    "season": "2026",
+    "games": 4,
+    "pts": 37.5,
+    "best": 12.6,
+    "avg": 9.38
   },
   {
     "player": "Kenny Gainwell",
@@ -4800,16 +4880,6 @@
     "avg": 12.27
   },
   {
-    "player": "James Cook III",
-    "pos": "RB",
-    "manager": "dpol",
-    "season": "2026",
-    "games": 2,
-    "pts": 36.7,
-    "best": 25.2,
-    "avg": 18.35
-  },
-  {
     "player": "Jakobi Meyers",
     "pos": "WR",
     "manager": "saulgoat",
@@ -4818,6 +4888,16 @@
     "pts": 36.6,
     "best": 14.5,
     "avg": 9.15
+  },
+  {
+    "player": "Christian Watson",
+    "pos": "WR",
+    "manager": "dpol",
+    "season": "2026",
+    "games": 3,
+    "pts": 36.46,
+    "best": 14.6,
+    "avg": 12.15
   },
   {
     "player": "Javonte Williams",
@@ -4838,16 +4918,6 @@
     "pts": 36.4,
     "best": 17.3,
     "avg": 12.13
-  },
-  {
-    "player": "Tyler Bass",
-    "pos": "K",
-    "manager": "GSac",
-    "season": "2026",
-    "games": 4,
-    "pts": 36.3,
-    "best": 18.7,
-    "avg": 9.07
   },
   {
     "player": "Chris Olave",
@@ -5270,16 +5340,6 @@
     "avg": 10.67
   },
   {
-    "player": "DJ Moore",
-    "pos": "WR",
-    "manager": "dpol",
-    "season": "2026",
-    "games": 2,
-    "pts": 31.8,
-    "best": 26.3,
-    "avg": 15.9
-  },
-  {
     "player": "Tyrone Tracy Jr.",
     "pos": "RB",
     "manager": "GSac",
@@ -5378,6 +5438,16 @@
     "pts": 30.2,
     "best": 15.7,
     "avg": 10.07
+  },
+  {
+    "player": "Samaje Perine",
+    "pos": "RB",
+    "manager": "joshjr11",
+    "season": "2026",
+    "games": 1,
+    "pts": 30.1,
+    "best": 30.1,
+    "avg": 30.1
   },
   {
     "player": "MIA",
@@ -5500,16 +5570,6 @@
     "avg": 5.82
   },
   {
-    "player": "Harold Fannin Jr.",
-    "pos": "TE",
-    "manager": "joshjr11",
-    "season": "2026",
-    "games": 3,
-    "pts": 29.1,
-    "best": 12.6,
-    "avg": 9.7
-  },
-  {
     "player": "Chase McLaughlin",
     "pos": "K",
     "manager": "sanfbe",
@@ -5570,16 +5630,6 @@
     "avg": 7.2
   },
   {
-    "player": "Jahmyr Gibbs",
-    "pos": "RB",
-    "manager": "sanfbe",
-    "season": "2026",
-    "games": 1,
-    "pts": 28.7,
-    "best": 28.7,
-    "avg": 28.7
-  },
-  {
     "player": "Juwan Johnson",
     "pos": "TE",
     "manager": "drjkay",
@@ -5588,16 +5638,6 @@
     "pts": 28.5,
     "best": 13.4,
     "avg": 7.13
-  },
-  {
-    "player": "Christian Watson",
-    "pos": "WR",
-    "manager": "dpol",
-    "season": "2026",
-    "games": 2,
-    "pts": 28.4,
-    "best": 14.6,
-    "avg": 14.2
   },
   {
     "player": "Rashid Shaheed",
@@ -5867,6 +5907,16 @@
     "games": 3,
     "pts": 26,
     "best": 10.3,
+    "avg": 8.67
+  },
+  {
+    "player": "CLE",
+    "pos": "DEF",
+    "manager": "drjkay",
+    "season": "2026",
+    "games": 3,
+    "pts": 26,
+    "best": 17,
     "avg": 8.67
   },
   {
@@ -6770,16 +6820,6 @@
     "avg": 6.37
   },
   {
-    "player": "Braelon Allen",
-    "pos": "RB",
-    "manager": "saulgoat",
-    "season": "2026",
-    "games": 1,
-    "pts": 19.1,
-    "best": 19.1,
-    "avg": 19.1
-  },
-  {
     "player": "Brett Maher",
     "pos": "K",
     "manager": "benjlev",
@@ -7034,16 +7074,6 @@
     "pos": "RB",
     "manager": "GSac",
     "season": "2024",
-    "games": 1,
-    "pts": 17.9,
-    "best": 17.9,
-    "avg": 17.9
-  },
-  {
-    "player": "Pat Bryant",
-    "pos": "WR",
-    "manager": "drjkay",
-    "season": "2026",
     "games": 1,
     "pts": 17.9,
     "best": 17.9,
@@ -7590,6 +7620,16 @@
     "avg": 15
   },
   {
+    "player": "NYJ",
+    "pos": "DEF",
+    "manager": "GSac",
+    "season": "2026",
+    "games": 1,
+    "pts": 15,
+    "best": 15,
+    "avg": 15
+  },
+  {
     "player": "Jayden Daniels",
     "pos": "QB",
     "manager": "dpol",
@@ -7714,6 +7754,16 @@
     "pos": "RB",
     "manager": "saulgoat",
     "season": "2024",
+    "games": 1,
+    "pts": 13.6,
+    "best": 13.6,
+    "avg": 13.6
+  },
+  {
+    "player": "Jakobi Meyers",
+    "pos": "WR",
+    "manager": "GSac",
+    "season": "2026",
     "games": 1,
     "pts": 13.6,
     "best": 13.6,
@@ -8120,6 +8170,16 @@
     "avg": 3.93
   },
   {
+    "player": "Matt Gay",
+    "pos": "K",
+    "manager": "sanfbe",
+    "season": "2026",
+    "games": 1,
+    "pts": 11.8,
+    "best": 11.8,
+    "avg": 11.8
+  },
+  {
     "player": "Devin Singletary",
     "pos": "RB",
     "manager": "sanfbe",
@@ -8132,16 +8192,6 @@
   {
     "player": "Bo Nix",
     "pos": "QB",
-    "manager": "sanfbe",
-    "season": "2026",
-    "games": 1,
-    "pts": 11.5,
-    "best": 11.5,
-    "avg": 11.5
-  },
-  {
-    "player": "George Pickens",
-    "pos": "WR",
     "manager": "sanfbe",
     "season": "2026",
     "games": 1,
@@ -8178,6 +8228,16 @@
     "pts": 11.3,
     "best": 8.6,
     "avg": 2.83
+  },
+  {
+    "player": "Fernando Mendoza",
+    "pos": "QB",
+    "manager": "sanfbe",
+    "season": "2026",
+    "games": 1,
+    "pts": 11.24,
+    "best": 11.24,
+    "avg": 11.24
   },
   {
     "player": "Raheim Sanders",
@@ -8850,16 +8910,6 @@
     "avg": 9
   },
   {
-    "player": "CLE",
-    "pos": "DEF",
-    "manager": "drjkay",
-    "season": "2026",
-    "games": 2,
-    "pts": 9,
-    "best": 7,
-    "avg": 4.5
-  },
-  {
     "player": "GB",
     "pos": "DEF",
     "manager": "benjlev",
@@ -9410,6 +9460,16 @@
     "avg": 7
   },
   {
+    "player": "DET",
+    "pos": "DEF",
+    "manager": "sanfbe",
+    "season": "2026",
+    "games": 1,
+    "pts": 7,
+    "best": 7,
+    "avg": 7
+  },
+  {
     "player": "Dalton Kincaid",
     "pos": "TE",
     "manager": "drjkay",
@@ -9760,6 +9820,16 @@
     "avg": 5.7
   },
   {
+    "player": "Jake Bates",
+    "pos": "K",
+    "manager": "joshjr11",
+    "season": "2026",
+    "games": 1,
+    "pts": 5.7,
+    "best": 5.7,
+    "avg": 5.7
+  },
+  {
     "player": "Hunter Henry",
     "pos": "TE",
     "manager": "AlastairL",
@@ -10093,6 +10163,16 @@
     "player": "Cade Otton",
     "pos": "TE",
     "manager": "saulgoat",
+    "season": "2026",
+    "games": 1,
+    "pts": 4.2,
+    "best": 4.2,
+    "avg": 4.2
+  },
+  {
+    "player": "Brian Robinson Jr.",
+    "pos": "RB",
+    "manager": "GSac",
     "season": "2026",
     "games": 1,
     "pts": 4.2,

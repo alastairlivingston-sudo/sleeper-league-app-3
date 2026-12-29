@@ -2240,8 +2240,8 @@
       "name": "Borehamwood",
       "champion": null,
       "complete": false,
-      "lastFinalWeek": 15,
-      "liveWeek": 16,
+      "lastFinalWeek": 16,
+      "liveWeek": null,
       "standings": [
         {
           "manager": "joshjr11",
@@ -2917,32 +2917,32 @@
         },
         {
           "week": 16,
-          "status": "live",
+          "status": "final",
           "phase": "consolation",
           "playoff": true,
           "a": "joshjr11",
           "b": "GSac",
-          "pa": 118.74,
-          "pb": 57.04
+          "pa": 124.44,
+          "pb": 89.14
         },
         {
           "week": 16,
-          "status": "live",
+          "status": "final",
           "phase": "playoff",
           "playoff": true,
           "a": "dpol",
           "b": "sanfbe",
           "pa": 93.76,
-          "pb": 88.14
+          "pb": 117.54
         },
         {
           "week": 16,
-          "status": "live",
+          "status": "final",
           "phase": "consolation",
           "playoff": true,
           "a": "saulgoat",
           "b": "drjkay",
-          "pa": 80.5,
+          "pa": 100.8,
           "pb": 147.14
         }
       ],
@@ -2957,6 +2957,6 @@
     }
   ],
   "meta": {
-    "generated": "2026-12-28T18:32:40.165Z"
+    "generated": "2026-12-29T16:12:37.226Z"
   }
 }
