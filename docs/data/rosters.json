@@ -1,11 +1,6 @@
 {
   "Denver Brochos (@joshjr11)": [
     {
-      "id": "11539",
-      "name": "Jake Bates",
-      "pos": "K"
-    },
-    {
       "id": "11584",
       "name": "Bucky Irving",
       "pos": "RB"
@@ -41,6 +36,11 @@
       "pos": "WR"
     },
     {
+      "id": "13301",
+      "name": "Antonio Williams",
+      "pos": "WR"
+    },
+    {
       "id": "4147",
       "name": "Samaje Perine",
       "pos": "RB"
@@ -61,6 +61,11 @@
       "pos": "RB"
     },
     {
+      "id": "7839",
+      "name": "Evan McPherson",
+      "pos": "K"
+    },
+    {
       "id": "8112",
       "name": "Drake London",
       "pos": "WR"
@@ -71,13 +76,8 @@
       "pos": "RB"
     },
     {
-      "id": "KC",
-      "name": "Kansas City Chiefs",
-      "pos": "DEF"
-    },
-    {
-      "id": "TB",
-      "name": "Tampa Bay Buccaneers",
+      "id": "PIT",
+      "name": "Pittsburgh Steelers",
       "pos": "DEF"
     }
   ],
@@ -600,19 +600,14 @@
   ],
   "Twinder Swindler (@sanfbe)": [
     {
-      "id": "11565",
-      "name": "J.J. McCarthy",
-      "pos": "QB"
-    },
-    {
       "id": "11625",
       "name": "Adonai Mitchell",
       "pos": "WR"
     },
     {
-      "id": "12185",
-      "name": "Spencer Shrader",
-      "pos": "K"
+      "id": "12718",
+      "name": "Konata Mumpfield",
+      "pos": "WR"
     },
     {
       "id": "13269",
@@ -678,6 +673,11 @@
       "id": "9997",
       "name": "Zay Flowers",
       "pos": "WR"
+    },
+    {
+      "id": "BUF",
+      "name": "Buffalo Bills",
+      "pos": "DEF"
     },
     {
       "id": "DET",
