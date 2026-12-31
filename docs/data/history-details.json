@@ -51939,7 +51939,7 @@
               "pts": 0
             },
             {
-              "n": "Carnell Tate",
+              "n": "Antonio Williams",
               "pos": "WR",
               "pts": 0
             },
@@ -51971,7 +51971,7 @@
               "pts": 0
             },
             {
-              "n": "Rhamondre Stevenson",
+              "n": "Jahmyr Gibbs",
               "pos": "RB",
               "pts": 0
             },
@@ -51981,7 +51981,7 @@
               "pts": 0
             },
             {
-              "n": "Nico Collins",
+              "n": "Khalil Shakir",
               "pos": "WR",
               "pts": 0
             },
@@ -51991,7 +51991,7 @@
               "pts": 0
             },
             {
-              "n": "Jahmyr Gibbs",
+              "n": "Rhamondre Stevenson",
               "pos": "RB",
               "pts": 0
             },
@@ -52033,7 +52033,7 @@
               "pts": 0
             },
             {
-              "n": "Antonio Williams",
+              "n": "Carnell Tate",
               "pos": "WR",
               "pts": 0
             },
@@ -52045,6 +52045,11 @@
           ],
           "bb": [
             {
+              "n": "Spencer Rattler",
+              "pos": "QB",
+              "pts": 0
+            },
+            {
               "n": "Adonai Mitchell",
               "pos": "WR",
               "pts": 0
@@ -52055,7 +52060,7 @@
               "pts": 0
             },
             {
-              "n": "Khalil Shakir",
+              "n": "Nico Collins",
               "pos": "WR",
               "pts": 0
             },
@@ -52067,11 +52072,6 @@
             {
               "n": "De'Von Achane",
               "pos": "RB",
-              "pts": 0
-            },
-            {
-              "n": "Bryce Young",
-              "pos": "QB",
               "pts": 0
             }
           ]
@@ -52277,6 +52277,6 @@
     }
   ],
   "meta": {
-    "generated": "2026-12-30T16:00:29.342Z"
+    "generated": "2026-12-31T15:58:28.624Z"
   }
 }

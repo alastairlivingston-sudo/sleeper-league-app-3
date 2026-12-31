@@ -600,6 +600,11 @@
   ],
   "Twinder Swindler (@sanfbe)": [
     {
+      "id": "11562",
+      "name": "Spencer Rattler",
+      "pos": "QB"
+    },
+    {
       "id": "11625",
       "name": "Adonai Mitchell",
       "pos": "WR"
@@ -663,11 +668,6 @@
       "id": "9226",
       "name": "De'Von Achane",
       "pos": "RB"
-    },
-    {
-      "id": "9228",
-      "name": "Bryce Young",
-      "pos": "QB"
     },
     {
       "id": "9997",
