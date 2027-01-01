@@ -51889,25 +51889,35 @@
           "playoff": true,
           "a": "joshjr11",
           "b": "sanfbe",
-          "pa": 0,
-          "pb": 0,
+          "pa": 61.7,
+          "pb": 19.4,
           "ap": {
             "QB": 0,
             "RB": 0,
-            "WR": 0,
+            "WR": 42.5,
             "TE": 0,
-            "K": 0,
+            "K": 19.2,
             "DEF": 0
           },
           "bp": {
             "QB": 0,
             "RB": 0,
-            "WR": 0,
+            "WR": 19.4,
             "TE": 0,
             "K": 0,
             "DEF": 0
           },
           "as": [
+            {
+              "n": "Ja'Marr Chase",
+              "pos": "WR",
+              "pts": 42.5
+            },
+            {
+              "n": "Evan McPherson",
+              "pos": "K",
+              "pts": 19.2
+            },
             {
               "n": "Trevor Lawrence",
               "pos": "QB",
@@ -51929,11 +51939,6 @@
               "pts": 0
             },
             {
-              "n": "Ja'Marr Chase",
-              "pos": "WR",
-              "pts": 0
-            },
-            {
               "n": "Brock Bowers",
               "pos": "TE",
               "pts": 0
@@ -51949,17 +51954,17 @@
               "pts": 0
             },
             {
-              "n": "Evan McPherson",
-              "pos": "K",
-              "pts": 0
-            },
-            {
               "n": "PIT",
               "pos": "DEF",
               "pts": 0
             }
           ],
           "bs": [
+            {
+              "n": "Zay Flowers",
+              "pos": "WR",
+              "pts": 19.4
+            },
             {
               "n": "Fernando Mendoza",
               "pos": "QB",
@@ -51973,11 +51978,6 @@
             {
               "n": "Jahmyr Gibbs",
               "pos": "RB",
-              "pts": 0
-            },
-            {
-              "n": "Zay Flowers",
-              "pos": "WR",
               "pts": 0
             },
             {
@@ -52013,6 +52013,11 @@
           ],
           "ab": [
             {
+              "n": "Samaje Perine",
+              "pos": "RB",
+              "pts": 5
+            },
+            {
               "n": "Bucky Irving",
               "pos": "RB",
               "pts": 0
@@ -52035,11 +52040,6 @@
             {
               "n": "Carnell Tate",
               "pos": "WR",
-              "pts": 0
-            },
-            {
-              "n": "Samaje Perine",
-              "pos": "RB",
               "pts": 0
             }
           ],
@@ -52084,7 +52084,7 @@
           "a": "dpol",
           "b": "GSac",
           "pa": 0,
-          "pb": 0,
+          "pb": 24.2,
           "ap": {
             "QB": 0,
             "RB": 0,
@@ -52095,7 +52095,7 @@
           },
           "bp": {
             "QB": 0,
-            "RB": 0,
+            "RB": 24.2,
             "WR": 0,
             "TE": 0,
             "K": 0,
@@ -52155,17 +52155,17 @@
           ],
           "bs": [
             {
+              "n": "Derrick Henry",
+              "pos": "RB",
+              "pts": 24.2
+            },
+            {
               "n": "Brock Purdy",
               "pos": "QB",
               "pts": 0
             },
             {
               "n": "Bijan Robinson",
-              "pos": "RB",
-              "pts": 0
-            },
-            {
-              "n": "Derrick Henry",
               "pos": "RB",
               "pts": 0
             },
@@ -52207,6 +52207,11 @@
           ],
           "ab": [
             {
+              "n": "Chase Brown",
+              "pos": "RB",
+              "pts": 6.7
+            },
+            {
               "n": "Emanuel Wilson",
               "pos": "RB",
               "pts": 0
@@ -52223,11 +52228,6 @@
             },
             {
               "n": "Jaylen Warren",
-              "pos": "RB",
-              "pts": 0
-            },
-            {
-              "n": "Chase Brown",
               "pos": "RB",
               "pts": 0
             }
@@ -52277,6 +52277,6 @@
     }
   ],
   "meta": {
-    "generated": "2026-12-31T15:58:28.624Z"
+    "generated": "2027-01-01T16:21:22.217Z"
   }
 }
